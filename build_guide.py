@@ -25,7 +25,10 @@ def shift(mo, minutes):
     t = datetime.datetime.strptime(mo.group(2), "%Y%m%d%H%M%S") + datetime.timedelta(minutes=minutes)
     return '%s="%s %s"' % (mo.group(1), t.strftime("%Y%m%d%H%M%S"), mo.group(3))
 DROP = re.compile(r'\s*<(credits|rating|star-rating|icon|image|url|video|audio|previously-shown|premiere|new|live|subtitles|country|language|orig-language|length|date|category|review|keyword|last-chance)\b(?:[^>]*/>|.*?</\1>)', re.S)
-KEEP = lambda p: DROP.sub("", p)   # keep title, episode title, description, episode number
+NEW = re.compile(r'</title>')
+def KEEP(p):   # keep title, episode title, description, episode number; mark first showings in the title
+    q = DROP.sub("", p)
+    return NEW.sub(" \u1d3a\u1d31\u1d42</title>", q, count=1) if "<premiere" in p else q
 E = lambda s: html.escape(html.unescape(s), quote=True)
 out = ['<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Elite TV Guide">\n']
 for x in m:
