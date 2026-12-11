@@ -30,8 +30,8 @@ NEWD = re.compile(r'(<desc[^>]*>)(?!\s*<)')
 def KEEP(p):   # keep title, episode title, description, episode number; mark first showings in the title
     q = DROP.sub("", p)
     if "<premiere" not in p: return q
-    q = NEW.sub(" \U0001d5e1\U0001d5d8\U0001d5ea</title>", q, count=1)
-    return NEWD.sub(lambda mo: mo.group(1) + "\U0001d5e1\U0001d5d8\U0001d5ea: ", q, count=1)
+    q = NEW.sub(" \U0001f48e\U0001d5e1\U0001d5d8\U0001d5ea</title>", q, count=1)
+    return NEWD.sub(lambda mo: mo.group(1) + "\U0001f48e\U0001d5e1\U0001d5d8\U0001d5ea: ", q, count=1)
 E = lambda s: html.escape(html.unescape(s), quote=True)
 out = ['<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Elite TV Guide">\n']
 for x in m:
