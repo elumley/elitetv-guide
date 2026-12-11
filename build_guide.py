@@ -2,7 +2,7 @@
 Runs daily on GitHub. Contains no logins or private data."""
 import json, gzip, re, html, collections, sys, urllib.request, io, datetime
 BASE = "https://epgshare01.online/epgshare01/epg_ripper_%s.xml.gz"
-MIN_CHANNELS_WITH_SHOWS = 1100   # safety: never publish a mostly-empty guide
+MIN_SHARE_WITH_SHOWS = 0.78   # safety: never publish a mostly-empty guide
 m = json.load(open("channel_map.json", encoding="utf-8"))
 bysrc = collections.defaultdict(list)
 for x in m: bysrc[x["src"]].append((x["id"], x.get("shift", 0)))
@@ -41,7 +41,7 @@ for src, tids in bysrc.items():
 out.append("</tv>\n")
 filled = sum(1 for x in m if progs[x["src"]])
 print("channels", len(m), "with shows", filled, "programmes", n)
-if filled < MIN_CHANNELS_WITH_SHOWS:
+if filled < len(m) * MIN_SHARE_WITH_SHOWS:
     sys.exit("Too few channels have shows; keeping the previous guide.")
 with gzip.GzipFile("elitetv_test_guide.xml.gz", "wb", mtime=0) as g:
     g.write("".join(out).encode("utf-8"))
