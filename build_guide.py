@@ -1,0 +1,39 @@
+"""Rebuilds elitetv_test_guide.xml.gz from the public epgshare01 guides, using channel_map.json.
+Runs daily on GitHub. Contains no logins or private data."""
+import json, gzip, re, html, collections, sys, urllib.request, io
+BASE = "https://epgshare01.online/epgshare01/epg_ripper_%s.xml.gz"
+MIN_CHANNELS_WITH_SHOWS = 180   # safety: never publish a mostly-empty guide
+m = json.load(open("channel_map.json", encoding="utf-8"))
+bysrc = collections.defaultdict(list)
+for x in m: bysrc[x["src"]].append(x["id"])
+progs = collections.defaultdict(list)
+for f in sorted({x["file"] for x in m}):
+    req = urllib.request.Request(BASE % f, headers={"User-Agent": "Mozilla/5.0"})
+    raw = urllib.request.urlopen(req, timeout=300).read()
+    cur = None
+    with gzip.open(io.BytesIO(raw), "rt", encoding="utf-8") as fh:
+        for line in fh:
+            if "<programme" in line:
+                c = re.search(r'channel="([^"]*)"', line).group(1)
+                cur = c if c in bysrc else None; buf = [line]
+                if cur and "</programme>" in line: progs[cur].append(line); cur = None
+            elif cur is not None:
+                buf.append(line)
+                if "</programme>" in line: progs[cur].append("".join(buf)); cur = None
+E = lambda s: html.escape(html.unescape(s), quote=True)
+out = ['<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Elite TV Guide">\n']
+for x in m:
+    out.append('  <channel id="%s">\n%s  </channel>\n' % (E(x["id"]), "".join(
+        "    <display-name>%s</display-name>\n" % html.escape(n) for n in x["names"])))
+n = 0
+for src, tids in bysrc.items():
+    for p in progs[src]:
+        for tid in tids:
+            out.append(p.replace('channel="%s"' % src, 'channel="%s"' % E(tid), 1)); n += 1
+out.append("</tv>\n")
+filled = sum(1 for x in m if progs[x["src"]])
+print("channels", len(m), "with shows", filled, "programmes", n)
+if filled < MIN_CHANNELS_WITH_SHOWS:
+    sys.exit("Too few channels have shows; keeping the previous guide.")
+with gzip.GzipFile("elitetv_test_guide.xml.gz", "wb", mtime=0) as g:
+    g.write("".join(out).encode("utf-8"))

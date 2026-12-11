@@ -1,0 +1,2097 @@
+[
+{
+"id": "AandE.ca",
+"src": "A.and.E.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"A&E",
+"CAN: A&E [720p]"
+]
+},
+{
+"id": "ca.ABC (WCVB) Boston, MA HD",
+"src": "WCVB-DT.ca2",
+"file": "CA2",
+"names": [
+"ABC EAST",
+"CAN: ABC EAST [720p]"
+]
+},
+{
+"id": "ca.ABC (KOMO) Seattle, WA HD",
+"src": "KOMO-DT.ca2",
+"file": "CA2",
+"names": [
+"ABC WEST",
+"CAN: ABC WEST [720p]"
+]
+},
+{
+"id": "AmericanHeroesChannel.us",
+"src": "American.Heroes.Channel.-.Canada.ca2",
+"file": "CA2",
+"names": [
+"AHC",
+"CAN: AHC [720p]"
+]
+},
+{
+"id": "APTN.ca",
+"src": "Aboriginal.Peoples.Television.Network.HD.ca2",
+"file": "CA2",
+"names": [
+"APTN",
+"CAN: APTN [720p]"
+]
+},
+{
+"id": "AMC.ca",
+"src": "AMC.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"AMC",
+"CAN: AMC [720p]"
+]
+},
+{
+"id": "AnimalPlanet.ca",
+"src": "Animal.Planet.HD.us2",
+"file": "US2",
+"names": [
+"ANIMAL PLANET",
+"CAN: ANIMAL PLANET [720p]"
+]
+},
+{
+"id": "BBCWorld.ca",
+"src": "BBC.News.(North.America).ca2",
+"file": "CA2",
+"names": [
+"BBC WORLD NEWS",
+"CAN: BBC WORLD NEWS [720p]"
+]
+},
+{
+"id": "ca.BNN Bloomberg",
+"src": "BNN.Bloomberg.HD.ca2",
+"file": "CA2",
+"names": [
+"BNN",
+"CAN: BNN [720p]"
+]
+},
+{
+"id": "BBCEarth.ca",
+"src": "BBC.Earth.ca2",
+"file": "CA2",
+"names": [
+"BBC EARTH",
+"CAN: BBC EARTH [720p]"
+]
+},
+{
+"id": "BET.ca",
+"src": "BET.HD.us2",
+"file": "US2",
+"names": [
+"BET",
+"CAN: BET [720p]"
+]
+},
+{
+"id": "ca.CBC News Network",
+"src": "CBC.News.Network.HD.ca2",
+"file": "CA2",
+"names": [
+"CBC NEWS",
+"CAN: CBC NEWS [720p]"
+]
+},
+{
+"id": "CBC.ca",
+"src": "CBC.Toronto.HD.ca2",
+"file": "CA2",
+"names": [
+"CBC EAST",
+"CAN: CBC EAST [720p]",
+"CBC TORONTO",
+"CAN: CBC TORONTO [720p]"
+]
+},
+{
+"id": "WBZ-DT.ca2",
+"src": "WBZ-DT.ca2",
+"file": "CA2",
+"names": [
+"CBS EAST",
+"CAN: CBS EAST [720p]"
+]
+},
+{
+"id": "ca.CBS (KIRO) Seattle, WA HD",
+"src": "KIRO.7.ca2",
+"file": "CA2",
+"names": [
+"CBS WEST",
+"CAN: CBS WEST [720p]"
+]
+},
+{
+"id": "ca.CBC (CBMT) Montreal, QC",
+"src": "CBMT.-.CBC.Montreal.ca2",
+"file": "CA2",
+"names": [
+"CBC MONTREAL",
+"CAN: CBC MONTREAL [720p]"
+]
+},
+{
+"id": "ca.CITY Montreal, QC",
+"src": "Citytv.Montreal.HD.ca2",
+"file": "CA2",
+"names": [
+"CITY MONTREAL",
+"CAN: CITY MONTREAL [720p]",
+"CITY TV MONTREAL",
+"CAN: CITY TV MONTREAL [720p]"
+]
+},
+{
+"id": "CHCH-DT.ca2",
+"src": "CHCH-DT.ca2",
+"file": "CA2",
+"names": [
+"CHCH",
+"CAN: CHCH [720p]"
+]
+},
+{
+"id": "CMT.ca",
+"src": "Country.Music.Television.(CMT).ca2",
+"file": "CA2",
+"names": [
+"CMT",
+"CAN: CMT [720p]"
+]
+},
+{
+"id": "US-CNBC USA",
+"src": "CNBC.Canadian.Feed.ca2",
+"file": "CA2",
+"names": [
+"CNBC",
+"CAN: CNBC [720p]"
+]
+},
+{
+"id": "ca.CNN HD",
+"src": "CNN.HD.ca2",
+"file": "CA2",
+"names": [
+"CNN NEWS",
+"CAN: CNN NEWS [720p]"
+]
+},
+{
+"id": "CFJC.ca2",
+"src": "CFJC.ca2",
+"file": "CA2",
+"names": [
+"CF JC",
+"CAN: CF JC [720p]"
+]
+},
+{
+"id": "us.Al Jazeera",
+"src": "Al.Jazeera.English.ca2",
+"file": "CA2",
+"names": [
+"AL JAZEERA ENGLISH",
+"CAN: AL JAZEERA ENGLISH [720p]"
+]
+},
+{
+"id": "ca.CP24 (CablePulse 24)",
+"src": "Cable.Pulse.24.(CP24).HD.ca2",
+"file": "CA2",
+"names": [
+"CP24",
+"CAN: CP24 [720p]",
+"CAN: CP24 [1080p]"
+]
+},
+{
+"id": "ca.CPAC Ottawa",
+"src": "[CPAC].Cable.Public.Affairs.Channel.HD.ca2",
+"file": "CA2",
+"names": [
+"CPAC",
+"CAN: CPAC [720p]"
+]
+},
+{
+"id": "CottageLife.ca",
+"src": "Cottage.Life.HD.ca2",
+"file": "CA2",
+"names": [
+"COTTAGE LIFE",
+"CAN: COTTAGE LIFE [720p]"
+]
+},
+{
+"id": "CrimeInvestigation.ca",
+"src": "Crime.Plus.Investigation.SD.ca2",
+"file": "CA2",
+"names": [
+"CRIME AND INVESTIGATION",
+"CAN: CRIME AND INVESTIGATION [720p]"
+]
+},
+{
+"id": "Cooking.Channel.HD.us2",
+"src": "Cooking.Channel.HD.us2",
+"file": "US2",
+"names": [
+"COOKING CHANNEL",
+"CAN: COOKING CHANNEL [720p]"
+]
+},
+{
+"id": "Telelatino.Network.ca2",
+"src": "Telelatino.Network.ca2",
+"file": "CA2",
+"names": [
+"TLN",
+"CAN: TLN [1080p]"
+]
+},
+{
+"id": "BusinessNewsNetworkBloomberg.ca",
+"src": "Bloomberg.HD.us2",
+"file": "US2",
+"names": [
+"BLOOMBERG",
+"CAN: BLOOMBERG [720p]"
+]
+},
+{
+"id": "ca.CTV (CFTO) Toronto, ON HD",
+"src": "CTV.Toronto.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV",
+"CAN: CTV [720p]"
+]
+},
+{
+"id": "CTVComedy.ca",
+"src": "CTV.COMEDY.CHANNEL.SD.ca2",
+"file": "CA2",
+"names": [
+"CTV COMEDY CHANNEL",
+"CAN: CTV COMEDY CHANNEL [720p]"
+]
+},
+{
+"id": "CTV.COMEDY.CHANNEL.WEST.ca2",
+"src": "CTV.COMEDY.CHANNEL.WEST.ca2",
+"file": "CA2",
+"names": [
+"CTV COMEDY CHANNEL WEST",
+"CAN: CTV COMEDY CHANNEL WEST [720p]"
+]
+},
+{
+"id": "CTV.DRAMA.CHANNEL.ca2",
+"src": "CTV.DRAMA.CHANNEL.ca2",
+"file": "CA2",
+"names": [
+"CTV DRAMA CHANNEL",
+"CAN: CTV DRAMA CHANNEL [720p]"
+]
+},
+{
+"id": "CTVDrama.ca",
+"src": "CTV.DRAMA.CHANNEL.ca2",
+"file": "CA2",
+"names": [
+"CTV DRAMA",
+"CAN: CTV DRAMA [720p]"
+]
+},
+{
+"id": "CTVLife.ca",
+"src": "CTV.LIFE.CHANNEL.ca2",
+"file": "CA2",
+"names": [
+"CTV LIFE CHANNEL",
+"CAN: CTV LIFE CHANNEL [720p]"
+]
+},
+{
+"id": "CKVR.ca",
+"src": "CTV.Two.-.Barrie.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 BARRIE",
+"CAN: CTV 2 BARRIE [720p]"
+]
+},
+{
+"id": "ca.CTV News Channel",
+"src": "CTV.News.Channel.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV NEWS",
+"CAN: CTV NEWS [720p]"
+]
+},
+{
+"id": "CFRN.ca",
+"src": "CTV.Edmonton.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV EDMONTON",
+"CAN: CTV EDMONTON [720p]"
+]
+},
+{
+"id": "CTVSciFi.ca",
+"src": "CTV.SCI-FI.CHANNEL.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV SCIFI",
+"CAN: CTV SCIFI [720p]"
+]
+},
+{
+"id": "uk.Euronews",
+"src": "Euronews.uk",
+"file": "UK1",
+"names": [
+"EURONEWS",
+"CAN: EURONEWS [1080p]"
+]
+},
+{
+"id": "ca.FOX (WFXT) Boston, MA",
+"src": "WFXT-DT.ca2",
+"file": "CA2",
+"names": [
+"FOX EAST",
+"CAN: FOX EAST [720p]"
+]
+},
+{
+"id": "ca.Fox News",
+"src": "Fox.News.Channel.ca2",
+"file": "CA2",
+"names": [
+"FOX NEWS",
+"CAN: FOX NEWS [720p]"
+]
+},
+{
+"id": "ca.FOX (KCPQ) Tacoma, WA HD - Canada",
+"src": "KCPQ-DT.ca2",
+"file": "CA2",
+"names": [
+"FOX WEST",
+"CAN: FOX WEST [720p]"
+]
+},
+{
+"id": "ca.Global (CIII-DT-41) Toronto",
+"src": "Global.Toronto.HD.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL EAST",
+"CAN: GLOBAL EAST [720p]",
+"GLOBAL TORONTO",
+"CAN: GLOBAL TORONTO [720p]"
+]
+},
+{
+"id": "Global.Manitoba.ca2",
+"src": "Global.Manitoba.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL NEWS WINNIPEG",
+"CAN: GLOBAL NEWS WINNIPEG [1080p]",
+"GLOBAL WINNIPEG",
+"CAN: GLOBAL WINNIPEG [720p]"
+]
+},
+{
+"id": "GlobalNewsBC1.ca",
+"src": "Global.Calgary.HD.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL NEWS CALGARY",
+"CAN: GLOBAL NEWS CALGARY [1080p]"
+]
+},
+{
+"id": "Global.Calgary.ca2",
+"src": "Global.Calgary.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL CALGARY",
+"CAN: GLOBAL CALGARY [1080p]"
+]
+},
+{
+"id": "ca.Global BC DV",
+"src": "Global.BC.HD.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL VANCOUVER/BC",
+"CAN: GLOBAL VANCOUVER/BC [720p]",
+"GLOBAL VANCOUVER",
+"CAN: GLOBAL VANCOUVER [720p]"
+]
+},
+{
+"id": "BBCFirst.ca",
+"src": "BBC.First.ca2",
+"file": "CA2",
+"names": [
+"BBC FIRST",
+"CAN: BBC FIRST [720p]"
+]
+},
+{
+"id": "MSNBC.ca",
+"src": "MSNBC.Canada,.Caribbean.and.International.HD.ca2",
+"file": "CA2",
+"names": [
+"MSNBC",
+"CAN: MSNBC [720p]"
+]
+},
+{
+"id": "ca.NBC (WBTS-LD) Boston, MA HD",
+"src": "WBTS-CD.ca2",
+"file": "CA2",
+"names": [
+"NBC EAST",
+"CAN: NBC EAST [720p]"
+]
+},
+{
+"id": "ca.NBC (KING) Seattle, WA HD",
+"src": "KING-DT.ca2",
+"file": "CA2",
+"names": [
+"NBC WEST",
+"CAN: NBC WEST [720p]"
+]
+},
+{
+"id": "Daystar.us",
+"src": "Daystar.Canada.ca2",
+"file": "CA2",
+"names": [
+"DAYSTAR TV",
+"CAN: DAYSTAR TV [720p]"
+]
+},
+{
+"id": "DejaView.ca",
+"src": "Deja.View.ca2",
+"file": "CA2",
+"names": [
+"DEJAVIEW",
+"CAN: DEJAVIEW [1080p]"
+]
+},
+{
+"id": "GameTV.ca",
+"src": "GameTV.Canada.ca2",
+"file": "CA2",
+"names": [
+"GAMETV",
+"CAN: GAMETV [720p]"
+]
+},
+{
+"id": "GameShowNetwork.us",
+"src": "Game.Show.Network.HD.ca2",
+"file": "CA2",
+"names": [
+"GAME SHOW NETWORK",
+"CAN: GAME SHOW NETWORK [720p]"
+]
+},
+{
+"id": "JewishLifeTV.us",
+"src": "Jewish.Life.TV.us2",
+"file": "US2",
+"names": [
+"JEWISH LIFE TV",
+"CAN: JEWISH LIFE TV [1080p]"
+]
+},
+{
+"id": "KTLA.ca2",
+"src": "KTLA.ca2",
+"file": "CA2",
+"names": [
+"KTLA",
+"CAN: KTLA [720p]"
+]
+},
+{
+"id": "The.Miracle.Channel.-.CJIL.ca2",
+"src": "The.Miracle.Channel.-.CJIL.ca2",
+"file": "CA2",
+"names": [
+"MIRACLE",
+"CAN: MIRACLE [720p]"
+]
+},
+{
+"id": "OMNI1.ca",
+"src": "OMNI1.ca2",
+"file": "CA2",
+"names": [
+"OMNI 1",
+"CAN: OMNI 1 [720p]"
+]
+},
+{
+"id": "OMNI2.HD.ca2",
+"src": "OMNI2.HD.ca2",
+"file": "CA2",
+"names": [
+"OMNI 2",
+"CAN: OMNI 2 [720p]"
+]
+},
+{
+"id": "OMNI.East.HD.ca2",
+"src": "OMNI.East.HD.ca2",
+"file": "CA2",
+"names": [
+"OMNI EAST",
+"CAN: OMNI EAST [720p]"
+]
+},
+{
+"id": "OMNI.Vancouver.ca2",
+"src": "OMNI.Vancouver.ca2",
+"file": "CA2",
+"names": [
+"OMNI VANCOUVER",
+"CAN: OMNI VANCOUVER [720p]"
+]
+},
+{
+"id": "TVO.ca2",
+"src": "TVO.ca2",
+"file": "CA2",
+"names": [
+"TVO",
+"CAN: TVO [720p]"
+]
+},
+{
+"id": "Vision.ca",
+"src": "Vision.TV.ca2",
+"file": "CA2",
+"names": [
+"VISION",
+"CAN: VISION [720p]"
+]
+},
+{
+"id": "ca.WSBK (TV-38) Boston HD",
+"src": "WSBK-DT.ca2",
+"file": "CA2",
+"names": [
+"WSBK",
+"CAN: WSBK [720p]"
+]
+},
+{
+"id": "ca.Yes TV (CITS) Burlington, ON",
+"src": "YesTV.ca2",
+"file": "CA2",
+"names": [
+"YES TV",
+"CAN: YES TV [720p]",
+"YES BURLINGTON",
+"CAN: YES BURLINGTON [720p]"
+]
+},
+{
+"id": "Adult.Swim.ca2",
+"src": "Adult.Swim.ca2",
+"file": "CA2",
+"names": [
+"ADULT SWIM",
+"CAN: ADULT SWIM [720p]"
+]
+},
+{
+"id": "InvestigationDiscovery.ca",
+"src": "Investigation.Discovery.ca2",
+"file": "CA2",
+"names": [
+"INVESTIGATION DISCOVERY",
+"CAN: INVESTIGATION DISCOVERY [720p]"
+]
+},
+{
+"id": "DiscoveryChannel.ca",
+"src": "Discovery.Channel.ca2",
+"file": "CA2",
+"names": [
+"DISCOVERY",
+"CAN: DISCOVERY [720p]"
+]
+},
+{
+"id": "DiscoveryScience.ca",
+"src": "Science.Channel.HD.us2",
+"file": "US2",
+"names": [
+"DISCOVERY SCIENCE",
+"CAN: DISCOVERY SCIENCE [720p]"
+]
+},
+{
+"id": "DiscoveryVelocity.ca",
+"src": "MOTORTREND.HD.us2",
+"file": "US2",
+"names": [
+"DISCOVERY VELOCITY",
+"CAN: DISCOVERY VELOCITY [720p]"
+]
+},
+{
+"id": "DocumentaryChannel.ca",
+"src": "Documentary.Canada.ca2",
+"file": "CA2",
+"names": [
+"DOCUMENTARY",
+"CAN: DOCUMENTARY [720p]"
+]
+},
+{
+"id": "Dtour.ca",
+"src": "DTOUR.ca2",
+"file": "CA2",
+"names": [
+"DTOUR",
+"CAN: DTOUR [720p]"
+]
+},
+{
+"id": "EEntertainment.ca",
+"src": "E!.Entertainment.Television.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"E! ENTERTAINMENT",
+"CAN: E! ENTERTAINMENT [720p]"
+]
+},
+{
+"id": "EWTNC.(EWTN.-.Canadian.Feed).ca2",
+"src": "EWTNC.(EWTN.-.Canadian.Feed).ca2",
+"file": "CA2",
+"names": [
+"EWTN",
+"CAN: EWTN [720p]"
+]
+},
+{
+"id": "FoodNetwork.ca",
+"src": "Food.Network.ca2",
+"file": "CA2",
+"names": [
+"FOOD NETWORK",
+"CAN: FOOD NETWORK [720p]"
+]
+},
+{
+"id": "ca.FYI Canada",
+"src": "FYI.Channel.HD.us2",
+"file": "US2",
+"names": [
+"FYI",
+"CAN: FYI [720p]"
+]
+},
+{
+"id": "HGTV.ca",
+"src": "Home.and.Garden.Television.ca2",
+"file": "CA2",
+"names": [
+"HGTV",
+"CAN: HGTV [720p]"
+]
+},
+{
+"id": "History2.ca",
+"src": "HISTORY.2.ca2",
+"file": "CA2",
+"names": [
+"HISTORY 2",
+"CAN: HISTORY 2 [720p]"
+]
+},
+{
+"id": "HistoryChannel.ca",
+"src": "History.ca2",
+"file": "CA2",
+"names": [
+"HISTORY",
+"CAN: HISTORY [720p]"
+]
+},
+{
+"id": "HLN.ca",
+"src": "HLN.ca2",
+"file": "CA2",
+"names": [
+"HLN",
+"CAN: HLN [720p]"
+]
+},
+{
+"id": "IndependentFilmChannel.us",
+"src": "IFC.HD.us2",
+"file": "US2",
+"names": [
+"IFC",
+"CAN: IFC [720p]"
+]
+},
+{
+"id": "LoveNature.ca",
+"src": "Love.Nature.ca2",
+"file": "CA2",
+"names": [
+"LOVE NATURE",
+"CAN: LOVE NATURE [720p]"
+]
+},
+{
+"id": "NatGeo.ca",
+"src": "National.Geographic.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"NAT GEO",
+"CAN: NAT GEO [720p]"
+]
+},
+{
+"id": "NatGeoWild.ca",
+"src": "National.Geographic.Wild.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"NAT GEO WILD",
+"CAN: NAT GEO WILD [720p]"
+]
+},
+{
+"id": "OUTtv.ca2",
+"src": "OUTtv.ca2",
+"file": "CA2",
+"names": [
+"OUT TV",
+"CAN: OUT TV [720p]"
+]
+},
+{
+"id": "OprahWinfreyNetwork.ca",
+"src": "Oprah.Winfrey.Network.HD.us2",
+"file": "US2",
+"names": [
+"OWN",
+"CAN: OWN [720p]"
+]
+},
+{
+"id": "ca.Slice",
+"src": "SLICE.ca2",
+"file": "CA2",
+"names": [
+"SLICE",
+"CAN: SLICE [720p]"
+]
+},
+{
+"id": "Smithsonian.ca",
+"src": "Smithsonian.Channel.ca2",
+"file": "CA2",
+"names": [
+"SMITHSONIAN",
+"CAN: SMITHSONIAN [720p]"
+]
+},
+{
+"id": "ParamountNetwork.ca",
+"src": "Paramount.Network.HD.us2",
+"file": "US2",
+"names": [
+"PARAMOUNT",
+"CAN: PARAMOUNT [720p]"
+]
+},
+{
+"id": "Sportsman.Channel.ca2",
+"src": "Sportsman.Channel.ca2",
+"file": "CA2",
+"names": [
+"SPORTSMAN",
+"CAN: SPORTSMAN [720p]"
+]
+},
+{
+"id": "TLC.ca",
+"src": "TLC.HD.(US).us2",
+"file": "US2",
+"names": [
+"TLC",
+"CAN: TLC [720p]"
+]
+},
+{
+"id": "ca.Travel + Escape",
+"src": "T+E.ca2",
+"file": "CA2",
+"names": [
+"TRAVEL AND ESCAPE",
+"CAN: TRAVEL AND ESCAPE [720p]"
+]
+},
+{
+"id": "WILD.TV.ca2",
+"src": "WILD.TV.ca2",
+"file": "CA2",
+"names": [
+"WILD TV",
+"CAN: WILD TV [720p]"
+]
+},
+{
+"id": "FXNow.ca",
+"src": "FX.HD.ca2",
+"file": "CA2",
+"names": [
+"FX",
+"CAN: FX [720p]"
+]
+},
+{
+"id": "FXX.ca",
+"src": "FXX.Canada.ca2",
+"file": "CA2",
+"names": [
+"FXX",
+"CAN: FXX [720p]"
+]
+},
+{
+"id": "HBO.ca",
+"src": "HBO.Canada.1.HD.ca2",
+"file": "CA2",
+"names": [
+"HBO 1",
+"CAN: HBO 1 [720p]"
+]
+},
+{
+"id": "HBO2.ca",
+"src": "HBO2.HD.us2",
+"file": "US2",
+"names": [
+"HBO 2",
+"CAN: HBO 2 [720p]"
+]
+},
+{
+"id": "Zee.TV.Canada.ca2",
+"src": "Zee.TV.Canada.ca2",
+"file": "CA2",
+"names": [
+"ZEE TV CANADA",
+"CAN: ZEE TV CANADA [1080p]"
+]
+},
+{
+"id": "HollywoodSuite90s.ca",
+"src": "Hollywood.Suite.2000s.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 00'",
+"CAN: HOLLYWOOD SUITE 00' [720p]"
+]
+},
+{
+"id": "HollywoodSuite70s.ca",
+"src": "Hollywood.Suite.70s+.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 70'",
+"CAN: HOLLYWOOD SUITE 70' [720p]"
+]
+},
+{
+"id": "HollywoodSuite2000.ca",
+"src": "Hollywood.Suite.80s.and.90s.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 90'",
+"CAN: HOLLYWOOD SUITE 90' [720p]"
+]
+},
+{
+"id": "ca.Hollywood Suite 70s",
+"src": "Hollywood.Suite.70s+.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 70S",
+"CAN: HOLLYWOOD SUITE 70S [1080p]"
+]
+},
+{
+"id": "ca.Hollywood Suite 80s",
+"src": "Hollywood.Suite.80s.and.90s.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 80S",
+"CAN: HOLLYWOOD SUITE 80S [1080p]"
+]
+},
+{
+"id": "ca.Hollywood Suite 90s",
+"src": "Hollywood.Suite.80s.and.90s.ca2",
+"file": "CA2",
+"names": [
+"HOLLYWOOD SUITE 90S",
+"CAN: HOLLYWOOD SUITE 90S [1080p]"
+]
+},
+{
+"id": "LifetimeTV.ca",
+"src": "Lifetime.(Canada).ca2",
+"file": "CA2",
+"names": [
+"LIFETIME",
+"CAN: LIFETIME [720p]"
+]
+},
+{
+"id": "Makeful.ca",
+"src": "Makeful.TV.SD.ca2",
+"file": "CA2",
+"names": [
+"MAKEFUL",
+"CAN: MAKEFUL [720p]"
+]
+},
+{
+"id": "MovieTime.ca",
+"src": "MovieTime.ca2",
+"file": "CA2",
+"names": [
+"MOVIETIME",
+"CAN: MOVIETIME [720p]"
+]
+},
+{
+"id": "ca.Much Music HD",
+"src": "MuchMusic.Network.ca2",
+"file": "CA2",
+"names": [
+"MUCH MUSIC",
+"CAN: MUCH MUSIC [720p]"
+]
+},
+{
+"id": "ca.CJON (NTV) St-John, NL HD",
+"src": "NTV.HD.ca2",
+"file": "CA2",
+"names": [
+"NTV",
+"CAN: NTV [720p]"
+]
+},
+{
+"id": "Peachtree.TV.us2",
+"src": "Peachtree.TV.us2",
+"file": "US2",
+"names": [
+"PEACH TREE",
+"CAN: PEACH TREE [720p]"
+]
+},
+{
+"id": "Showcase.ca",
+"src": "Showcase.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"SHOWCASE",
+"CAN: SHOWCASE [720p]"
+]
+},
+{
+"id": "Silver.Screen.Classics.ca2",
+"src": "Silver.Screen.Classics.ca2",
+"file": "CA2",
+"names": [
+"SILVER SCREEN CLASSICS",
+"CAN: SILVER SCREEN CLASSICS [720p]"
+]
+},
+{
+"id": "ca.starz1-east",
+"src": "STARZ.1.HD.ca2",
+"file": "CA2",
+"names": [
+"STARZ 1",
+"CAN: STARZ 1 [720p]"
+]
+},
+{
+"id": "ca.starz2-east",
+"src": "STARZ.2.ca2",
+"file": "CA2",
+"names": [
+"STARZ 2",
+"CAN: STARZ 2 [720p]"
+]
+},
+{
+"id": "SuperChannelFuse.ca",
+"src": "Super.Channel.Fuse.ca2",
+"file": "CA2",
+"names": [
+"SUPER CHANNEL FUSE",
+"CAN: SUPER CHANNEL FUSE [720p]"
+]
+},
+{
+"id": "SuperChannelHeartHome.ca",
+"src": "Super.Channel.Heart.and.Home.HD.ca2",
+"file": "CA2",
+"names": [
+"SUPER CHANNEL HEART AND HOME",
+"CAN: SUPER CHANNEL HEART AND HOME [720p]"
+]
+},
+{
+"id": "SuperChannelVAULT.ca",
+"src": "Super.Channel.Vault.HD.ca2",
+"file": "CA2",
+"names": [
+"SUPER CHANNEL VAULT",
+"CAN: SUPER CHANNEL VAULT [720p]"
+]
+},
+{
+"id": "ca.Turner Classic Movies Canada",
+"src": "Turner.Classic.Movies.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"TCM",
+"CAN: TCM [720p]"
+]
+},
+{
+"id": "Crave1.ca",
+"src": "Crave1.ca2",
+"file": "CA2",
+"names": [
+"CRAVE 1",
+"CAN: CRAVE 1 [720p]"
+]
+},
+{
+"id": "Crave2.ca",
+"src": "Crave2.ca2",
+"file": "CA2",
+"names": [
+"CRAVE 2",
+"CAN: CRAVE 2 [720p]"
+]
+},
+{
+"id": "Crave3.ca",
+"src": "Crave3.ca2",
+"file": "CA2",
+"names": [
+"CRAVE 3",
+"CAN: CRAVE 3 [720p]"
+]
+},
+{
+"id": "Crave4.ca",
+"src": "Crave4.ca2",
+"file": "CA2",
+"names": [
+"CRAVE 4",
+"CAN: CRAVE 4 [720p]"
+]
+},
+{
+"id": "WNetwork.ca",
+"src": "W.Network.ca2",
+"file": "CA2",
+"names": [
+"W NETWORK",
+"CAN: W NETWORK [720p]"
+]
+},
+{
+"id": "NASA.Plus.us2",
+"src": "NASA.Plus.us2",
+"file": "US2",
+"names": [
+"NASA",
+"CAN: NASA [720p]"
+]
+},
+{
+"id": "TodaysShoppingChoice.ca",
+"src": "TSC.ca2",
+"file": "CA2",
+"names": [
+"TSC",
+"CAN: TSC [720p]"
+]
+},
+{
+"id": "ca.WGN Canada",
+"src": "WGN-DT.ca2",
+"file": "CA2",
+"names": [
+"WGN CA",
+"CAN: WGN [720p] CA"
+]
+},
+{
+"id": "The.News.Forum.ca2",
+"src": "The.News.Forum.ca2",
+"file": "CA2",
+"names": [
+"THE NEWS FORUM",
+"CAN: THE NEWS FORUM [1080p]"
+]
+},
+{
+"id": "CA| YTV E",
+"src": "YTV.ca2",
+"file": "CA2",
+"names": [
+"YTV EAST",
+"CAN: YTV EAST [720p]"
+]
+},
+{
+"id": "Treehouse.ca",
+"src": "Treehouse.ca2",
+"file": "CA2",
+"names": [
+"TREEHOUSE",
+"CAN: TREEHOUSE [720p]"
+]
+},
+{
+"id": "Nickelodeon.ca",
+"src": "Nickelodeon.HD.us2",
+"file": "US2",
+"names": [
+"NICKELODEON",
+"CAN: NICKELODEON [720p]"
+]
+},
+{
+"id": "DisneyChannel.ca",
+"src": "Disney.Channel.Canada.ca2",
+"file": "CA2",
+"names": [
+"DISNEY CHANNEL",
+"CAN: DISNEY CHANNEL [720p]"
+]
+},
+{
+"id": "DisneyXD.ca",
+"src": "Disney.XD.HD.us2",
+"file": "US2",
+"names": [
+"DISNEY XD",
+"CAN: DISNEY XD [720p]"
+]
+},
+{
+"id": "Boomerang.us",
+"src": "Boomerang.Network.Canada.ca2",
+"file": "CA2",
+"names": [
+"BOOMERANG",
+"CAN: BOOMERANG [720p]"
+]
+},
+{
+"id": "DisneyJunior.ca",
+"src": "Disney.Junior.HD.us2",
+"file": "US2",
+"names": [
+"DISNEY JUNIOR",
+"CAN: DISNEY JUNIOR [720p]"
+]
+},
+{
+"id": "CartoonNetwork.ca",
+"src": "Cartoon.Network.HD.Canada.ca2",
+"file": "CA2",
+"names": [
+"CARTOON NETWORK",
+"CAN: CARTOON NETWORK [720p]"
+]
+},
+{
+"id": "TeletoonFrench.ca",
+"src": "Télétoon.Français.ca2",
+"file": "CA2",
+"names": [
+"TELETOON FRENCH",
+"CAN: TELETOON FRENCH [720p]"
+]
+},
+{
+"id": "ca.CBC (CBRT) Calgary, AB",
+"src": "CBC.Calgary.HD.ca2",
+"file": "CA2",
+"names": [
+"CBC CALGARY",
+"CAN: CBC CALGARY [720p]"
+]
+},
+{
+"id": "CBXT.ca",
+"src": "CBC.Edmonton.HD.ca2",
+"file": "CA2",
+"names": [
+"CBC EDMONTON",
+"CAN: CBC EDMONTON [720p]"
+]
+},
+{
+"id": "CBHT.ca",
+"src": "CBC.Halifax.ca2",
+"file": "CA2",
+"names": [
+"CBC HALIFAX",
+"CAN: CBC HALIFAX [720p]"
+]
+},
+{
+"id": "CBCOttawa.ca",
+"src": "CBC.Ottawa.ca2",
+"file": "CA2",
+"names": [
+"CBC OTTAWA",
+"CAN: CBC OTTAWA [720p]"
+]
+},
+{
+"id": "us.CBC (CBNT) St-John",
+"src": "CBC.St..John’s.ca2",
+"file": "CA2",
+"names": [
+"CBC ST JOHNS",
+"CAN: CBC ST JOHNS [720p]"
+]
+},
+{
+"id": "CBUT.ca",
+"src": "CBC.Vancouver.HD.ca2",
+"file": "CA2",
+"names": [
+"CBC VANCOUVER",
+"CAN: CBC VANCOUVER [720p]"
+]
+},
+{
+"id": "CBCT.ca",
+"src": "CBCT.ca2",
+"file": "CA2",
+"names": [
+"CBC CHARLOTTETOWN",
+"CAN: CBC CHARLOTTETOWN [1080p]"
+]
+},
+{
+"id": "CBCWindsor.ca",
+"src": "CBC.Television-Windsor.9.ca2",
+"file": "CA2",
+"names": [
+"CBC WINDSOR",
+"CAN: CBC WINDSOR [720p]"
+]
+},
+{
+"id": "CBWT.ca",
+"src": "CBC.Winnipeg.ca2",
+"file": "CA2",
+"names": [
+"CBC WINNIPEG",
+"CAN: CBC WINNIPEG [720p]"
+]
+},
+{
+"id": "ca.CITY Calgary, AB HD",
+"src": "Citytv.Calgary.HD.ca2",
+"file": "CA2",
+"names": [
+"CITY TV CALGARY",
+"CAN: CITY TV CALGARY [720p]"
+]
+},
+{
+"id": "CityTVToronto.ca",
+"src": "Citytv.Toronto.HD.ca2",
+"file": "CA2",
+"names": [
+"CITY TV TORONTO",
+"CAN: CITY TV TORONTO [720p]"
+]
+},
+{
+"id": "CityTVVancouver.ca",
+"src": "Citytv.Vancouver.HD.ca2",
+"file": "CA2",
+"names": [
+"CITY TV VANCOUVER",
+"CAN: CITY TV VANCOUVER [720p]"
+]
+},
+{
+"id": "CJCH.ca",
+"src": "CTV.Two.-.Atlantic.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 HALIFAX",
+"CAN: CTV 2 HALIFAX [720p]"
+]
+},
+{
+"id": "CTV2Ottawa.ca",
+"src": "CTV.Two.-.London/Windsor.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 LONDON",
+"CAN: CTV 2 LONDON [720p]"
+]
+},
+{
+"id": "ca.CTV2 Ottawa, ON",
+"src": "CTV.Two.-.Ottawa.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 OTTAWA",
+"CAN: CTV 2 OTTAWA [1080p]"
+]
+},
+{
+"id": "CTV2Toronto.ca",
+"src": "CTV.Two.-.Toronto.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 TORONTO",
+"CAN: CTV 2 TORONTO [720p]"
+]
+},
+{
+"id": "ca.CTV2 Vancouver Island. BC DV",
+"src": "CTV.Two.-.Vancouver/Victoria.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 VANCOUVER",
+"CAN: CTV 2 VANCOUVER [1080p]"
+]
+},
+{
+"id": "CTV2Vancouver.ca",
+"src": "CTV.Two.-.Vancouver/Victoria.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 VICTORIA",
+"CAN: CTV 2 VICTORIA [720p]"
+]
+},
+{
+"id": "CHWI.ca",
+"src": "CTV.Two.-.London/Windsor.ca2",
+"file": "CA2",
+"names": [
+"CTV 2 WINDSOR",
+"CAN: CTV 2 WINDSOR [720p]"
+]
+},
+{
+"id": "ca.CTV (CFCN) Calgary, AB HD",
+"src": "CTV.Calgary.ca2",
+"file": "CA2",
+"names": [
+"CTV CALGARY",
+"CAN: CTV CALGARY [720p]"
+]
+},
+{
+"id": "ca.CTV (CJCH) Halifax",
+"src": "CTV.Halifax.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV HALIFAX",
+"CAN: CTV HALIFAX [720p]"
+]
+},
+{
+"id": "CTV.Halifax.HD.ca2",
+"src": "CTV.Halifax.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV MONCTON",
+"CAN: CTV MONCTON [720p]",
+"CTV SYDNEY",
+"CAN: CTV SYDNEY [720p]"
+]
+},
+{
+"id": "CKCO.ca",
+"src": "CKCO.ca2",
+"file": "CA2",
+"names": [
+"CTV KITCHENER",
+"CAN: CTV KITCHENER [720p]"
+]
+},
+{
+"id": "ca.CTV Montreal (CFCF), QC HD",
+"src": "CFCF-DT.ca2",
+"file": "CA2",
+"names": [
+"CTV MONTREAL",
+"CAN: CTV MONTREAL [720p]"
+]
+},
+{
+"id": "CTVNews.ca",
+"src": "CTV.News.Channel.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV NEWS NETWORK",
+"CAN: CTV NEWS NETWORK [720p]"
+]
+},
+{
+"id": "CFQC.ca",
+"src": "CTV.Saskatoon.ca2",
+"file": "CA2",
+"names": [
+"CTV NEWS SASKATOON",
+"CAN: CTV NEWS SASKATOON [1080p]"
+]
+},
+{
+"id": "MCTV/CTV.North.Bay.ca2",
+"src": "MCTV/CTV.North.Bay.ca2",
+"file": "CA2",
+"names": [
+"CTV NORTH BAY",
+"CAN: CTV NORTH BAY [720p]"
+]
+},
+{
+"id": "CTVOH.ca",
+"src": "CJOH-DT.ca2",
+"file": "CA2",
+"names": [
+"CTV OTTAWA",
+"CAN: CTV OTTAWA [720p]"
+]
+},
+{
+"id": "CTV.Prince.Albert.ca2",
+"src": "CTV.Prince.Albert.ca2",
+"file": "CA2",
+"names": [
+"CTV PRINCE ALBERT",
+"CAN: CTV PRINCE ALBERT [720p]"
+]
+},
+{
+"id": "CKCK.ca",
+"src": "CTV.Regina.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV REGINA",
+"CAN: CTV REGINA [720p]"
+]
+},
+{
+"id": "MCTV/CTV.Sault.Ste..Marie.ca2",
+"src": "MCTV/CTV.Sault.Ste..Marie.ca2",
+"file": "CA2",
+"names": [
+"CTV SAULT STE MARIE",
+"CAN: CTV SAULT STE MARIE [720p]"
+]
+},
+{
+"id": "MCTV/CTV.Sudbury.Ch.5.ca2",
+"src": "MCTV/CTV.Sudbury.Ch.5.ca2",
+"file": "CA2",
+"names": [
+"CTV SUDBURY",
+"CAN: CTV SUDBURY [720p]"
+]
+},
+{
+"id": "MCTV/CTV.Timmins.ca2",
+"src": "MCTV/CTV.Timmins.ca2",
+"file": "CA2",
+"names": [
+"CTV TIMMINS",
+"CAN: CTV TIMMINS [720p]"
+]
+},
+{
+"id": "CTVToronto.ca",
+"src": "CTV.Toronto.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV TORONTO",
+"CAN: CTV TORONTO [720p]"
+]
+},
+{
+"id": "CTVVancouver.ca",
+"src": "CTV.Vancouver.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV VANCOUVER",
+"CAN: CTV VANCOUVER [720p]"
+]
+},
+{
+"id": "CHMI.ca",
+"src": "CTV.Winnipeg.HD.ca2",
+"file": "CA2",
+"names": [
+"CTV WINNIPEG",
+"CAN: CTV WINNIPEG [720p]"
+]
+},
+{
+"id": "GlobalBC.ca",
+"src": "Global.BC.HD.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL BC",
+"CAN: GLOBAL BC [1080p]"
+]
+},
+{
+"id": "Global.Maritimes.ca2|GLOBAL NEWS HALIFAX",
+"src": "Global.Maritimes.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL NEWS HALIFAX",
+"CAN: GLOBAL NEWS HALIFAX [1080p]"
+]
+},
+{
+"id": "CITV.ca",
+"src": "Global.Edmonton.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL EDMONTON",
+"CAN: GLOBAL EDMONTON [720p]"
+]
+},
+{
+"id": "CKWS.ca",
+"src": "CKWS.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL KINGSTON",
+"CAN: GLOBAL KINGSTON [720p]"
+]
+},
+{
+"id": "GlobalMontrealCKMI.ca",
+"src": "Global.Montreal.HD.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL MONTREAL",
+"CAN: GLOBAL MONTREAL [720p]"
+]
+},
+{
+"id": "CHEX.ca",
+"src": "CHEX.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL PETERBOROUGH",
+"CAN: GLOBAL PETERBOROUGH [720p]"
+]
+},
+{
+"id": "Global.Okanagan.ca2",
+"src": "Global.Okanagan.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL OKANAGAN",
+"CAN: GLOBAL OKANAGAN [720p]"
+]
+},
+{
+"id": "CFSK.ca",
+"src": "Global.Saskatoon.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL SASKATOON",
+"CAN: GLOBAL SASKATOON [720p]"
+]
+},
+{
+"id": "Global.Maritimes.(CIHF).ca2",
+"src": "Global.Maritimes.(CIHF).ca2",
+"file": "CA2",
+"names": [
+"GLOBAL MARITIMES",
+"CAN: GLOBAL MARITIMES [720p]"
+]
+},
+{
+"id": "CFRE.ca",
+"src": "Global.Regina.ca2",
+"file": "CA2",
+"names": [
+"GLOBAL REGINA",
+"CAN: GLOBAL REGINA [720p]"
+]
+},
+{
+"id": "NTV.HD.ca2",
+"src": "NTV.HD.ca2",
+"file": "CA2",
+"names": [
+"NTV NEWFOUNDLAND",
+"CAN: NTV NEWFOUNDLAND [1080p]"
+]
+},
+{
+"id": "NTVCJON.ca",
+"src": "NTV.HD.ca2",
+"file": "CA2",
+"names": [
+"NTV SAINT JOHN'S",
+"CAN: NTV SAINT JOHN'S [720p]"
+]
+},
+{
+"id": "Cable.14.ca2",
+"src": "Cable.14.ca2",
+"file": "CA2",
+"names": [
+"CABLE 14",
+"CAN: CABLE 14 [1080p]"
+]
+},
+{
+"id": "TSN1.ca",
+"src": "TSN.1.ca2",
+"file": "CA2",
+"names": [
+"TSN1",
+"CAN: TSN1 [1080p]",
+"TSN 1",
+"CAN: TSN 1 [720p]"
+]
+},
+{
+"id": "TSN2.ca",
+"src": "TSN.2.ca2",
+"file": "CA2",
+"names": [
+"TSN2",
+"CAN: TSN2 [1080p]",
+"TSN 2",
+"CAN: TSN 2 [720p]"
+]
+},
+{
+"id": "TSN3.ca",
+"src": "TSN.3.HD.ca2",
+"file": "CA2",
+"names": [
+"TSN3",
+"CAN: TSN3 [1080p]",
+"TSN 3",
+"CAN: TSN 3 [720p]"
+]
+},
+{
+"id": "TSN4.ca",
+"src": "TSN.4.ca2",
+"file": "CA2",
+"names": [
+"TSN4",
+"CAN: TSN4 [1080p]",
+"TSN 4",
+"CAN: TSN 4 [720p]"
+]
+},
+{
+"id": "TSN5.ca",
+"src": "TSN.5.ca2",
+"file": "CA2",
+"names": [
+"TSN5",
+"CAN: TSN5 [1080p]",
+"TSN 5",
+"CAN: TSN 5 [720p]"
+]
+},
+{
+"id": "OneSoccer.ca",
+"src": "One.Soccer.ca2",
+"file": "CA2",
+"names": [
+"ONE SOCCER",
+"CAN: ONE SOCCER [720p]"
+]
+},
+{
+"id": "REV.TV.Canada.ca2",
+"src": "REV.TV.Canada.ca2",
+"file": "CA2",
+"names": [
+"REV TV",
+"CAN: REV TV [1080p]"
+]
+},
+{
+"id": "ca.fox-sports-racing",
+"src": "Fox.Sports.Racing.HD.ca2",
+"file": "CA2",
+"names": [
+"FOX SPORTS RACING",
+"CAN: FOX SPORTS RACING [1080p]"
+]
+},
+{
+"id": "NBATV.ca",
+"src": "NBA.TV.Canada.HD.ca2",
+"file": "CA2",
+"names": [
+"NBA TV",
+"CAN: NBA TV [1080p]"
+]
+},
+{
+"id": "BeinSports1.fr",
+"src": "beIN.Sports.HD.(Canada).ca2",
+"file": "CA2",
+"names": [
+"BEIN SPORTS 1",
+"CAN: BEIN SPORTS 1 [720p]"
+]
+},
+{
+"id": "US-Willow Cricket",
+"src": "Willow.Cricket.HD.us2",
+"file": "US2",
+"names": [
+"WILLOW CRICKET",
+"CAN: WILLOW CRICKET [720p]"
+]
+},
+{
+"id": "HPItv.ca",
+"src": "HPItv.ca2",
+"file": "CA2",
+"names": [
+"HPITV",
+"CAN: HPITV [1080p]",
+"HPITV EAST",
+"CAN: HPITV EAST [1080p]"
+]
+},
+{
+"id": "HPItvInternational.ca",
+"src": "HPItv.International.ca2",
+"file": "CA2",
+"names": [
+"HPITV INTERNATIONAL",
+"CAN: HPITV INTERNATIONAL [1080p]"
+]
+},
+{
+"id": "SportsnetEast.ca",
+"src": "Sportsnet.East.HD.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET EAST",
+"CAN: SPORTSNET EAST [1080p]",
+"CAN: SPORTSNET EAST [720p]"
+]
+},
+{
+"id": "SportsnetWest.ca",
+"src": "Sportsnet.West.HD.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET WEST",
+"CAN: SPORTSNET WEST [1080p]",
+"CAN: SPORTSNET WEST [720p]"
+]
+},
+{
+"id": "SportsnetOne.ca",
+"src": "Sportsnet.One.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET ONE",
+"CAN: SPORTSNET ONE [1080p]"
+]
+},
+{
+"id": "Sportsnet.One.ca2",
+"src": "Sportsnet.One.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET ONE",
+"CAN: SPORTSNET ONE [720p]"
+]
+},
+{
+"id": "SportsnetOntario.ca",
+"src": "Sportsnet.Ontario.HD.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET ONTARIO",
+"CAN: SPORTSNET ONTARIO [1080p]",
+"CAN: SPORTSNET ONTARIO [720p]"
+]
+},
+{
+"id": "SportsnetPacific.ca",
+"src": "Sportsnet.(Pacific).HD.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET PACIFIC",
+"CAN: SPORTSNET PACIFIC [1080p]",
+"CAN: SPORTSNET PACIFIC [720p]"
+]
+},
+{
+"id": "SportsnetWorld.ca",
+"src": "Sportsnet.World.ca2",
+"file": "CA2",
+"names": [
+"SPORTSNET WORLD",
+"CAN: SPORTSNET WORLD [1080p]",
+"CAN: SPORTSNET WORLD [720p]"
+]
+},
+{
+"id": "Stingray.VIBE.HD.ca2",
+"src": "Stingray.VIBE.HD.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY VIBE",
+"CAN: STINGRAY VIBE [1080p]"
+]
+},
+{
+"id": "Stingray.Hip-Hop/R&amp;B.ca2",
+"src": "Stingray.Hip-Hop/R&amp;B.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY HIP-HOP AND R&B",
+"CAN: STINGRAY HIP-HOP AND R&B [1080p]"
+]
+},
+{
+"id": "Stingray.Nothin’.but.’90s.ca2",
+"src": "Stingray.Nothin’.but.’90s.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY NOTHIN' BUT 90S",
+"CAN: STINGRAY NOTHIN' BUT 90S [1080p]"
+]
+},
+{
+"id": "Stingray.Easy.Listening.ca2",
+"src": "Stingray.Easy.Listening.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY EASY LISTENTING",
+"CAN: STINGRAY EASY LISTENTING [1080p]",
+"STINGRAY EASY LISTENING",
+"CAN: STINGRAY EASY LISTENING [1080p]"
+]
+},
+{
+"id": "Stingray.Country.ca2",
+"src": "Stingray.Country.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY COUNTRY",
+"CAN: STINGRAY COUNTRY [1080p]"
+]
+},
+{
+"id": "Stingray.Classic.Masters.ca2",
+"src": "Stingray.Classic.Masters.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY CLASSIC MASTERS",
+"CAN: STINGRAY CLASSIC MASTERS [1080p]"
+]
+},
+{
+"id": "Stingray.Classic.Rock.ca2",
+"src": "Stingray.Classic.Rock.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY CLASSIC ROCK",
+"CAN: STINGRAY CLASSIC ROCK [1080p]"
+]
+},
+{
+"id": "Stingray.Flashback.’70s.ca2",
+"src": "Stingray.Flashback.’70s.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY FLASHBACK '70S",
+"CAN: STINGRAY FLASHBACK '70S [1080p]"
+]
+},
+{
+"id": "Stingray.Franco.Country.ca2",
+"src": "Stingray.Franco.Country.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY FRANCO COUNTRY",
+"CAN: STINGRAY FRANCO COUNTRY [1080p]"
+]
+},
+{
+"id": "Stingray.Franco.Retro.ca2",
+"src": "Stingray.Franco.Retro.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY FRANCO RETRO",
+"CAN: STINGRAY FRANCO RETRO [1080p]"
+]
+},
+{
+"id": "Stingray.Hit.List.ca2",
+"src": "Stingray.Hit.List.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY HIT LIST",
+"CAN: STINGRAY HIT LIST [1080p]"
+]
+},
+{
+"id": "Stingray.Hits!.ca2",
+"src": "Stingray.Hits!.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY HITS",
+"CAN: STINGRAY HITS [1080p]"
+]
+},
+{
+"id": "Stingray.Le.Palmarès.ca2",
+"src": "Stingray.Le.Palmarès.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY PALMARÈS",
+"CAN: STINGRAY PALMARÈS [1080p]"
+]
+},
+{
+"id": "Stingray.LOUD.ca2",
+"src": "Stingray.LOUD.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY LOUD",
+"CAN: STINGRAY LOUD [720p]"
+]
+},
+{
+"id": "Stingray.Nature.ca2",
+"src": "Stingray.Nature.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY NATURE",
+"CAN: STINGRAY NATURE [1080p]"
+]
+},
+{
+"id": "Stingray.Nostalgie.ca2",
+"src": "Stingray.Nostalgie.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY NOSTALGIE",
+"CAN: STINGRAY NOSTALGIE [1080p]"
+]
+},
+{
+"id": "Stingray.Remember.the.’80s.ca2",
+"src": "Stingray.Remember.the.’80s.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY REMEMBER THE '80S",
+"CAN: STINGRAY REMEMBER THE '80S [1080p]"
+]
+},
+{
+"id": "Stingray.RETRO.ca2",
+"src": "Stingray.RETRO.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY RETRO",
+"CAN: STINGRAY RETRO [720p]"
+]
+},
+{
+"id": "Stingray.Smooth.Jazz.ca2",
+"src": "Stingray.Smooth.Jazz.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY SMOOTH JAZZ",
+"CAN: STINGRAY SMOOTH JAZZ [1080p]"
+]
+},
+{
+"id": "Stingray.The.Blues.ca2",
+"src": "Stingray.The.Blues.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY THE BLUES",
+"CAN: STINGRAY THE BLUES [1080p]"
+]
+},
+{
+"id": "Stingray.The.Chill.Lounge.ca2",
+"src": "Stingray.The.Chill.Lounge.ca2",
+"file": "CA2",
+"names": [
+"STINGRAY THE CHILL LOUNGE",
+"CAN: STINGRAY THE CHILL LOUNGE [1080p]"
+]
+}
+]
