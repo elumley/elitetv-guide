@@ -1,11 +1,11 @@
 """Rebuilds elitetv_test_guide.xml.gz from the public epgshare01 guides, using channel_map.json.
 Runs daily on GitHub. Contains no logins or private data."""
-import json, gzip, re, html, collections, sys, urllib.request, io
+import json, gzip, re, html, collections, sys, urllib.request, io, datetime
 BASE = "https://epgshare01.online/epgshare01/epg_ripper_%s.xml.gz"
-MIN_CHANNELS_WITH_SHOWS = 180   # safety: never publish a mostly-empty guide
+MIN_CHANNELS_WITH_SHOWS = 1100   # safety: never publish a mostly-empty guide
 m = json.load(open("channel_map.json", encoding="utf-8"))
 bysrc = collections.defaultdict(list)
-for x in m: bysrc[x["src"]].append(x["id"])
+for x in m: bysrc[x["src"]].append((x["id"], x.get("shift", 0)))
 progs = collections.defaultdict(list)
 for f in sorted({x["file"] for x in m}):
     req = urllib.request.Request(BASE % f, headers={"User-Agent": "Mozilla/5.0"})
@@ -20,6 +20,12 @@ for f in sorted({x["file"] for x in m}):
             elif cur is not None:
                 buf.append(line)
                 if "</programme>" in line: progs[cur].append("".join(buf)); cur = None
+TS = re.compile(r'(start|stop)="(\d{14}) ([+-]\d{4})"')
+def shift(mo, minutes):
+    t = datetime.datetime.strptime(mo.group(2), "%Y%m%d%H%M%S") + datetime.timedelta(minutes=minutes)
+    return '%s="%s %s"' % (mo.group(1), t.strftime("%Y%m%d%H%M%S"), mo.group(3))
+DROP = re.compile(r'\s*<(credits|rating|star-rating|icon|image|url|video|audio|previously-shown|premiere|new|live|subtitles|country|language|orig-language|length|date|category|review|keyword|last-chance)\b(?:[^>]*/>|.*?</\1>)', re.S)
+KEEP = lambda p: DROP.sub("", p)   # keep title, episode title, description, episode number
 E = lambda s: html.escape(html.unescape(s), quote=True)
 out = ['<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Elite TV Guide">\n']
 for x in m:
@@ -28,8 +34,10 @@ for x in m:
 n = 0
 for src, tids in bysrc.items():
     for p in progs[src]:
-        for tid in tids:
-            out.append(p.replace('channel="%s"' % src, 'channel="%s"' % E(tid), 1)); n += 1
+        for tid, sh in tids:
+            q = p.replace('channel="%s"' % src, 'channel="%s"' % E(tid), 1)
+            if sh: q = TS.sub(lambda mo: shift(mo, sh), q, count=2)
+            out.append(KEEP(q)); n += 1
 out.append("</tv>\n")
 filled = sum(1 for x in m if progs[x["src"]])
 print("channels", len(m), "with shows", filled, "programmes", n)
