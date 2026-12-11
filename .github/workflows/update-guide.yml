@@ -18,10 +18,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build_guide.py
+      - run: python build_guide_es.py
+        continue-on-error: true
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add elitetv_test_guide.xml.gz
+          git add elitetv_test_guide.xml.gz elitetv_guide_es.xml.gz
           if git diff --cached --quiet; then exit 0; fi
           if [ "$(git log -1 --pretty=%s)" = "Daily guide update" ]; then
             git commit --amend --no-edit
