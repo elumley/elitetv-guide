@@ -1,551 +1,551 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="Elite TV Guide (test)">
   <channel id="AandE.ca">
-    <display-name>A&amp;E [720p]</display-name>
+    <display-name>A&amp;E</display-name>
     <display-name>CAN: A&amp;E [720p]</display-name>
   </channel>
   <channel id="AMC.ca">
-    <display-name>AMC [720p]</display-name>
+    <display-name>AMC</display-name>
     <display-name>CAN: AMC [720p]</display-name>
   </channel>
   <channel id="BBCEarth.ca">
-    <display-name>BBC EARTH [720p]</display-name>
+    <display-name>BBC EARTH</display-name>
     <display-name>CAN: BBC EARTH [720p]</display-name>
   </channel>
   <channel id="ca.CBC News Network">
-    <display-name>CBC NEWS [720p]</display-name>
+    <display-name>CBC NEWS</display-name>
     <display-name>CAN: CBC NEWS [720p]</display-name>
   </channel>
   <channel id="CFJC.ca2">
-    <display-name>CF JC [720p]</display-name>
+    <display-name>CF JC</display-name>
     <display-name>CAN: CF JC [720p]</display-name>
   </channel>
   <channel id="us.Al Jazeera">
-    <display-name>AL JAZEERA ENGLISH [720p]</display-name>
+    <display-name>AL JAZEERA ENGLISH</display-name>
     <display-name>CAN: AL JAZEERA ENGLISH [720p]</display-name>
   </channel>
   <channel id="CottageLife.ca">
-    <display-name>COTTAGE LIFE [720p]</display-name>
+    <display-name>COTTAGE LIFE</display-name>
     <display-name>CAN: COTTAGE LIFE [720p]</display-name>
   </channel>
   <channel id="CTVComedy.ca">
-    <display-name>CTV COMEDY CHANNEL [720p]</display-name>
+    <display-name>CTV COMEDY CHANNEL</display-name>
     <display-name>CAN: CTV COMEDY CHANNEL [720p]</display-name>
   </channel>
   <channel id="CTV.COMEDY.CHANNEL.WEST.ca2">
-    <display-name>CTV COMEDY CHANNEL WEST [720p]</display-name>
+    <display-name>CTV COMEDY CHANNEL WEST</display-name>
     <display-name>CAN: CTV COMEDY CHANNEL WEST [720p]</display-name>
   </channel>
   <channel id="CTV.DRAMA.CHANNEL.ca2">
-    <display-name>CTV DRAMA CHANNEL [720p]</display-name>
+    <display-name>CTV DRAMA CHANNEL</display-name>
     <display-name>CAN: CTV DRAMA CHANNEL [720p]</display-name>
   </channel>
   <channel id="CTVDrama.ca">
-    <display-name>CTV DRAMA [720p]</display-name>
+    <display-name>CTV DRAMA</display-name>
     <display-name>CAN: CTV DRAMA [720p]</display-name>
   </channel>
   <channel id="CTVLife.ca">
-    <display-name>CTV LIFE CHANNEL [720p]</display-name>
+    <display-name>CTV LIFE CHANNEL</display-name>
     <display-name>CAN: CTV LIFE CHANNEL [720p]</display-name>
   </channel>
   <channel id="ca.CTV News Channel">
-    <display-name>CTV NEWS [720p]</display-name>
+    <display-name>CTV NEWS</display-name>
     <display-name>CAN: CTV NEWS [720p]</display-name>
   </channel>
   <channel id="CFRN.ca">
-    <display-name>CTV EDMONTON [720p]</display-name>
+    <display-name>CTV EDMONTON</display-name>
     <display-name>CAN: CTV EDMONTON [720p]</display-name>
   </channel>
   <channel id="CTVSciFi.ca">
-    <display-name>CTV SCIFI [720p]</display-name>
+    <display-name>CTV SCIFI</display-name>
     <display-name>CAN: CTV SCIFI [720p]</display-name>
   </channel>
   <channel id="ca.Fox News">
-    <display-name>FOX NEWS [720p]</display-name>
+    <display-name>FOX NEWS</display-name>
     <display-name>CAN: FOX NEWS [720p]</display-name>
   </channel>
   <channel id="Global.Calgary.ca2">
-    <display-name>GLOBAL CALGARY [1080p]</display-name>
+    <display-name>GLOBAL CALGARY</display-name>
     <display-name>CAN: GLOBAL CALGARY [1080p]</display-name>
   </channel>
   <channel id="BBCFirst.ca">
-    <display-name>BBC FIRST [720p]</display-name>
+    <display-name>BBC FIRST</display-name>
     <display-name>CAN: BBC FIRST [720p]</display-name>
   </channel>
   <channel id="Daystar.us">
-    <display-name>DAYSTAR TV [720p]</display-name>
+    <display-name>DAYSTAR TV</display-name>
     <display-name>CAN: DAYSTAR TV [720p]</display-name>
   </channel>
   <channel id="DejaView.ca">
-    <display-name>DEJAVIEW [1080p]</display-name>
+    <display-name>DEJAVIEW</display-name>
     <display-name>CAN: DEJAVIEW [1080p]</display-name>
   </channel>
   <channel id="GameTV.ca">
-    <display-name>GAMETV [720p]</display-name>
+    <display-name>GAMETV</display-name>
     <display-name>CAN: GAMETV [720p]</display-name>
   </channel>
   <channel id="GameShowNetwork.us">
-    <display-name>GAME SHOW NETWORK [720p]</display-name>
+    <display-name>GAME SHOW NETWORK</display-name>
     <display-name>CAN: GAME SHOW NETWORK [720p]</display-name>
   </channel>
   <channel id="KTLA.ca2">
-    <display-name>KTLA [720p]</display-name>
+    <display-name>KTLA</display-name>
     <display-name>CAN: KTLA [720p]</display-name>
   </channel>
   <channel id="OMNI1.ca">
-    <display-name>OMNI 1 [720p]</display-name>
+    <display-name>OMNI 1</display-name>
     <display-name>CAN: OMNI 1 [720p]</display-name>
   </channel>
   <channel id="OMNI2.HD.ca2">
-    <display-name>OMNI 2 [720p]</display-name>
+    <display-name>OMNI 2</display-name>
     <display-name>CAN: OMNI 2 [720p]</display-name>
   </channel>
   <channel id="OMNI.East.HD.ca2">
-    <display-name>OMNI EAST [720p]</display-name>
+    <display-name>OMNI EAST</display-name>
     <display-name>CAN: OMNI EAST [720p]</display-name>
   </channel>
   <channel id="OMNI.Vancouver.ca2">
-    <display-name>OMNI VANCOUVER [720p]</display-name>
+    <display-name>OMNI VANCOUVER</display-name>
     <display-name>CAN: OMNI VANCOUVER [720p]</display-name>
   </channel>
   <channel id="TVO.ca2">
-    <display-name>TVO [720p]</display-name>
+    <display-name>TVO</display-name>
     <display-name>CAN: TVO [720p]</display-name>
   </channel>
   <channel id="Vision.ca">
-    <display-name>VISION [720p]</display-name>
+    <display-name>VISION</display-name>
     <display-name>CAN: VISION [720p]</display-name>
   </channel>
   <channel id="Adult.Swim.ca2">
-    <display-name>ADULT SWIM [720p]</display-name>
+    <display-name>ADULT SWIM</display-name>
     <display-name>CAN: ADULT SWIM [720p]</display-name>
   </channel>
   <channel id="InvestigationDiscovery.ca">
-    <display-name>INVESTIGATION DISCOVERY [720p]</display-name>
+    <display-name>INVESTIGATION DISCOVERY</display-name>
     <display-name>CAN: INVESTIGATION DISCOVERY [720p]</display-name>
   </channel>
   <channel id="DiscoveryChannel.ca">
-    <display-name>DISCOVERY [720p]</display-name>
+    <display-name>DISCOVERY</display-name>
     <display-name>CAN: DISCOVERY [720p]</display-name>
   </channel>
   <channel id="DocumentaryChannel.ca">
-    <display-name>DOCUMENTARY [720p]</display-name>
+    <display-name>DOCUMENTARY</display-name>
     <display-name>CAN: DOCUMENTARY [720p]</display-name>
   </channel>
   <channel id="Dtour.ca">
-    <display-name>DTOUR [720p]</display-name>
+    <display-name>DTOUR</display-name>
     <display-name>CAN: DTOUR [720p]</display-name>
   </channel>
   <channel id="FoodNetwork.ca">
-    <display-name>FOOD NETWORK [720p]</display-name>
+    <display-name>FOOD NETWORK</display-name>
     <display-name>CAN: FOOD NETWORK [720p]</display-name>
   </channel>
   <channel id="History2.ca">
-    <display-name>HISTORY 2 [720p]</display-name>
+    <display-name>HISTORY 2</display-name>
     <display-name>CAN: HISTORY 2 [720p]</display-name>
   </channel>
   <channel id="HistoryChannel.ca">
-    <display-name>HISTORY [720p]</display-name>
+    <display-name>HISTORY</display-name>
     <display-name>CAN: HISTORY [720p]</display-name>
   </channel>
   <channel id="HLN.ca">
-    <display-name>HLN [720p]</display-name>
+    <display-name>HLN</display-name>
     <display-name>CAN: HLN [720p]</display-name>
   </channel>
   <channel id="LoveNature.ca">
-    <display-name>LOVE NATURE [720p]</display-name>
+    <display-name>LOVE NATURE</display-name>
     <display-name>CAN: LOVE NATURE [720p]</display-name>
   </channel>
   <channel id="ca.Slice">
-    <display-name>SLICE [720p]</display-name>
+    <display-name>SLICE</display-name>
     <display-name>CAN: SLICE [720p]</display-name>
   </channel>
   <channel id="Smithsonian.ca">
-    <display-name>SMITHSONIAN [720p]</display-name>
+    <display-name>SMITHSONIAN</display-name>
     <display-name>CAN: SMITHSONIAN [720p]</display-name>
   </channel>
   <channel id="Sportsman.Channel.ca2">
-    <display-name>SPORTSMAN [720p]</display-name>
+    <display-name>SPORTSMAN</display-name>
     <display-name>CAN: SPORTSMAN [720p]</display-name>
   </channel>
   <channel id="WILD.TV.ca2">
-    <display-name>WILD TV [720p]</display-name>
+    <display-name>WILD TV</display-name>
     <display-name>CAN: WILD TV [720p]</display-name>
   </channel>
   <channel id="FXNow.ca">
-    <display-name>FX [720p]</display-name>
+    <display-name>FX</display-name>
     <display-name>CAN: FX [720p]</display-name>
   </channel>
   <channel id="FXX.ca">
-    <display-name>FXX [720p]</display-name>
+    <display-name>FXX</display-name>
     <display-name>CAN: FXX [720p]</display-name>
   </channel>
   <channel id="HBO.ca">
-    <display-name>HBO 1 [720p]</display-name>
+    <display-name>HBO 1</display-name>
     <display-name>CAN: HBO 1 [720p]</display-name>
   </channel>
   <channel id="Zee.TV.Canada.ca2">
-    <display-name>ZEE TV CANADA [1080p]</display-name>
+    <display-name>ZEE TV CANADA</display-name>
     <display-name>CAN: ZEE TV CANADA [1080p]</display-name>
   </channel>
   <channel id="LifetimeTV.ca">
-    <display-name>LIFETIME [720p]</display-name>
+    <display-name>LIFETIME</display-name>
     <display-name>CAN: LIFETIME [720p]</display-name>
   </channel>
   <channel id="Makeful.ca">
-    <display-name>MAKEFUL [720p]</display-name>
+    <display-name>MAKEFUL</display-name>
     <display-name>CAN: MAKEFUL [720p]</display-name>
   </channel>
   <channel id="MovieTime.ca">
-    <display-name>MOVIETIME [720p]</display-name>
+    <display-name>MOVIETIME</display-name>
     <display-name>CAN: MOVIETIME [720p]</display-name>
   </channel>
   <channel id="ca.Much Music HD">
-    <display-name>MUCH MUSIC [720p]</display-name>
+    <display-name>MUCH MUSIC</display-name>
     <display-name>CAN: MUCH MUSIC [720p]</display-name>
   </channel>
   <channel id="ca.CJON (NTV) St-John, NL HD">
-    <display-name>NTV [720p]</display-name>
+    <display-name>NTV</display-name>
     <display-name>CAN: NTV [720p]</display-name>
   </channel>
   <channel id="Showcase.ca">
-    <display-name>SHOWCASE [720p]</display-name>
+    <display-name>SHOWCASE</display-name>
     <display-name>CAN: SHOWCASE [720p]</display-name>
   </channel>
   <channel id="Silver.Screen.Classics.ca2">
-    <display-name>SILVER SCREEN CLASSICS [720p]</display-name>
+    <display-name>SILVER SCREEN CLASSICS</display-name>
     <display-name>CAN: SILVER SCREEN CLASSICS [720p]</display-name>
   </channel>
   <channel id="ca.starz1-east">
-    <display-name>STARZ 1 [720p]</display-name>
+    <display-name>STARZ 1</display-name>
     <display-name>CAN: STARZ 1 [720p]</display-name>
   </channel>
   <channel id="ca.starz2-east">
-    <display-name>STARZ 2 [720p]</display-name>
+    <display-name>STARZ 2</display-name>
     <display-name>CAN: STARZ 2 [720p]</display-name>
   </channel>
   <channel id="SuperChannelFuse.ca">
-    <display-name>SUPER CHANNEL FUSE [720p]</display-name>
+    <display-name>SUPER CHANNEL FUSE</display-name>
     <display-name>CAN: SUPER CHANNEL FUSE [720p]</display-name>
   </channel>
   <channel id="SuperChannelHeartHome.ca">
-    <display-name>SUPER CHANNEL HEART AND HOME [720p]</display-name>
+    <display-name>SUPER CHANNEL HEART AND HOME</display-name>
     <display-name>CAN: SUPER CHANNEL HEART AND HOME [720p]</display-name>
   </channel>
   <channel id="SuperChannelVAULT.ca">
-    <display-name>SUPER CHANNEL VAULT [720p]</display-name>
+    <display-name>SUPER CHANNEL VAULT</display-name>
     <display-name>CAN: SUPER CHANNEL VAULT [720p]</display-name>
   </channel>
   <channel id="Crave1.ca">
-    <display-name>CRAVE 1 [720p]</display-name>
+    <display-name>CRAVE 1</display-name>
     <display-name>CAN: CRAVE 1 [720p]</display-name>
   </channel>
   <channel id="Crave2.ca">
-    <display-name>CRAVE 2 [720p]</display-name>
+    <display-name>CRAVE 2</display-name>
     <display-name>CAN: CRAVE 2 [720p]</display-name>
   </channel>
   <channel id="Crave3.ca">
-    <display-name>CRAVE 3 [720p]</display-name>
+    <display-name>CRAVE 3</display-name>
     <display-name>CAN: CRAVE 3 [720p]</display-name>
   </channel>
   <channel id="Crave4.ca">
-    <display-name>CRAVE 4 [720p]</display-name>
+    <display-name>CRAVE 4</display-name>
     <display-name>CAN: CRAVE 4 [720p]</display-name>
   </channel>
   <channel id="WNetwork.ca">
-    <display-name>W NETWORK [720p]</display-name>
+    <display-name>W NETWORK</display-name>
     <display-name>CAN: W NETWORK [720p]</display-name>
   </channel>
   <channel id="TodaysShoppingChoice.ca">
-    <display-name>TSC [720p]</display-name>
+    <display-name>TSC</display-name>
     <display-name>CAN: TSC [720p]</display-name>
   </channel>
   <channel id="The.News.Forum.ca2">
-    <display-name>THE NEWS FORUM [1080p]</display-name>
+    <display-name>THE NEWS FORUM</display-name>
     <display-name>CAN: THE NEWS FORUM [1080p]</display-name>
   </channel>
   <channel id="CA| YTV E">
-    <display-name>YTV EAST [720p]</display-name>
+    <display-name>YTV EAST</display-name>
     <display-name>CAN: YTV EAST [720p]</display-name>
   </channel>
   <channel id="Treehouse.ca">
-    <display-name>TREEHOUSE [720p]</display-name>
+    <display-name>TREEHOUSE</display-name>
     <display-name>CAN: TREEHOUSE [720p]</display-name>
   </channel>
   <channel id="DisneyChannel.ca">
-    <display-name>DISNEY CHANNEL [720p]</display-name>
+    <display-name>DISNEY CHANNEL</display-name>
     <display-name>CAN: DISNEY CHANNEL [720p]</display-name>
   </channel>
   <channel id="Boomerang.us">
-    <display-name>BOOMERANG [720p]</display-name>
+    <display-name>BOOMERANG</display-name>
     <display-name>CAN: BOOMERANG [720p]</display-name>
   </channel>
   <channel id="CartoonNetwork.ca">
-    <display-name>CARTOON NETWORK [720p]</display-name>
+    <display-name>CARTOON NETWORK</display-name>
     <display-name>CAN: CARTOON NETWORK [720p]</display-name>
   </channel>
   <channel id="ca.CBC (CBRT) Calgary, AB">
-    <display-name>CBC CALGARY [720p]</display-name>
+    <display-name>CBC CALGARY</display-name>
     <display-name>CAN: CBC CALGARY [720p]</display-name>
   </channel>
   <channel id="CBXT.ca">
-    <display-name>CBC EDMONTON [720p]</display-name>
+    <display-name>CBC EDMONTON</display-name>
     <display-name>CAN: CBC EDMONTON [720p]</display-name>
   </channel>
   <channel id="CBHT.ca">
-    <display-name>CBC HALIFAX [720p]</display-name>
+    <display-name>CBC HALIFAX</display-name>
     <display-name>CAN: CBC HALIFAX [720p]</display-name>
   </channel>
   <channel id="CBCOttawa.ca">
-    <display-name>CBC OTTAWA [720p]</display-name>
+    <display-name>CBC OTTAWA</display-name>
     <display-name>CAN: CBC OTTAWA [720p]</display-name>
   </channel>
   <channel id="us.CBC (CBNT) St-John">
-    <display-name>CBC ST JOHNS [720p]</display-name>
+    <display-name>CBC ST JOHNS</display-name>
     <display-name>CAN: CBC ST JOHNS [720p]</display-name>
   </channel>
   <channel id="CBC.ca">
-    <display-name>CBC TORONTO [720p]</display-name>
+    <display-name>CBC TORONTO</display-name>
     <display-name>CAN: CBC TORONTO [720p]</display-name>
   </channel>
   <channel id="CBUT.ca">
-    <display-name>CBC VANCOUVER [720p]</display-name>
+    <display-name>CBC VANCOUVER</display-name>
     <display-name>CAN: CBC VANCOUVER [720p]</display-name>
   </channel>
   <channel id="CBWT.ca">
-    <display-name>CBC WINNIPEG [720p]</display-name>
+    <display-name>CBC WINNIPEG</display-name>
     <display-name>CAN: CBC WINNIPEG [720p]</display-name>
   </channel>
   <channel id="ca.CTV (CFCN) Calgary, AB HD">
-    <display-name>CTV CALGARY [720p]</display-name>
+    <display-name>CTV CALGARY</display-name>
     <display-name>CAN: CTV CALGARY [720p]</display-name>
   </channel>
   <channel id="ca.CTV (CJCH) Halifax">
-    <display-name>CTV HALIFAX [720p]</display-name>
+    <display-name>CTV HALIFAX</display-name>
     <display-name>CAN: CTV HALIFAX [720p]</display-name>
   </channel>
   <channel id="CTVNews.ca">
-    <display-name>CTV NEWS NETWORK [720p]</display-name>
+    <display-name>CTV NEWS NETWORK</display-name>
     <display-name>CAN: CTV NEWS NETWORK [720p]</display-name>
   </channel>
   <channel id="CTV.Prince.Albert.ca2">
-    <display-name>CTV PRINCE ALBERT [720p]</display-name>
+    <display-name>CTV PRINCE ALBERT</display-name>
     <display-name>CAN: CTV PRINCE ALBERT [720p]</display-name>
   </channel>
   <channel id="CKCK.ca">
-    <display-name>CTV REGINA [720p]</display-name>
+    <display-name>CTV REGINA</display-name>
     <display-name>CAN: CTV REGINA [720p]</display-name>
   </channel>
   <channel id="CTVToronto.ca">
-    <display-name>CTV TORONTO [720p]</display-name>
+    <display-name>CTV TORONTO</display-name>
     <display-name>CAN: CTV TORONTO [720p]</display-name>
   </channel>
   <channel id="CTVVancouver.ca">
-    <display-name>CTV VANCOUVER [720p]</display-name>
+    <display-name>CTV VANCOUVER</display-name>
     <display-name>CAN: CTV VANCOUVER [720p]</display-name>
   </channel>
   <channel id="CHMI.ca">
-    <display-name>CTV WINNIPEG [720p]</display-name>
+    <display-name>CTV WINNIPEG</display-name>
     <display-name>CAN: CTV WINNIPEG [720p]</display-name>
   </channel>
   <channel id="GlobalBC.ca">
-    <display-name>GLOBAL BC [1080p]</display-name>
+    <display-name>GLOBAL BC</display-name>
     <display-name>CAN: GLOBAL BC [1080p]</display-name>
   </channel>
   <channel id="CITV.ca">
-    <display-name>GLOBAL EDMONTON [720p]</display-name>
+    <display-name>GLOBAL EDMONTON</display-name>
     <display-name>CAN: GLOBAL EDMONTON [720p]</display-name>
   </channel>
   <channel id="GlobalMontrealCKMI.ca">
-    <display-name>GLOBAL MONTREAL [720p]</display-name>
+    <display-name>GLOBAL MONTREAL</display-name>
     <display-name>CAN: GLOBAL MONTREAL [720p]</display-name>
   </channel>
   <channel id="ca.Global (CIII-DT-41) Toronto">
-    <display-name>GLOBAL TORONTO [720p]</display-name>
+    <display-name>GLOBAL TORONTO</display-name>
     <display-name>CAN: GLOBAL TORONTO [720p]</display-name>
   </channel>
   <channel id="Global.Okanagan.ca2">
-    <display-name>GLOBAL OKANAGAN [720p]</display-name>
+    <display-name>GLOBAL OKANAGAN</display-name>
     <display-name>CAN: GLOBAL OKANAGAN [720p]</display-name>
   </channel>
   <channel id="CFSK.ca">
-    <display-name>GLOBAL SASKATOON [720p]</display-name>
+    <display-name>GLOBAL SASKATOON</display-name>
     <display-name>CAN: GLOBAL SASKATOON [720p]</display-name>
   </channel>
   <channel id="Global.Maritimes.(CIHF).ca2">
-    <display-name>GLOBAL MARITIMES [720p]</display-name>
+    <display-name>GLOBAL MARITIMES</display-name>
     <display-name>CAN: GLOBAL MARITIMES [720p]</display-name>
   </channel>
   <channel id="CFRE.ca">
-    <display-name>GLOBAL REGINA [720p]</display-name>
+    <display-name>GLOBAL REGINA</display-name>
     <display-name>CAN: GLOBAL REGINA [720p]</display-name>
   </channel>
   <channel id="Cable.14.ca2">
-    <display-name>CABLE 14 [1080p]</display-name>
+    <display-name>CABLE 14</display-name>
     <display-name>CAN: CABLE 14 [1080p]</display-name>
   </channel>
   <channel id="TSN1.ca">
-    <display-name>TSN1 [1080p]</display-name>
+    <display-name>TSN1</display-name>
     <display-name>CAN: TSN1 [1080p]</display-name>
-    <display-name>TSN 1 [720p]</display-name>
+    <display-name>TSN 1</display-name>
     <display-name>CAN: TSN 1 [720p]</display-name>
   </channel>
   <channel id="TSN2.ca">
-    <display-name>TSN2 [1080p]</display-name>
+    <display-name>TSN2</display-name>
     <display-name>CAN: TSN2 [1080p]</display-name>
-    <display-name>TSN 2 [720p]</display-name>
+    <display-name>TSN 2</display-name>
     <display-name>CAN: TSN 2 [720p]</display-name>
   </channel>
   <channel id="TSN3.ca">
-    <display-name>TSN3 [1080p]</display-name>
+    <display-name>TSN3</display-name>
     <display-name>CAN: TSN3 [1080p]</display-name>
-    <display-name>TSN 3 [720p]</display-name>
+    <display-name>TSN 3</display-name>
     <display-name>CAN: TSN 3 [720p]</display-name>
   </channel>
   <channel id="TSN4.ca">
-    <display-name>TSN4 [1080p]</display-name>
+    <display-name>TSN4</display-name>
     <display-name>CAN: TSN4 [1080p]</display-name>
-    <display-name>TSN 4 [720p]</display-name>
+    <display-name>TSN 4</display-name>
     <display-name>CAN: TSN 4 [720p]</display-name>
   </channel>
   <channel id="TSN5.ca">
-    <display-name>TSN5 [1080p]</display-name>
+    <display-name>TSN5</display-name>
     <display-name>CAN: TSN5 [1080p]</display-name>
-    <display-name>TSN 5 [720p]</display-name>
+    <display-name>TSN 5</display-name>
     <display-name>CAN: TSN 5 [720p]</display-name>
   </channel>
   <channel id="OneSoccer.ca">
-    <display-name>ONE SOCCER [720p]</display-name>
+    <display-name>ONE SOCCER</display-name>
     <display-name>CAN: ONE SOCCER [720p]</display-name>
   </channel>
   <channel id="REV.TV.Canada.ca2">
-    <display-name>REV TV [1080p]</display-name>
+    <display-name>REV TV</display-name>
     <display-name>CAN: REV TV [1080p]</display-name>
   </channel>
   <channel id="ca.fox-sports-racing">
-    <display-name>FOX SPORTS RACING [1080p]</display-name>
+    <display-name>FOX SPORTS RACING</display-name>
     <display-name>CAN: FOX SPORTS RACING [1080p]</display-name>
   </channel>
   <channel id="NBATV.ca">
-    <display-name>NBA TV [1080p]</display-name>
+    <display-name>NBA TV</display-name>
     <display-name>CAN: NBA TV [1080p]</display-name>
   </channel>
   <channel id="HPItv.ca">
-    <display-name>HPITV [1080p]</display-name>
+    <display-name>HPITV</display-name>
     <display-name>CAN: HPITV [1080p]</display-name>
-    <display-name>HPITV EAST [1080p]</display-name>
+    <display-name>HPITV EAST</display-name>
     <display-name>CAN: HPITV EAST [1080p]</display-name>
   </channel>
   <channel id="HPItvInternational.ca">
-    <display-name>HPITV INTERNATIONAL [1080p]</display-name>
+    <display-name>HPITV INTERNATIONAL</display-name>
     <display-name>CAN: HPITV INTERNATIONAL [1080p]</display-name>
   </channel>
   <channel id="SportsnetEast.ca">
-    <display-name>SPORTSNET EAST [1080p]</display-name>
+    <display-name>SPORTSNET EAST</display-name>
     <display-name>CAN: SPORTSNET EAST [1080p]</display-name>
-    <display-name>SPORTSNET EAST [720p]</display-name>
+    <display-name>SPORTSNET EAST</display-name>
     <display-name>CAN: SPORTSNET EAST [720p]</display-name>
   </channel>
   <channel id="SportsnetWest.ca">
-    <display-name>SPORTSNET WEST [1080p]</display-name>
+    <display-name>SPORTSNET WEST</display-name>
     <display-name>CAN: SPORTSNET WEST [1080p]</display-name>
-    <display-name>SPORTSNET WEST [720p]</display-name>
+    <display-name>SPORTSNET WEST</display-name>
     <display-name>CAN: SPORTSNET WEST [720p]</display-name>
   </channel>
   <channel id="SportsnetOne.ca">
-    <display-name>SPORTSNET ONE [1080p]</display-name>
+    <display-name>SPORTSNET ONE</display-name>
     <display-name>CAN: SPORTSNET ONE [1080p]</display-name>
   </channel>
   <channel id="Sportsnet.One.ca2">
-    <display-name>SPORTSNET ONE [720p]</display-name>
+    <display-name>SPORTSNET ONE</display-name>
     <display-name>CAN: SPORTSNET ONE [720p]</display-name>
   </channel>
   <channel id="SportsnetOntario.ca">
-    <display-name>SPORTSNET ONTARIO [1080p]</display-name>
+    <display-name>SPORTSNET ONTARIO</display-name>
     <display-name>CAN: SPORTSNET ONTARIO [1080p]</display-name>
-    <display-name>SPORTSNET ONTARIO [720p]</display-name>
+    <display-name>SPORTSNET ONTARIO</display-name>
     <display-name>CAN: SPORTSNET ONTARIO [720p]</display-name>
   </channel>
   <channel id="SportsnetWorld.ca">
-    <display-name>SPORTSNET WORLD [1080p]</display-name>
+    <display-name>SPORTSNET WORLD</display-name>
     <display-name>CAN: SPORTSNET WORLD [1080p]</display-name>
-    <display-name>SPORTSNET WORLD [720p]</display-name>
+    <display-name>SPORTSNET WORLD</display-name>
     <display-name>CAN: SPORTSNET WORLD [720p]</display-name>
   </channel>
   <channel id="Stingray.VIBE.HD.ca2">
-    <display-name>STINGRAY VIBE [1080p]</display-name>
+    <display-name>STINGRAY VIBE</display-name>
     <display-name>CAN: STINGRAY VIBE [1080p]</display-name>
   </channel>
   <channel id="Stingray.Nothin’.but.’90s.ca2">
-    <display-name>STINGRAY NOTHIN&#x27; BUT 90S [1080p]</display-name>
+    <display-name>STINGRAY NOTHIN&#x27; BUT 90S</display-name>
     <display-name>CAN: STINGRAY NOTHIN&#x27; BUT 90S [1080p]</display-name>
   </channel>
   <channel id="Stingray.Country.ca2">
-    <display-name>STINGRAY COUNTRY [1080p]</display-name>
+    <display-name>STINGRAY COUNTRY</display-name>
     <display-name>CAN: STINGRAY COUNTRY [1080p]</display-name>
   </channel>
   <channel id="Stingray.Classic.Masters.ca2">
-    <display-name>STINGRAY CLASSIC MASTERS [1080p]</display-name>
+    <display-name>STINGRAY CLASSIC MASTERS</display-name>
     <display-name>CAN: STINGRAY CLASSIC MASTERS [1080p]</display-name>
   </channel>
   <channel id="Stingray.Classic.Rock.ca2">
-    <display-name>STINGRAY CLASSIC ROCK [1080p]</display-name>
+    <display-name>STINGRAY CLASSIC ROCK</display-name>
     <display-name>CAN: STINGRAY CLASSIC ROCK [1080p]</display-name>
   </channel>
   <channel id="Stingray.Easy.Listening.ca2">
-    <display-name>STINGRAY EASY LISTENING [1080p]</display-name>
+    <display-name>STINGRAY EASY LISTENING</display-name>
     <display-name>CAN: STINGRAY EASY LISTENING [1080p]</display-name>
   </channel>
   <channel id="Stingray.Flashback.’70s.ca2">
-    <display-name>STINGRAY FLASHBACK &#x27;70S [1080p]</display-name>
+    <display-name>STINGRAY FLASHBACK &#x27;70S</display-name>
     <display-name>CAN: STINGRAY FLASHBACK &#x27;70S [1080p]</display-name>
   </channel>
   <channel id="Stingray.Franco.Country.ca2">
-    <display-name>STINGRAY FRANCO COUNTRY [1080p]</display-name>
+    <display-name>STINGRAY FRANCO COUNTRY</display-name>
     <display-name>CAN: STINGRAY FRANCO COUNTRY [1080p]</display-name>
   </channel>
   <channel id="Stingray.Franco.Retro.ca2">
-    <display-name>STINGRAY FRANCO RETRO [1080p]</display-name>
+    <display-name>STINGRAY FRANCO RETRO</display-name>
     <display-name>CAN: STINGRAY FRANCO RETRO [1080p]</display-name>
   </channel>
   <channel id="Stingray.Hit.List.ca2">
-    <display-name>STINGRAY HIT LIST [1080p]</display-name>
+    <display-name>STINGRAY HIT LIST</display-name>
     <display-name>CAN: STINGRAY HIT LIST [1080p]</display-name>
   </channel>
   <channel id="Stingray.Hits!.ca2">
-    <display-name>STINGRAY HITS [1080p]</display-name>
+    <display-name>STINGRAY HITS</display-name>
     <display-name>CAN: STINGRAY HITS [1080p]</display-name>
   </channel>
   <channel id="Stingray.LOUD.ca2">
-    <display-name>STINGRAY LOUD [720p]</display-name>
+    <display-name>STINGRAY LOUD</display-name>
     <display-name>CAN: STINGRAY LOUD [720p]</display-name>
   </channel>
   <channel id="Stingray.Nature.ca2">
-    <display-name>STINGRAY NATURE [1080p]</display-name>
+    <display-name>STINGRAY NATURE</display-name>
     <display-name>CAN: STINGRAY NATURE [1080p]</display-name>
   </channel>
   <channel id="Stingray.Nostalgie.ca2">
-    <display-name>STINGRAY NOSTALGIE [1080p]</display-name>
+    <display-name>STINGRAY NOSTALGIE</display-name>
     <display-name>CAN: STINGRAY NOSTALGIE [1080p]</display-name>
   </channel>
   <channel id="Stingray.Remember.the.’80s.ca2">
-    <display-name>STINGRAY REMEMBER THE &#x27;80S [1080p]</display-name>
+    <display-name>STINGRAY REMEMBER THE &#x27;80S</display-name>
     <display-name>CAN: STINGRAY REMEMBER THE &#x27;80S [1080p]</display-name>
   </channel>
   <channel id="Stingray.RETRO.ca2">
-    <display-name>STINGRAY RETRO [720p]</display-name>
+    <display-name>STINGRAY RETRO</display-name>
     <display-name>CAN: STINGRAY RETRO [720p]</display-name>
   </channel>
   <channel id="Stingray.Smooth.Jazz.ca2">
-    <display-name>STINGRAY SMOOTH JAZZ [1080p]</display-name>
+    <display-name>STINGRAY SMOOTH JAZZ</display-name>
     <display-name>CAN: STINGRAY SMOOTH JAZZ [1080p]</display-name>
   </channel>
   <channel id="Stingray.The.Blues.ca2">
-    <display-name>STINGRAY THE BLUES [1080p]</display-name>
+    <display-name>STINGRAY THE BLUES</display-name>
     <display-name>CAN: STINGRAY THE BLUES [1080p]</display-name>
   </channel>
   <channel id="Stingray.The.Chill.Lounge.ca2">
-    <display-name>STINGRAY THE CHILL LOUNGE [1080p]</display-name>
+    <display-name>STINGRAY THE CHILL LOUNGE</display-name>
     <display-name>CAN: STINGRAY THE CHILL LOUNGE [1080p]</display-name>
   </channel>
   <programme channel="AandE.ca" start="20261210050300 +0000" stop="20261210060300 +0000">
