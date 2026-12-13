@@ -18990,5 +18990,68 @@
   "file": "US2",
   "names": [],
   "shift": 0
+ },
+ {
+  "id": "willow",
+  "src": "Willow.Cricket.HD.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "nbcsportsnetwork.us",
+  "src": "NBC.Sports.Now.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "arizonasfamilysports.us",
+  "src": "Arizona.Family.Sports.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "chsn.us",
+  "src": "CHSN.Chicago.Sports.Network.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "gameplus.us",
+  "src": "Game+.Game.Plus.HD.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "hbcugo.us",
+  "src": "HBCUGO.SPORTS.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "nesn.us",
+  "src": "NESN+.New.England.Sports.Network.Plus.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "bigtenoverflow.us",
+  "src": "Big.Ten.Network.Overflow.HD.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "sportsnetpittsburgh.us",
+  "src": "SportsNet.Pittsburgh.HD.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
  }
 ]
