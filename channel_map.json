@@ -2479,7 +2479,7 @@
  },
  {
   "id": "bravowest.us",
-  "src": "West.TV.us2",
+  "src": "Bravo.(Pacific).us2",
   "file": "US2",
   "names": [
    "BRAVO (WEST)",
@@ -2612,7 +2612,7 @@
  },
  {
   "id": "magnolianetwork.us",
-  "src": "West.TV.us2",
+  "src": "Magnolia.Network.HD.us2",
   "file": "US2",
   "names": [
    "MAGNOLIA (WEST)",
@@ -2836,7 +2836,7 @@
  },
  {
   "id": "West.TV.us2",
-  "src": "West.TV.us2",
+  "src": "NewsNation.us2",
   "file": "US2",
   "names": [
    "NEWS NATION (WEST)",
@@ -3307,7 +3307,7 @@
  },
  {
   "id": "foodnetwork.us",
-  "src": "West.TV.us2",
+  "src": "Food.Network.HD.us2",
   "file": "US2",
   "names": [
    "FOOD NETWORK (EAST)",
@@ -4076,7 +4076,7 @@
  },
  {
   "id": "travelwest.us",
-  "src": "West.TV.us2",
+  "src": "The.Travel.Channel.HD.(Pacific).us2",
   "file": "US2",
   "names": [
    "TRAVEL WEST",
@@ -4228,7 +4228,7 @@
  },
  {
   "id": "disneychannel.us",
-  "src": "West.TV.us2",
+  "src": "Disney.Channel.HD.us2",
   "file": "US2",
   "names": [
    "DISNEY CHANNEL (WEST)",
@@ -4240,7 +4240,7 @@
  },
  {
   "id": "disneyjunior.us",
-  "src": "West.TV.us2",
+  "src": "Disney.Junior.HD.us2",
   "file": "US2",
   "names": [
    "DISNEY JUNIOR (EAST)",
@@ -5134,7 +5134,7 @@
  },
  {
   "id": "moremax.us",
-  "src": "West.TV.us2",
+  "src": "Cinemax.Hits.us2",
   "file": "US2",
   "names": [
    "CINEMAX MORE MAX WEST",
@@ -5158,7 +5158,7 @@
  },
  {
   "id": "bet.us",
-  "src": "West.TV.us2",
+  "src": "BET.HD.us2",
   "file": "US2",
   "names": [
    "BET (EAST)",
@@ -5731,7 +5731,7 @@
  },
  {
   "id": "showtime2.us",
-  "src": "West.TV.us2",
+  "src": "Showtime.2.HD.us2",
   "file": "US2",
   "names": [
    "SHOWTIME 2 EAST",
@@ -5775,7 +5775,7 @@
  },
  {
   "id": "showtimewomen.us",
-  "src": "West.TV.us2",
+  "src": "Showtime.Women.HD.us2",
   "file": "US2",
   "names": [
    "SHOWTIME WOMEN EAST",
@@ -5787,7 +5787,7 @@
  },
  {
   "id": "showtimenext.us",
-  "src": "West.TV.us2",
+  "src": "Showtime.Next.HD.us2",
   "file": "US2",
   "names": [
    "SHOWTIME NEXT EAST",
@@ -5799,7 +5799,7 @@
  },
  {
   "id": "showtimeshowcase.us",
-  "src": "West.TV.us2",
+  "src": "Showtime.Showcase.HD.us2",
   "file": "US2",
   "names": [
    "SHOWTIME SHOWCASE EAST",
@@ -15295,7 +15295,7 @@
  },
  {
   "id": "atandtsportsnetsouthwest.us",
-  "src": "West.TV.us2",
+  "src": "Space.City.Home.Network.HD.us2",
   "file": "US2",
   "names": [
    "AT&T SPORTSNET SOUTHWEST",
