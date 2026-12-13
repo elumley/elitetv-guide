@@ -18779,5 +18779,41 @@
    "LATIN TELEHIT"
   ],
   "shift": 0
+ },
+ {
+  "id": "bbcworldnews.us",
+  "src": "BBC.News.(North.America).HD.us2",
+  "file": "US2",
+  "names": [
+   "BBC WORLD NEWS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cheddarbusiness.us",
+  "src": "Cheddar.us2",
+  "file": "US2",
+  "names": [
+   "CHEDDAR BUSINESS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "wgn9chicago.us",
+  "src": "WGN-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "WGN 9"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "realamericasvoice.us",
+  "src": "Real.Americas.Voice.us2",
+  "file": "US2",
+  "names": [
+   "REAL AMIRICANS VOICE"
+  ],
+  "shift": 0
  }
 ]
