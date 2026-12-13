@@ -18041,5 +18041,499 @@
   "file": "US_LOCALS1",
   "names": [],
   "shift": 0
+ },
+ {
+  "id": "HBO.Drama.us2",
+  "src": "HBO.Drama.us2",
+  "file": "US2",
+  "names": [
+   "USA: HBO DRAMA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "HBO.Movies.us2",
+  "src": "HBO.Movies.us2",
+  "file": "US2",
+  "names": [
+   "USA: HBO MOVIES"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "HBO2.(Pacific).us2",
+  "src": "HBO2.(Pacific).us2",
+  "file": "US2",
+  "names": [
+   "USA: HBO MOVIES [WEST]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Hallmark.Mystery.HD.us2",
+  "src": "Hallmark.Mystery.HD.us2",
+  "file": "US2",
+  "names": [
+   "USA: HALLMARK MOVIES AND MYSTERIES"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Lifetime.HD.us2",
+  "src": "Lifetime.HD.us2",
+  "file": "US2",
+  "names": [
+   "USA: LIFETIME MOVIE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "abc3340wbma.us",
+  "src": "WBMA-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: ABC 33/40 (WBMA) BIRMINGHAM"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "abckjct.us",
+  "src": "KJCT-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: ABC 08 (KJCT) GRAND JUNCTION"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cbs2kpsp.us",
+  "src": "KPSP-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: CBS 02 (KPSP) PALM SPRINGS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cbs30kxjb.us",
+  "src": "KXJB-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: CBS 30 (KXJB) FARGO VALLEY"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cbs3wshm.us",
+  "src": "WSHM-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: CBS 03 (WSHM) SPRINGFIELD"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "courttv.uk",
+  "src": "Court.TV.uk",
+  "file": "UK1",
+  "names": [
+   "UK: COURT TV"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "dunamis.uk",
+  "src": "Dunamis.TV.uk",
+  "file": "UK1",
+  "names": [
+   "UK: DUNAMIS TV"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "globalokanagan.ca",
+  "src": "Global.Okanagan.ca2",
+  "file": "CA2",
+  "names": [
+   "GLOBAL OKANAGAN NEWS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "hidayattv.uk",
+  "src": "Hidayat.TV.uk",
+  "file": "UK1",
+  "names": [
+   "UK: HIDAYAT TV"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "hpitv.ca",
+  "src": "HPItv.ca2",
+  "file": "CA2",
+  "names": [
+   "HPITV EAST",
+   "HPITV WEST"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "hpitvinternational.ca",
+  "src": "HPItv.International.ca2",
+  "file": "CA2",
+  "names": [
+   "HPITV INTERNATIONAL"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "kerrang.uk",
+  "src": "Kerrang!.uk",
+  "file": "UK1",
+  "names": [
+   "UK: KERRANG!"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "kicctv.uk",
+  "src": "KICC.TV.uk",
+  "file": "UK1",
+  "names": [
+   "UK: KICC TV"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "londonlive.uk",
+  "src": "London.Live.uk",
+  "file": "UK1",
+  "names": [
+   "UK: LONDON LIVE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc10wbts.us",
+  "src": "WBTS-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 10 (WBTS) BOSTON"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc12ktgf.us",
+  "src": "KTGF-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 12 (KTGF) GREAT FALLS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc13wrgx.us",
+  "src": "WRGX-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 13 (WRGX) DOTHAN"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc16wagt.us",
+  "src": "WAGT-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 16 (WAGT) AUGUSTA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc17kmol.us",
+  "src": "KMOL-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 17 (KMOL) VICTORIA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc20wbgh.us",
+  "src": "WBGH-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 20 (WBGH) BINGHAMTON"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc21knpg.us",
+  "src": "KNPG-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 21 (KNPG) ST. JOSEPH"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc23kags.us",
+  "src": "KAGS-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 23 (KAGS) BRYAN"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc31wrde.us",
+  "src": "WRDE-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 31 (WRDE) SALISBURY"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc39wnbj.us",
+  "src": "WNBJ-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 39 (WNBJ) JACKSON"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc46klaf.us",
+  "src": "KLAF-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 46 (KLAF) LAFAYETTE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nbc5kath.us",
+  "src": "KATH-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: NBC 05 (KATH) JUNEAU AND DOUGLAS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "onesoccer.ca",
+  "src": "One.Soccer.ca2",
+  "file": "CA2",
+  "names": [
+   "ONE SOCCER"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsmanchannel.ca",
+  "src": "Sportsman.Channel.ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSMAN"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsnet360.ca",
+  "src": "Sportsnet.360.HD.ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSNET"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsnetone.ca",
+  "src": "Sportsnet.One.ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSNET ONE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsnetontario.ca",
+  "src": "Sportsnet.Ontario.HD.ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSNET ONTARIO"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsnetpacific.ca",
+  "src": "Sportsnet.(Pacific).ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSNET PACIFIC"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "sportsnetworld.ca",
+  "src": "Sportsnet.World.ca2",
+  "file": "CA2",
+  "names": [
+   "SPORTSNET WORLD"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundokcso.us",
+  "src": "KCSO-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 33 (KCSO) SACRAMENTO"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundokxtq.us",
+  "src": "KXTQ-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 46 (KXTQ) LUBBOCK"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundowktb.us",
+  "src": "WKTB-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 47 (WKTB) ATLANTA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundowrmd.us",
+  "src": "WRMD-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 49 (WRMD) TAMPA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundowtmo.us",
+  "src": "WTMO-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 31 (WTMO) ORLANDO"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telemundowwdt.us",
+  "src": "WWDT-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [
+   "USA: TELEMUNDO 43 (WWDT) FORT MYERS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tntsports5.uk",
+  "src": "TNT.Sports.5.HD.uk",
+  "file": "UK1",
+  "names": [
+   "UK: TNT SPORT 05 EXTRA",
+   "UK: TNT SPORT 5"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tntsportsultimateuhd.uk",
+  "src": "TNT.Sports.Ultimate.HD.uk",
+  "file": "UK1",
+  "names": [
+   "UK: TNT SPORT Ultimate [4K-Q]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tsn1.ca",
+  "src": "TSN.1.ca2",
+  "file": "CA2",
+  "names": [
+   "TSN 1",
+   "TSN 1 [BACK-UP]",
+   "TSN [4K-Q]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tsn2.ca",
+  "src": "TSN.2.ca2",
+  "file": "CA2",
+  "names": [
+   "TSN 2",
+   "TSN 2 [BACK-UP]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tsn3.ca",
+  "src": "TSN.3.ca2",
+  "file": "CA2",
+  "names": [
+   "TSN 3",
+   "TSN 3 [BACK-UP]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tsn4.ca",
+  "src": "TSN.4.ca2",
+  "file": "CA2",
+  "names": [
+   "TSN 4",
+   "TSN 4 [BACK-UP]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tsn5.ca",
+  "src": "TSN.5.ca2",
+  "file": "CA2",
+  "names": [
+   "TSN 5",
+   "TSN 5 [BACK-UP]"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "willowcricket.us",
+  "src": "Willow.Cricket.HD.us2",
+  "file": "US2",
+  "names": [
+   "WILLOW CRICKET"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "z.ca",
+  "src": "Z.ca2",
+  "file": "CA2",
+  "names": [
+   "(FR) CANAL Z"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "bbc3.uk",
+  "src": "BBC.Three.HD.uk",
+  "file": "UK1",
+  "names": [
+   "UK: BBC 3"
+  ],
+  "shift": 0
  }
 ]
