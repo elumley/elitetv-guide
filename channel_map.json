@@ -18815,5 +18815,82 @@
    "REAL AMIRICANS VOICE"
   ],
   "shift": 0
+ },
+ {
+  "id": "pbstpt2.us",
+  "src": "KTCA-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbs.us",
+  "src": "PBS.Stream.us2",
+  "file": "US2",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbscet.us",
+  "src": "WCET-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbsgbh2.us",
+  "src": "WGBH-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbsgpb.us",
+  "src": "WGTV-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbskyne.us",
+  "src": "KYNE-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbs9kixe.us",
+  "src": "KIXE-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbskansascity.us",
+  "src": "KCPT-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbskbtc.us",
+  "src": "KBTC-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "pbswisconsingreenbay.us",
+  "src": "WPNE-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "blueridgepbs.us",
+  "src": "WBRA-DT.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
  }
 ]
