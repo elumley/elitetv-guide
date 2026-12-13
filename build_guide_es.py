@@ -14,7 +14,7 @@ for f in sorted({x["file"] for x in m}):
     with gzip.open(io.BytesIO(raw), "rt", encoding="utf-8") as fh:
         for line in fh:
             if "<programme" in line:
-                c = re.search(r'channel="([^"]*)"', line).group(1)
+                c = html.unescape(re.search(r'channel="([^"]*)"', line).group(1))
                 cur = c if c in bysrc else None; buf = [line]
                 if cur and "</programme>" in line: progs[cur].append(line); cur = None
             elif cur is not None:
@@ -41,7 +41,7 @@ n = 0
 for src, tids in bysrc.items():
     for p in progs[src]:
         for tid, sh in tids:
-            q = p.replace('channel="%s"' % src, 'channel="%s"' % E(tid), 1)
+            q = p.replace('channel="%s"' % E(src), 'channel="%s"' % E(tid), 1)
             if sh: q = TS.sub(lambda mo: shift(mo, sh), q, count=2)
             out.append(KEEP(q)); n += 1
 out.append("</tv>\n")
