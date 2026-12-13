@@ -44,6 +44,27 @@ for src, tids in bysrc.items():
             q = p.replace('channel="%s"' % E(src), 'channel="%s"' % E(tid), 1)
             if sh: q = TS.sub(lambda mo: shift(mo, sh), q, count=2)
             out.append(KEEP(q)); n += 1
+# Event channels (NFL Live 06 etc.): no guide source exists, so the matchup
+# from the channel name becomes the programme title instead of "No Information".
+try:
+    events = json.load(open("event_titles.json", encoding="utf-8"))
+except Exception:
+    events = []
+for ev in events:
+    out.append('  <channel id="%s">\n    <display-name>%s</display-name>\n  </channel>\n' % (E(ev["id"]), html.escape(ev["name"])))
+    title = ev["title"]
+    tm = re.search(r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)", title, re.I)
+    hour, minute = (12, 0)
+    if tm:
+        hour = int(tm.group(1)) % 12 + (12 if tm.group(3).lower() == "pm" else 0)
+        minute = int(tm.group(2) or 0)
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5))).replace(tzinfo=None)
+    for day_off in (-1, 0, 1, 2, 3):
+        start = (today + datetime.timedelta(days=day_off)).replace(hour=hour, minute=minute, second=0)
+        stop = start + datetime.timedelta(hours=5)
+        fmt = lambda d: d.strftime("%Y%m%d%H%M%S") + " -0500"
+        out.append('  <programme start="%s" stop="%s" channel="%s"><title>%s</title><desc>%s</desc></programme>\n'
+                   % (fmt(start), fmt(stop), E(ev["id"]), html.escape(title), html.escape(ev["name"] + ": " + title)))
 out.append("</tv>\n")
 filled = sum(1 for x in m if progs[x["src"]])
 print("channels", len(m), "with shows", filled, "programmes", n)

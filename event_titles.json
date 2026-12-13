@@ -1,0 +1,164 @@
+[
+ {
+  "id": "nfllive02.elitetv",
+  "name": "Nfl Live 02",
+  "title": "1pm Chiefs at Bengals",
+  "stream_id": 952320
+ },
+ {
+  "id": "nfllive03.elitetv",
+  "name": "Nfl Live 03",
+  "title": "1pm Falcons at Browns",
+  "stream_id": 952321
+ },
+ {
+  "id": "nfllive04.elitetv",
+  "name": "Nfl Live 04",
+  "title": "1pm Titans at Lions",
+  "stream_id": 952322
+ },
+ {
+  "id": "nfllive05.elitetv",
+  "name": "Nfl Live 05",
+  "title": "1pm Bears at Dolphins",
+  "stream_id": 952323
+ },
+ {
+  "id": "nfllive06.elitetv",
+  "name": "Nfl Live 06",
+  "title": "1pm Broncos at Jets",
+  "stream_id": 952324
+ },
+ {
+  "id": "nfllive07.elitetv",
+  "name": "Nfl Live 07",
+  "title": "1pm Colts at Eagles",
+  "stream_id": 952325
+ },
+ {
+  "id": "nfllive08.elitetv",
+  "name": "Nfl Live 08",
+  "title": "1pm Texans at Commanders",
+  "stream_id": 952326
+ },
+ {
+  "id": "nfllive09.elitetv",
+  "name": "Nfl Live 09",
+  "title": "1pm Saints at Panthers",
+  "stream_id": 952327
+ },
+ {
+  "id": "nfllive10.elitetv",
+  "name": "Nfl Live 10",
+  "title": "1pm Buccaneers at Ravens",
+  "stream_id": 952328
+ },
+ {
+  "id": "nfllive11.elitetv",
+  "name": "Nfl Live 11",
+  "title": "4:05pm Chargers at Raiders",
+  "stream_id": 952329
+ },
+ {
+  "id": "nfllive12.elitetv",
+  "name": "Nfl Live 12",
+  "title": "4:25pm Rams at 49ers",
+  "stream_id": 952330
+ },
+ {
+  "id": "nfllive13.elitetv",
+  "name": "Nfl Live 13",
+  "title": "4:25pm Giants at Seahawks",
+  "stream_id": 952331
+ },
+ {
+  "id": "nfllive14.elitetv",
+  "name": "Nfl Live 14",
+  "title": "SNF 8:20pm Bills at Packers",
+  "stream_id": 952332
+ },
+ {
+  "id": "nfllive15.elitetv",
+  "name": "Nfl Live 15",
+  "title": "MNF 8:15pm Steelers at Jaguars",
+  "stream_id": 952333
+ },
+ {
+  "id": "nhllive01.elitetv",
+  "name": "Nhl Live 01",
+  "title": "1pm Devils @ Bruins",
+  "stream_id": 24807
+ },
+ {
+  "id": "nhllive02.elitetv",
+  "name": "Nhl Live 02",
+  "title": "1pm Canadiens @ Blue Jackets",
+  "stream_id": 24797
+ },
+ {
+  "id": "nhllive03.elitetv",
+  "name": "Nhl Live 03",
+  "title": "1pm Canadiens @ Blue Jackets",
+  "stream_id": 24798
+ },
+ {
+  "id": "nhllive04.elitetv",
+  "name": "Nhl Live 04",
+  "title": "3:30pm Jets @ Wild",
+  "stream_id": 24801
+ },
+ {
+  "id": "nhllive05.elitetv",
+  "name": "Nhl Live 05",
+  "title": "7pm Ducks @ Sabres",
+  "stream_id": 24806
+ },
+ {
+  "id": "nhllive06.elitetv",
+  "name": "Nhl Live 06",
+  "title": "7pm Golden Knights @ Maple Leafs",
+  "stream_id": 24800
+ },
+ {
+  "id": "nhllive07.elitetv",
+  "name": "Nhl Live 07",
+  "title": "7pm Oilers @ Senators",
+  "stream_id": 24799
+ },
+ {
+  "id": "nhllive08.elitetv",
+  "name": "Nhl Live 08",
+  "title": "7pm Panthers @ Red Wings",
+  "stream_id": 24803
+ },
+ {
+  "id": "nhllive09.elitetv",
+  "name": "Nhl Live 09",
+  "title": "7pm Mammoth @ Blackhawks",
+  "stream_id": 24802
+ },
+ {
+  "id": "nhllive10.elitetv",
+  "name": "Nhl Live 10",
+  "title": "8pm Blues @ Stars",
+  "stream_id": 24805
+ },
+ {
+  "id": "nhllive11.elitetv",
+  "name": "Nhl Live 11",
+  "title": "9pm Capitals @ Avalanche",
+  "stream_id": 24796
+ },
+ {
+  "id": "nhllive12.elitetv",
+  "name": "Nhl Live 12",
+  "title": "10pm Canucks @ Kings",
+  "stream_id": 952372
+ },
+ {
+  "id": "nhllive13.elitetv",
+  "name": "Nhl Live 13",
+  "title": "10pm Predators @ Kraken",
+  "stream_id": 24795
+ }
+]
