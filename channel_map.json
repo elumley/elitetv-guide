@@ -17957,5 +17957,89 @@
    "AMC"
   ],
   "shift": 0
+ },
+ {
+  "id": "fox5kxpi.us",
+  "src": "KXPI-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox11kkfx.us",
+  "src": "KKFX-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox22kqfx.us",
+  "src": "KQFX-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox11kdfx.us",
+  "src": "KDFX-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox33wzaw.us",
+  "src": "WZAW-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox39kfxo.us",
+  "src": "KFXO-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox39kjnb.us",
+  "src": "KJNB-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox39kxof.us",
+  "src": "KXOF-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox43ktmj.us",
+  "src": "KTMJ-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox43wsvf.us",
+  "src": "WSVF-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox58kbfx.us",
+  "src": "KBFX-CD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fox62wyfx.us",
+  "src": "WYFX-LD.us_locals1",
+  "file": "US_LOCALS1",
+  "names": [],
+  "shift": 0
  }
 ]
