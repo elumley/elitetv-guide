@@ -18535,5 +18535,249 @@
    "UK: BBC 3"
   ],
   "shift": 0
+ },
+ {
+  "id": "cinemaxlatin.us",
+  "src": "Cinemax.Spanish.HD.us2",
+  "file": "US2",
+  "names": [
+   "CINEMAX LATINO"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cinelatino.us",
+  "src": "Cine.Latino.US.us2",
+  "file": "US2",
+  "names": [
+   "LATIN CINE SONY"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cnnespanol.us",
+  "src": "CNN.En.Espa\u00f1ol.us2",
+  "file": "US2",
+  "names": [
+   "LATIN CNN ESPANOL",
+   "LATIN CNN LATIN"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "discoveryfamilia.us",
+  "src": "Discovery.Familia.En.Espa\u00f1ol.us2",
+  "file": "US2",
+  "names": [
+   "LATIN DISCOVERY FAMILIA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "galavision.us",
+  "src": "Galavision.Cable.Network.HD.us2",
+  "file": "US2",
+  "names": [
+   "LATIN GALAVISION"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "mtvtr3s.us",
+  "src": "Tr3s:.MTV,.Musica.y.Mas.us2",
+  "file": "US2",
+  "names": [
+   "LATIN MTV TR3S"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "tycsports.us",
+  "src": "TyC.Sports.Internacional.USA.us2",
+  "file": "US2",
+  "names": [
+   "LATIN TYC SPORTS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "antena3.us",
+  "src": "Antena.3.Internacional.us2",
+  "file": "US2",
+  "names": [
+   "LATIN ANTENA 3"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "babytvespanol.us",
+  "src": "Canal.Baby.TV.(Latinoam\u00e9rica).mx",
+  "file": "MX1",
+  "names": [
+   "LATIN BABYTV SPANISH"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "canalsur.us",
+  "src": "Canal.Sur.es",
+  "file": "ES1",
+  "names": [
+   "LATIN CANAL SUR"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "cinemadinamita.us",
+  "src": "Cinema.Dinamita.us2",
+  "file": "US2",
+  "names": [
+   "LATIN CINEMA DINAMITA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "clan.us",
+  "src": "Clan.TVE.es",
+  "file": "ES1",
+  "names": [
+   "LATIN CLAN"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "clarosports.us",
+  "src": "Claro.Sports.1.mx",
+  "file": "MX1",
+  "names": [
+   "LATIN CLARO SPORT"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "elgourmet.us",
+  "src": "Canal.Elgourmet.mx",
+  "file": "MX1",
+  "names": [
+   "LATIN EL GOURMET"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "france24espanol.us",
+  "src": "France.24.es",
+  "file": "ES1",
+  "names": [
+   "LATIN FRANCE 24 EN ESPA\u00c3OL"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "la1.us",
+  "src": "La.1.es",
+  "file": "ES1",
+  "names": [
+   "LATIN LA 1"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "la1catalunya.us",
+  "src": "La.1.Catalunya.es",
+  "file": "ES1",
+  "names": [
+   "LATIN LA 1 CATALUNYA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "la2.us",
+  "src": "La.2.es",
+  "file": "ES1",
+  "names": [
+   "LATIN LA 2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "lasexta.us",
+  "src": "laSexta.es",
+  "file": "ES1",
+  "names": [
+   "LATIN LA SEXTA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "maschic.us",
+  "src": "Canal.M\u00e1s.Chic.Latinoam\u00e9rica.mx",
+  "file": "MX1",
+  "names": [
+   "LATIN MASCHIC"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "neox.us",
+  "src": "Neox.es",
+  "file": "ES1",
+  "names": [
+   "LATIN NEOX"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nova.us",
+  "src": "Nova.es",
+  "file": "ES1",
+  "names": [
+   "LATIN NOVA"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "nuestratele.us",
+  "src": "Nuestra.Tele.Internacional.us2",
+  "file": "US2",
+  "names": [
+   "LATIN NUESTRA TELE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "pxsports.us",
+  "src": "Canal.PX.Sports.mx",
+  "file": "MX1",
+  "names": [
+   "LATIN PX SPORTS"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "teledeporte.us",
+  "src": "Teledeporte.es",
+  "file": "ES1",
+  "names": [
+   "LATIN TELE DEPORTE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telefe.us",
+  "src": "Telefe.Internacional.us2",
+  "file": "US2",
+  "names": [
+   "LATIN TELEFE"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "telehit.us",
+  "src": "Canal.Telehit.mx",
+  "file": "MX1",
+  "names": [
+   "LATIN TELEHIT"
+  ],
+  "shift": 0
  }
 ]
