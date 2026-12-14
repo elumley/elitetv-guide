@@ -119,10 +119,13 @@ label.small{display:inline-flex;align-items:center;gap:6px}
 <p class="small">Tip: click a gold suggested tag to use it. Export CSV gives you the list to send the provider, or to feed back into the guide builder.</p>
 </div></div>
 <script>
+const store={get(k){try{return store.get(k)}catch(e){return this._m&&this._m[k]||null}},set(k,v){try{store.set(k,v)}catch(e){(this._m=this._m||{})[k]=v}}};
+</script>
+<script>
 let rows=[];
-const saved=JSON.parse(localStorage.getItem('tagEdits')||'{}');
+const saved=JSON.parse(store.get('tagEdits')||'{}');
 rows.forEach(r=>{if(saved[r.id]!==undefined)r.tag=saved[r.id]});
-const nameEdits=JSON.parse(localStorage.getItem('nameEdits')||'{}');
+const nameEdits=JSON.parse(store.get('nameEdits')||'{}');
 rows.forEach(r=>{r.origName=r.name;if(nameEdits[r.id])r.name=nameEdits[r.id]});
 const $=id=>document.getElementById(id);
 const FLAGS={Canada:'🇨🇦',USA:'🇺🇸',UK:'🇬🇧',Spain:'🇪🇸',Mexico:'🇲🇽'};
@@ -133,9 +136,9 @@ const stripFlag=s=>String(s||'').replace(/^\s*[\u{1F1E6}-\u{1F1FF}]{2}\s*/u,'');
 // If a group name starts with a flag, force it to the group's own country flag
 const fixFlag=(s,c)=>{const f=flagFor(c);return f&&/^[\u{1F1E6}-\u{1F1FF}]{2}/u.test(String(s||'').trim())?f+' '+stripFlag(s):s};
 const selected=new Set();
-const groupOverride=JSON.parse(localStorage.getItem('groupOverride')||'{}');
+const groupOverride=JSON.parse(store.get('groupOverride')||'{}');
 rows.forEach(r=>{if(groupOverride[r.id])r.group=groupOverride[r.id]});
-function saveAll(){localStorage.setItem('tagEdits',JSON.stringify(saved));localStorage.setItem('nameEdits',JSON.stringify(nameEdits));localStorage.setItem('groupOverride',JSON.stringify(groupOverride))}
+function saveAll(){store.set('tagEdits',JSON.stringify(saved));store.set('nameEdits',JSON.stringify(nameEdits));store.set('groupOverride',JSON.stringify(groupOverride))}
 function selRows(){const vis=new Set(visible().map(r=>r.id));return rows.filter(r=>selected.has(r.id)&&vis.has(r.id))}
 function updSel(){const n=selRows().length;$('selCount').textContent=n+' selected'+(selected.size>n?' ('+(selected.size-n)+' more selected outside current filter — bulk edit will not touch them)':'')}
 function toggleSel(id,on){on?selected.add(id):selected.delete(id);updSel()}
@@ -152,7 +155,7 @@ function bulkPrefixNames(add){if(!needSel())return;const p=$('bulkPrefix').value
  saveAll();alert('Changed '+n+' channel names');render()}
 function bulkSetGroup(){if(!needSel())return;const g=$('bulkGroup').value.trim();if(!g){alert('Type the group name first');return}
  const mv=selRows();mv.forEach(r=>{r.group=g;groupOverride[r.id]=g});saveAll();alert('Moved '+mv.length+' channels to '+g);render()}
-function bulkLogo(){if(!needSel())return;let n=0;selRows().forEach(r=>{if(r.suglogo&&r.suglogo!==r.logo){r.logo=r.suglogo;logoEdits[r.id]=r.logo;n++}});localStorage.setItem('logoEdits',JSON.stringify(logoEdits));alert('Updated '+n+' logos');render()}
+function bulkLogo(){if(!needSel())return;let n=0;selRows().forEach(r=>{if(r.suglogo&&r.suglogo!==r.logo){r.logo=r.suglogo;logoEdits[r.id]=r.logo;n++}});store.set('logoEdits',JSON.stringify(logoEdits));alert('Updated '+n+' logos');render()}
 async function autoAssign(){if(!needSel())return;const sel=selRows();
  const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
  const tagByNorm={};guideTags.forEach(g=>{const k=norm(g.replace(/\.[a-z]{2,}$/,''));if(!(k in tagByNorm))tagByNorm[k]=g});
@@ -179,7 +182,7 @@ async function autoAssign(){if(!needSel())return;const sel=selRows();
      const ok=await new Promise(res=>{const im=new Image();im.onload=()=>res(true);im.onerror=()=>res(false);im.src=u});
      if(ok){r.logo=u;logoEdits[r.id]=u;logos++;done=true;break}}}}
  }
- pw.style.display='none';saveAll();localStorage.setItem('logoEdits',JSON.stringify(logoEdits));
+ pw.style.display='none';saveAll();store.set('logoEdits',JSON.stringify(logoEdits));
  alert('AUTO ASSIGN done: '+tags+' tags assigned, '+logos+' logos updated, out of '+sel.length+' selected');render()}
 function bulkAccept(){if(!needSel())return;let n=0;selRows().forEach(r=>{if(!r.tag&&r.sug){r.tag=r.sug;saved[r.id]=r.tag;n++}});
  saveAll();alert('Accepted '+n+' suggested tags');render()}
@@ -210,14 +213,14 @@ function render(){
  renderSide();const miss=rows.filter(r=>!r.tag).length;const hid=rows.filter(r=>r.hidden).length;
  $('stats').textContent=`${rows.length} channels · ${hid} hidden from TV · ${miss} missing a tag · showing ${v.length} of ${all.length} matching${all.length>v.length?' — search a word or pick a country to narrow':''}`;
 }
-const hiddenEdits=JSON.parse(localStorage.getItem('hiddenEdits')||'{}');
+const hiddenEdits=JSON.parse(store.get('hiddenEdits')||'{}');
 rows.forEach(r=>{if(hiddenEdits[r.id]!==undefined)r.hidden=hiddenEdits[r.id]});
-function saveHidden(){localStorage.setItem('hiddenEdits',JSON.stringify(hiddenEdits))}
+function saveHidden(){store.set('hiddenEdits',JSON.stringify(hiddenEdits))}
 function toggleHidden(id){const r=rows.find(x=>x.id===id);r.hidden=!r.hidden;hiddenEdits[id]=r.hidden;saveHidden();render()}
 function bulkHide(hide){if(!needSel())return;const t=selRows();t.forEach(r=>{r.hidden=hide;hiddenEdits[r.id]=hide});saveHidden();
  alert((hide?'Hid ':'Showed ')+t.length+' channels — Publish to apply on TV');render()}
-function setName(id,val){const r=rows.find(x=>x.id===id);r.name=val.trim()||r.origName;nameEdits[id]=r.name;localStorage.setItem('nameEdits',JSON.stringify(nameEdits));render()}
-const logoEdits=JSON.parse(localStorage.getItem('logoEdits')||'{}');
+function setName(id,val){const r=rows.find(x=>x.id===id);r.name=val.trim()||r.origName;nameEdits[id]=r.name;store.set('nameEdits',JSON.stringify(nameEdits));render()}
+const logoEdits=JSON.parse(store.get('logoEdits')||'{}');
 rows.forEach(r=>{if(logoEdits[r.id]!==undefined)r.logo=logoEdits[r.id]});
 async function findLogo(id){const r=rows.find(x=>x.id===id);
  const base=r.name.replace(/^(CAN|USA|UK|ESP|MX|ES):\s*/i,'').replace(/\[[^\]]*\]/g,'').trim();
@@ -232,11 +235,11 @@ async function findLogo(id){const r=rows.find(x=>x.id===id);
   if(ok){setLogo(id,u);alert('Found updated logo for '+base);return}}
  if(confirm('No logo found in the tv-logos collection for '+base+'. Open a web image search instead?')){
   window.open('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(base+' channel logo png'),'_blank')}}
-function setLogo(id,val){const r=rows.find(x=>x.id===id);r.logo=val.trim();logoEdits[id]=r.logo;localStorage.setItem('logoEdits',JSON.stringify(logoEdits));render()}
-function setTag(id,val){const r=rows.find(x=>x.id===id);r.tag=val.trim();saved[id]=r.tag;localStorage.setItem('tagEdits',JSON.stringify(saved));render()}
-function acceptAll(){visible().forEach(r=>{if(!r.tag&&r.sug){r.tag=r.sug;saved[r.id]=r.tag}});localStorage.setItem('tagEdits',JSON.stringify(saved));render()}
+function setLogo(id,val){const r=rows.find(x=>x.id===id);r.logo=val.trim();logoEdits[id]=r.logo;store.set('logoEdits',JSON.stringify(logoEdits));render()}
+function setTag(id,val){const r=rows.find(x=>x.id===id);r.tag=val.trim();saved[id]=r.tag;store.set('tagEdits',JSON.stringify(saved));render()}
+function acceptAll(){visible().forEach(r=>{if(!r.tag&&r.sug){r.tag=r.sug;saved[r.id]=r.tag}});store.set('tagEdits',JSON.stringify(saved));render()}
 function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()}
-const groupEdits=JSON.parse(localStorage.getItem('groupEdits')||'{}');
+const groupEdits=JSON.parse(store.get('groupEdits')||'{}');
 const gKey=(country,g)=>country+'\u0000'+g;
 // migrate old unscoped group renames to country-scoped keys
 Object.keys(groupEdits).forEach(k=>{if(!k.includes('\u0000')){const cs=[...new Set(rows.filter(r=>r.group===k).map(r=>r.country))];
@@ -260,7 +263,7 @@ function selectAllGroups(){allGroups().forEach(g=>groupSel.add(g));updGSel();ren
 function clearGroupSel(){groupSel.clear();updGSel();renderGroups()}
 function needGSel(){if(!scopedGroupSel().length){alert(groupSel.size?'Your selected groups are outside the current filter, so bulk edit will not touch them. Clear the filter or select groups shown here.':'Select some groups first');return false}return true}
 function applyGroupEdit(fn){let n=0;scopedGroupSel().forEach(k=>{const g=k.split('\u0000')[1];const cur=groupEdits[k]||g;const next=fn(cur);if(next&&next!==cur){groupEdits[k]=next;n++}});
- localStorage.setItem('groupEdits',JSON.stringify(groupEdits));alert('Changed '+n+' group names');renderGroups()}
+ store.set('groupEdits',JSON.stringify(groupEdits));alert('Changed '+n+' group names');renderGroups()}
 function bulkGroupReplace(){if(!needGSel())return;const f=$('gFind').value;if(!f){alert('Type what to find first');return}
  applyGroupEdit(cur=>cur.split(f).join($('gReplace').value).replace(/\s{2,}/g,' ').trim())}
 function bulkGroupAddPrefix(){if(!needGSel())return;const p=$('gPrefix').value;
@@ -295,10 +298,10 @@ function renderGroups(){
 }
 const cleanQ=s=>s.replace(/\s*\[(1080p|720p|480p|2160p|4K|FHD|HD|SD)\]/gi,'').replace(/\s{2,}/g,' ').trim();
 function cleanGroups(){let n=0;filteredGroups().forEach(k=>{const g=k.split('\u0000')[1];const cur=groupEdits[k]||g;const c=cleanQ(cur);if(c!==cur){groupEdits[k]=c;n++}});
- localStorage.setItem('groupEdits',JSON.stringify(groupEdits));alert('Cleaned '+n+' group names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');groupView?renderGroups():render()}
+ store.set('groupEdits',JSON.stringify(groupEdits));alert('Cleaned '+n+' group names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');groupView?renderGroups():render()}
 function cleanNames(){let n=0;visible().forEach(r=>{const c=cleanQ(r.name);if(c!==r.name){r.name=c;nameEdits[r.id]=c;n++}});
- localStorage.setItem('nameEdits',JSON.stringify(nameEdits));alert('Cleaned '+n+' channel names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');render()}
-function setGroup(k,val){groupEdits[k]=val.trim();localStorage.setItem('groupEdits',JSON.stringify(groupEdits));groupView?renderGroups():render()}
+ store.set('nameEdits',JSON.stringify(nameEdits));alert('Cleaned '+n+' channel names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');render()}
+function setGroup(k,val){groupEdits[k]=val.trim();store.set('groupEdits',JSON.stringify(groupEdits));groupView?renderGroups():render()}
 function renameGroup(k){const r=rows.find(x=>gKey(x.country,x.group)===k);const cur=r?effGroup(r):k.split('\u0000')[1];
  const val=prompt('Rename group (this is what customers see on TV):',cur);
  if(val===null)return;setGroup(k,val)}
@@ -334,7 +337,7 @@ function exportSettings(){
 $('settingsFile').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
  try{const d=JSON.parse(t);
   ['tagEdits','nameEdits','groupEdits','groupOverride','logoEdits','hiddenEdits'].forEach(k=>{
-    if(d[k])localStorage.setItem(k,JSON.stringify(d[k]))});
+    if(d[k])store.set(k,JSON.stringify(d[k]))});
   alert('Settings loaded — reloading editor');location.reload();
  }catch(err){alert('That is not a settings file')}})};
 $('file').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
