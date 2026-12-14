@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elite TV — Channel Tag Editor</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:18px;min-height:100vh}
+h1{margin:0 0 2px;font-size:28px;letter-spacing:.3px}
+h1 .tv{background:linear-gradient(135deg,#6ee7b7,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#8b98a8;margin-bottom:16px;font-size:14px}
+.panel{background:#161b22;border:1px solid #2a3441;border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.panel h2{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:#6ee7b7}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar+.bar{margin-top:8px}
+input,select,button{padding:9px 12px;border-radius:9px;border:1px solid #2a3441;background:#1c2430;color:#e6edf3;font-size:15px}
+input::placeholder{color:#8b98a8}
+button{background:linear-gradient(135deg,#6ee7b7,#38bdf8);border-color:#38bdf8;color:#04231f;cursor:pointer;font-weight:700}
+button:hover{filter:brightness(1.1)}
+button.alt{background:#1c2430;border-color:#2a3441;color:#e6edf3;font-weight:600}
+button.green{background:linear-gradient(180deg,#27c25e,#1e9e4a);border-color:#1e9e4a;color:#fff;font-weight:800;letter-spacing:.5px}
+table{width:100%;border-collapse:collapse;background:#161b22;border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #2a3441;font-size:14px;vertical-align:middle}
+th{background:#1c2430;position:sticky;top:0;color:#6ee7b7}
+tr:hover td{background:rgba(79,140,255,.10)}
+tr.hiddenRow td{background:rgba(255,45,45,.10);color:#e8a0a0}
+tr.hiddenRow:hover td{background:rgba(255,45,45,.16)}
+td input{width:170px;padding:6px 8px;font-size:14px}
+.sug{color:#ffd34d;cursor:pointer;text-decoration:underline}
+.miss{color:#ff8f97}.ok{color:#6ee7b7}
+#stats{font-weight:700;margin:10px 0;color:#38bdf8}
+.small{color:#8b98a8;font-size:13px}
+label.small{display:inline-flex;align-items:center;gap:6px}
+.layout{display:flex;gap:14px;align-items:flex-start}
+#side{flex:0 0 308px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}
+#main{flex:1;min-width:0}
+.gitem{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;cursor:pointer;font-size:14px}
+.gitem:hover{background:rgba(79,140,255,.14)}
+.gitem.active{background:linear-gradient(135deg,rgba(110,231,183,.22),rgba(56,189,248,.22));color:#fff}
+.gitem .n{color:#8b98a8;font-size:12px}
+.gitem.hiddenG{color:#e8a0a0;background:rgba(255,45,45,.08)}
+@media(max-width:900px){#side{display:none}}
+
+</style></head><body>
+<h1 style="display:flex;align-items:center;gap:12px"><img src="data:image/png;base64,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" alt="Elite TV" style="height:52px;width:52px;border-radius:12px"> Channel Editor</h1>
+<div class="sub">Your Home IPTV, Elevated — local only, edits save in this browser. Publish when ready.</div>
+<div class="layout"><div class="panel" id="side"><h2>Groups</h2><div id="glist"></div></div><div id="main">
+<div class="panel"><h2>Search &amp; Filter</h2><div class="bar">
+<input id="q" placeholder="🔎 Search — type a group name exactly, e.g. USA NEWS, or a channel name…" style="flex:1 1 340px;font-size:17px;padding:10px 14px;border-radius:10px">
+<button class="alt" onclick="document.getElementById('q').value='';render()">Clear search</button>
+<select id="country"><option value="">All countries</option><option value="Canada">🇨🇦 Canada</option><option value="USA">🇺🇸 USA</option><option value="UK">🇬🇧 UK</option><option value="Spain">🇪🇸 Spain</option><option value="Mexico">🇲🇽 Mexico</option></select>
+<select id="visFilter"><option value="all">Shown + hidden</option><option value="shown">Shown only</option><option value="hidden">Hidden only</option></select>
+<select id="tagFilter"><option value="all">All channels</option><option value="missing">Missing tags only</option><option value="tagged">Tagged only</option></select>
+<button class="alt" onclick="acceptAll()">Accept all suggestions shown</button>
+<button class="alt" id="viewBtn" onclick="toggleView()">Edit group names</button>
+<button class="alt" onclick="cleanGroups()">Remove 1080p/720p from shown groups</button>
+<button class="alt" onclick="cleanNames()">Remove 1080p/720p from shown channels</button>
+</div></div>
+<div class="panel"><h2>Publish &amp; Files</h2><div class="bar">
+<input id="pubPin" placeholder="Publish PIN" size="11">
+<button onclick="publish()">Publish to TV link</button>
+<button onclick="exportCSV()">Export CSV</button>
+<button onclick="exportJSON()">Export JSON</button>
+<button class="alt" onclick="exportSettings()">Save my settings file</button>
+<label class="small">Load settings: <input type="file" id="settingsFile" accept=".json"></label>
+<label class="small">Load playlist (.m3u): <input type="file" id="file" accept=".m3u,.m3u8,.txt"></label>
+</div>
+<div class="bar" style="margin-top:8px">
+<span class="small">Build a playlist for your TV (login stays on this computer, never saved):</span>
+<input id="srv" placeholder="Server URL" size="26">
+<input id="usr" placeholder="Username" size="14">
+<input id="pwd" type="password" placeholder="Password" size="14">
+<button onclick="exportM3U()">Download my playlist (.m3u)</button>
+</div>
+</div>
+<div class="panel" id="bulkPanel"><h2>Bulk Edit Selected Channels</h2><div class="bar" id="bulkBar">
+<span id="selCount" class="small">0 selected</span>
+<button onclick="selectAll()">Select ALL channels</button>
+<button class="alt" onclick="selectShown()">Select shown</button>
+<button class="alt" onclick="selectMatching()">Select all matching search</button>
+<button class="alt" onclick="clearSel()">Clear selection</button>
+<input id="bulkFind" placeholder="Find in names" size="16">
+<input id="bulkReplace" placeholder="Replace with" size="16">
+<button onclick="bulkReplaceNames()">Replace in selected</button>
+<input id="bulkPrefix" placeholder="Prefix to add/remove" size="18">
+<button class="alt" onclick="bulkPrefixNames(true)">Add prefix</button>
+<button class="alt" onclick="bulkPrefixNames(false)">Remove prefix</button>
+<input id="bulkGroup" placeholder="Move selected to group…" size="22">
+<button onclick="bulkSetGroup()">Move to group</button>
+<button class="alt" onclick="bulkAccept()">Accept suggestions (selected)</button>
+<button class="alt" onclick="bulkLogo()">★ Accept new logos (selected)</button>
+<button class="green" onclick="autoAssign()">AUTO ASSIGN</button>
+<button class="alt" onclick="bulkClean()">Clean 1080p/720p (selected)</button>
+<button class="alt" onclick="bulkHide(true)">Hide selected from TV</button>
+<button class="alt" onclick="bulkHide(false)">Show selected on TV</button>
+</div>
+<div id="progWrap" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:999;align-items:center;justify-content:center">
+<div style="background:#161b22;border:2px solid #38bdf8;border-radius:14px;padding:22px 26px;width:min(480px,90vw);text-align:center">
+<div style="font-size:19px;font-weight:bold;margin-bottom:12px">AUTO ASSIGN working…</div>
+<div style="background:#0d1117;border-radius:8px;height:22px;overflow:hidden"><div id="progBar" style="background:#1e9e4a;height:100%;width:0%;transition:width .15s"></div></div>
+<div id="progText" style="margin-top:10px;font-size:15px">Starting…</div>
+</div></div>
+<div id="stats"></div><datalist id="tagList"></datalist>
+<table id="chanTable"><thead><tr><th></th><th>Show</th><th>Channel</th><th>Group</th><th>Stream ID</th><th>Logo</th><th>Guide tag (tvg-id)</th><th>Suggested tag</th><th>Status</th></tr></thead>
+<tbody id="tbody"></tbody></table>
+<div class="panel" id="groupBulk" style="display:none"><h2>Bulk Group Edit</h2><div class="bar"><span id="gselCount" class="small">0 groups selected</span>
+<button onclick="selectAllGroups()">Select all shown groups</button>
+<button class="alt" onclick="clearGroupSel()">Clear</button>
+<input id="gFind" placeholder="Find in group names" size="20">
+<input id="gReplace" placeholder="Replace with" size="16">
+<button onclick="bulkGroupReplace()">Replace in selected groups</button>
+<input id="gPrefix" placeholder="Prefix e.g. USA: " size="16">
+<button onclick="bulkGroupAddPrefix()">Add prefix to selected groups</button>
+<button class="alt" onclick="bulkGroupRemovePrefix()">Remove prefix from selected groups</button>
+<button class="alt" onclick="bulkGroupStrip()">Strip AM: / EU: prefix</button>
+<button class="alt" onclick="bulkGroupClean()">Remove 1080p/720p</button>
+<button class="alt" onclick="bulkGroupHide(true)">Hide selected groups from TV</button>
+<button class="alt" onclick="bulkGroupHide(false)">Show selected groups on TV</button>
+</div>
+<table id="groupTable" style="display:none"><thead><tr><th></th><th>Show</th><th>Group name (as customers see it)</th><th>Channels</th><th>New group name</th></tr></thead><tbody id="gtbody"></tbody></table>
+<p class="small">Tip: click a gold suggested tag to use it. Export CSV gives you the list to send the provider, or to feed back into the guide builder.</p>
+</div></div>
+<script>
+let rows=[];
+const saved=JSON.parse(localStorage.getItem('tagEdits')||'{}');
+rows.forEach(r=>{if(saved[r.id]!==undefined)r.tag=saved[r.id]});
+const nameEdits=JSON.parse(localStorage.getItem('nameEdits')||'{}');
+rows.forEach(r=>{r.origName=r.name;if(nameEdits[r.id])r.name=nameEdits[r.id]});
+const $=id=>document.getElementById(id);
+const FLAGS={Canada:'🇨🇦',USA:'🇺🇸',UK:'🇬🇧',Spain:'🇪🇸',Mexico:'🇲🇽'};
+const flagFor=c=>FLAGS[c]||'';
+const FLAGIMG={Canada:'ca',USA:'us',UK:'gb',Spain:'es',Mexico:'mx'};
+const flagImg=c=>FLAGIMG[c]?`<img src="https://flagcdn.com/w40/${FLAGIMG[c]}.png" alt="${c}" style="height:15px;width:22px;object-fit:cover;border-radius:3px;vertical-align:-2px;margin-right:4px">`:'';
+const stripFlag=s=>String(s||'').replace(/^\s*[\u{1F1E6}-\u{1F1FF}]{2}\s*/u,'');
+// If a group name starts with a flag, force it to the group's own country flag
+const fixFlag=(s,c)=>{const f=flagFor(c);return f&&/^[\u{1F1E6}-\u{1F1FF}]{2}/u.test(String(s||'').trim())?f+' '+stripFlag(s):s};
+const selected=new Set();
+const groupOverride=JSON.parse(localStorage.getItem('groupOverride')||'{}');
+rows.forEach(r=>{if(groupOverride[r.id])r.group=groupOverride[r.id]});
+function saveAll(){localStorage.setItem('tagEdits',JSON.stringify(saved));localStorage.setItem('nameEdits',JSON.stringify(nameEdits));localStorage.setItem('groupOverride',JSON.stringify(groupOverride))}
+function selRows(){const vis=new Set(visible().map(r=>r.id));return rows.filter(r=>selected.has(r.id)&&vis.has(r.id))}
+function updSel(){const n=selRows().length;$('selCount').textContent=n+' selected'+(selected.size>n?' ('+(selected.size-n)+' more selected outside current filter — bulk edit will not touch them)':'')}
+function toggleSel(id,on){on?selected.add(id):selected.delete(id);updSel()}
+function selectAll(){if(($('country').value||$('q').value.trim())&&!confirm('A filter is on. Select ALL '+rows.length+' channels anyway, including other countries? Bulk edit still only touches channels matching the filter.'))return;rows.forEach(r=>selected.add(r.id));updSel();render()}
+function selectShown(){visible().slice(0,600).forEach(r=>selected.add(r.id));updSel();render()}
+function selectMatching(){visible().forEach(r=>selected.add(r.id));updSel();render()}
+function clearSel(){selected.clear();updSel();render()}
+function needSel(){if(!selRows().length){alert(selected.size?'Your selected channels are outside the current filter, so bulk edit will not touch them. Clear the filter or select channels shown here.':'Select some channels first (tick boxes, or Select shown)');return false}return true}
+function bulkReplaceNames(){if(!needSel())return;const f=$('bulkFind').value;if(!f){alert('Type what to find first');return}
+ let n=0;selRows().forEach(r=>{if(r.name.includes(f)){r.name=r.name.split(f).join($('bulkReplace').value).replace(/\s{2,}/g,' ').trim();nameEdits[r.id]=r.name;n++}});
+ saveAll();alert('Changed '+n+' channel names');render()}
+function bulkPrefixNames(add){if(!needSel())return;const p=$('bulkPrefix').value;if(!p){alert('Type a prefix first');return}
+ let n=0;selRows().forEach(r=>{if(add&&!r.name.startsWith(p)){r.name=p+r.name;n++}else if(!add&&r.name.startsWith(p)){r.name=r.name.slice(p.length).trim();n++}nameEdits[r.id]=r.name});
+ saveAll();alert('Changed '+n+' channel names');render()}
+function bulkSetGroup(){if(!needSel())return;const g=$('bulkGroup').value.trim();if(!g){alert('Type the group name first');return}
+ const mv=selRows();mv.forEach(r=>{r.group=g;groupOverride[r.id]=g});saveAll();alert('Moved '+mv.length+' channels to '+g);render()}
+function bulkLogo(){if(!needSel())return;let n=0;selRows().forEach(r=>{if(r.suglogo&&r.suglogo!==r.logo){r.logo=r.suglogo;logoEdits[r.id]=r.logo;n++}});localStorage.setItem('logoEdits',JSON.stringify(logoEdits));alert('Updated '+n+' logos');render()}
+async function autoAssign(){if(!needSel())return;const sel=selRows();
+ const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+ const tagByNorm={};guideTags.forEach(g=>{const k=norm(g.replace(/\.[a-z]{2,}$/,''));if(!(k in tagByNorm))tagByNorm[k]=g});
+ const suffix={Canada:'.ca',USA:'.us',UK:'.uk',Spain:'.es',Mexico:'.mx'};
+ const folders={Canada:['canada','ca'],USA:['united-states','us'],UK:['united-kingdom','uk'],Spain:['spain','es'],Mexico:['mexico','mx']};
+ let tags=0,logos=0,done=0;
+ const pw=document.getElementById('progWrap'),pb=document.getElementById('progBar'),pt=document.getElementById('progText');
+ pw.style.display='flex';
+ for(const r of sel){done++;pb.style.width=Math.round(done/sel.length*100)+'%';
+  pt.textContent=done+' of '+sel.length+' — '+r.name;await new Promise(res=>setTimeout(res,0));
+  const base=r.name.replace(/^(CAN|USA|UK|ESP|MX|ES):\s*/i,'').replace(/\[[^\]]*\]/g,'').replace(/\([^)]*\)/g,'').trim();
+  if(!r.tag){
+   let found=r.sug||'';
+   if(!found){const cands=[norm(base),norm(base.replace(/\b(hd|east|west|channel|tv)\b/gi,''))];
+    for(const c of cands){const g=guideTags.find(x=>norm(x.replace(/\.[a-z]{2,}$/,''))===c&&x.endsWith(suffix[r.country]||''))||tagByNorm[c];if(g){found=g;break}}}
+   if(found){r.tag=found;saved[r.id]=found;tags++}}
+  if(r.suglogo&&r.suglogo!==r.logo){r.logo=r.suglogo;logoEdits[r.id]=r.logo;logos++}
+  else{
+   const slug=base.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+   const order=[r.country,...Object.keys(folders).filter(c=>c!==r.country)];let done=false;
+   for(const c of order){if(done)break;const [f,code]=folders[c];
+    for(const u of [`https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/${f}/${slug}-${code}.png`,`https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/${f}/${slug}-hd-${code}.png`]){
+     if(u===r.logo){done=true;break}
+     const ok=await new Promise(res=>{const im=new Image();im.onload=()=>res(true);im.onerror=()=>res(false);im.src=u});
+     if(ok){r.logo=u;logoEdits[r.id]=u;logos++;done=true;break}}}}
+ }
+ pw.style.display='none';saveAll();localStorage.setItem('logoEdits',JSON.stringify(logoEdits));
+ alert('AUTO ASSIGN done: '+tags+' tags assigned, '+logos+' logos updated, out of '+sel.length+' selected');render()}
+function bulkAccept(){if(!needSel())return;let n=0;selRows().forEach(r=>{if(!r.tag&&r.sug){r.tag=r.sug;saved[r.id]=r.tag;n++}});
+ saveAll();alert('Accepted '+n+' suggested tags');render()}
+function bulkClean(){if(!needSel())return;let n=0;selRows().forEach(r=>{const c=cleanQ(r.name);if(c!==r.name){r.name=c;nameEdits[r.id]=c;n++}});
+ saveAll();alert('Cleaned '+n+' channel names');render()}
+function visible(){
+ const q=$('q').value.toLowerCase().trim(),c=$('country').value,tf=$('tagFilter').value,vf=$('visFilter').value;
+ const base=rows.filter(r=>{if(!(vf==='all'||(vf==='shown'&&!r.hidden)||(vf==='hidden'&&r.hidden)))return false;
+  if(c&&r.country!==c)return false;
+  if(!(tf==='all'||(tf==='missing'&&!r.tag)||(tf==='tagged'&&r.tag)))return false;
+  return true});
+ if(!q)return base;
+ const grp=r=>stripFlag(effGroup(r)).toLowerCase();
+ const exactGroup=base.filter(r=>grp(r)===q);
+ if(exactGroup.length)return exactGroup;
+ const phraseGroup=base.filter(r=>grp(r).includes(q));
+ if(phraseGroup.length)return phraseGroup;
+ return base.filter(r=>r.name.toLowerCase().includes(q)||(r.tag||'').toLowerCase()===q);
+}
+function render(){
+ const all=visible();const v=all.slice(0,$('q').value.trim()?2000:600);
+ $('tbody').innerHTML=v.map(r=>`<tr${r.hidden?' class="hiddenRow"':''}><td><input type="checkbox" ${selected.has(r.id)?'checked':''} onchange="toggleSel(${r.id},this.checked)"></td><td><button class="alt" title="${r.hidden?'Hidden from iMPlayer — click to show':'Shown in iMPlayer — click to hide'}" onclick="toggleHidden(${r.id})">${r.hidden?'🚫':'👁️'}</button></td><td><input style="width:230px" value="${r.name.replaceAll('"','&quot;')}" onchange="setName(${r.id},this.value)"></td><td>${flagFor(r.country)} ${stripFlag(effGroup(r))}</td><td>${r.id}</td>
+ <td>${r.logo?`<img src="${r.logo}" onerror="this.outerHTML='<span style=\'color:#ff8a8a\' title=\'Broken logo link\'>⚠ broken</span>'" style="height:28px;max-width:64px;vertical-align:middle;background:#fff;border-radius:4px;padding:2px" loading="lazy">`:'<span style="color:#ff8a8a">no logo</span>'}<input style="width:130px" value="${r.logo||''}" placeholder="logo URL" onchange="setLogo(${r.id},this.value)"><button class="alt" title="Search the internet for a working updated logo" onclick="findLogo(${r.id})">🔎 Find logo</button>${r.suglogo&&r.suglogo!==r.logo?`<button style="background:#8a6d1a;color:#fff" title="Use suggested new logo" onclick="setLogo(${r.id},'${r.suglogo}')">★ New logo</button>`:``}</td>
+ <td><input list="tagList" value="${r.tag||''}" placeholder="start typing a tag…" onchange="setTag(${r.id},this.value)"></td>
+ <td>${r.sug&&r.sug!==r.tag?`<span class="sug" onclick="setTag(${r.id},'${r.sug}')">${r.sug}</span>`:''}</td>
+ <td class="${r.tag?'ok':'miss'}">${r.tag?'Tagged':'Missing'}</td></tr>`).join('');
+ updSel();
+ renderSide();const miss=rows.filter(r=>!r.tag).length;const hid=rows.filter(r=>r.hidden).length;
+ $('stats').textContent=`${rows.length} channels · ${hid} hidden from TV · ${miss} missing a tag · showing ${v.length} of ${all.length} matching${all.length>v.length?' — search a word or pick a country to narrow':''}`;
+}
+const hiddenEdits=JSON.parse(localStorage.getItem('hiddenEdits')||'{}');
+rows.forEach(r=>{if(hiddenEdits[r.id]!==undefined)r.hidden=hiddenEdits[r.id]});
+function saveHidden(){localStorage.setItem('hiddenEdits',JSON.stringify(hiddenEdits))}
+function toggleHidden(id){const r=rows.find(x=>x.id===id);r.hidden=!r.hidden;hiddenEdits[id]=r.hidden;saveHidden();render()}
+function bulkHide(hide){if(!needSel())return;const t=selRows();t.forEach(r=>{r.hidden=hide;hiddenEdits[r.id]=hide});saveHidden();
+ alert((hide?'Hid ':'Showed ')+t.length+' channels — Publish to apply on TV');render()}
+function setName(id,val){const r=rows.find(x=>x.id===id);r.name=val.trim()||r.origName;nameEdits[id]=r.name;localStorage.setItem('nameEdits',JSON.stringify(nameEdits));render()}
+const logoEdits=JSON.parse(localStorage.getItem('logoEdits')||'{}');
+rows.forEach(r=>{if(logoEdits[r.id]!==undefined)r.logo=logoEdits[r.id]});
+async function findLogo(id){const r=rows.find(x=>x.id===id);
+ const base=r.name.replace(/^(CAN|USA|UK|ESP|MX|ES):\s*/i,'').replace(/\[[^\]]*\]/g,'').trim();
+ const slug=base.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ const folders={Canada:['canada','ca'],USA:['united-states','us'],UK:['united-kingdom','uk'],Spain:['spain','es'],Mexico:['mexico','mx']};
+ const tries=[];
+ const order=[r.country,...Object.keys(folders).filter(c=>c!==r.country)];
+ for(const c of order){const [f,code]=folders[c];
+  tries.push(`https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/${f}/${slug}-${code}.png`);
+  tries.push(`https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/${f}/${slug}-hd-${code}.png`);}
+ for(const u of tries){const ok=await new Promise(res=>{const im=new Image();im.onload=()=>res(true);im.onerror=()=>res(false);im.src=u});
+  if(ok){setLogo(id,u);alert('Found updated logo for '+base);return}}
+ if(confirm('No logo found in the tv-logos collection for '+base+'. Open a web image search instead?')){
+  window.open('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(base+' channel logo png'),'_blank')}}
+function setLogo(id,val){const r=rows.find(x=>x.id===id);r.logo=val.trim();logoEdits[id]=r.logo;localStorage.setItem('logoEdits',JSON.stringify(logoEdits));render()}
+function setTag(id,val){const r=rows.find(x=>x.id===id);r.tag=val.trim();saved[id]=r.tag;localStorage.setItem('tagEdits',JSON.stringify(saved));render()}
+function acceptAll(){visible().forEach(r=>{if(!r.tag&&r.sug){r.tag=r.sug;saved[r.id]=r.tag}});localStorage.setItem('tagEdits',JSON.stringify(saved));render()}
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()}
+const groupEdits=JSON.parse(localStorage.getItem('groupEdits')||'{}');
+const gKey=(country,g)=>country+'\u0000'+g;
+// migrate old unscoped group renames to country-scoped keys
+Object.keys(groupEdits).forEach(k=>{if(!k.includes('\u0000')){const cs=[...new Set(rows.filter(r=>r.group===k).map(r=>r.country))];
+ if(cs.length){cs.forEach(c=>{if(groupEdits[gKey(c,k)]===undefined)groupEdits[gKey(c,k)]=groupEdits[k]});delete groupEdits[k]}}});
+function effGroup(r){const v=groupEdits[gKey(r.country,r.group)];return fixFlag(v!==undefined&&v!==''?v:(groupEdits[r.group]||r.group),r.country)}
+let groupView=false;
+function toggleView(){groupView=!groupView;
+ $('chanTable').style.display=groupView?'none':'';
+ $('groupTable').style.display=groupView?'':'none';$('groupBulk').style.display=groupView?'block':'none';$('bulkPanel').style.display=groupView?'none':'block';
+ $('viewBtn').textContent=groupView?'Back to channels':'Edit group names';
+ if(groupView)renderGroups(); else render();}
+const groupSel=new Set();
+function updGSel(){const n=scopedGroupSel().length;$('gselCount').textContent=n+' groups selected'+(groupSel.size>n?' ('+(groupSel.size-n)+' more outside current filter — bulk edit will not touch them)':'')}
+function toggleGroupSel(g,on){on?groupSel.add(g):groupSel.delete(g);updGSel()}
+function filteredGroups(){const c=$('country').value,q=$('q').value.toLowerCase().trim();
+ const seen=new Map();rows.forEach(r=>{if(c&&r.country!==c)return;const k=gKey(r.country,r.group);if(!seen.has(k))seen.set(k,r)});
+ return [...seen.entries()].filter(([k,r])=>!q||r.group.toLowerCase().includes(q)||effGroup(r).toLowerCase().includes(q)).map(([k])=>k)}
+function scopedGroupSel(){const f=new Set(filteredGroups());return [...groupSel].filter(k=>f.has(k))}
+function allGroups(){return filteredGroups()}
+function selectAllGroups(){allGroups().forEach(g=>groupSel.add(g));updGSel();renderGroups()}
+function clearGroupSel(){groupSel.clear();updGSel();renderGroups()}
+function needGSel(){if(!scopedGroupSel().length){alert(groupSel.size?'Your selected groups are outside the current filter, so bulk edit will not touch them. Clear the filter or select groups shown here.':'Select some groups first');return false}return true}
+function applyGroupEdit(fn){let n=0;scopedGroupSel().forEach(k=>{const g=k.split('\u0000')[1];const cur=groupEdits[k]||g;const next=fn(cur);if(next&&next!==cur){groupEdits[k]=next;n++}});
+ localStorage.setItem('groupEdits',JSON.stringify(groupEdits));alert('Changed '+n+' group names');renderGroups()}
+function bulkGroupReplace(){if(!needGSel())return;const f=$('gFind').value;if(!f){alert('Type what to find first');return}
+ applyGroupEdit(cur=>cur.split(f).join($('gReplace').value).replace(/\s{2,}/g,' ').trim())}
+function bulkGroupAddPrefix(){if(!needGSel())return;const p=$('gPrefix').value;
+ if(!p){alert('Type the prefix first');return}
+ applyGroupEdit(cur=>cur.startsWith(p)?cur:p+cur)}
+function bulkGroupRemovePrefix(){if(!needGSel())return;const p=$('gPrefix').value;
+ if(!p){alert('Type the prefix to remove first');return}
+ applyGroupEdit(cur=>cur.startsWith(p)?cur.slice(p.length).trim():cur)}
+function setGroupHidden(k,hide){rows.forEach(r=>{if(gKey(r.country,r.group)===k){r.hidden=hide;hiddenEdits[r.id]=hide}});saveHidden()}
+function toggleGroupHidden(k){const gh=rows.filter(r=>gKey(r.country,r.group)===k);const hide=!gh.every(r=>r.hidden);
+ setGroupHidden(k,hide);alert((hide?'Hid ':'Showed ')+gh.length+' channels in '+(gh[0]?effGroup(gh[0]):k)+' — Publish to apply on TV');groupView?renderGroups():render()}
+function bulkGroupHide(hide){if(!needGSel())return;let n=0;
+ groupSel.forEach(k=>{n+=rows.filter(r=>gKey(r.country,r.group)===k).length;setGroupHidden(k,hide)});
+ alert((hide?'Hid ':'Showed ')+n+' channels in '+groupSel.size+' groups — Publish to apply on TV');renderGroups()}
+function bulkGroupStrip(){if(!needGSel())return;applyGroupEdit(cur=>cur.replace(/^(AM|EU|AS|AF|OC):\s*/i,''))}
+function bulkGroupClean(){if(!needGSel())return;applyGroupEdit(cur=>cleanQ(cur))}
+function renderGroups(){
+ const ctry=$('country').value;
+ const counts={},rep={};rows.forEach(r=>{if(ctry&&r.country!==ctry)return;const k=gKey(r.country,r.group);counts[k]=(counts[k]||0)+1;rep[k]=r});
+ const q=$('q').value.toLowerCase();
+ const keys=Object.keys(counts).filter(k=>!q||rep[k].group.toLowerCase().includes(q)||effGroup(rep[k]).toLowerCase().includes(q))
+  .sort((a,b)=>effGroup(rep[a]).localeCompare(effGroup(rep[b])));
+ $('gtbody').innerHTML=keys.map(k=>{
+  const r=rep[k],eff=effGroup(r);
+  const gh=rows.filter(x=>gKey(x.country,x.group)===k);const allHidden=gh.every(x=>x.hidden);
+  return `<tr${allHidden?' class="hiddenRow"':''}><td><input type="checkbox" ${groupSel.has(k)?'checked':''} onchange="toggleGroupSel(decodeURIComponent(this.dataset.k),this.checked)" data-k="${encodeURIComponent(k)}"></td>
+  <td><button class="alt" title="${allHidden?'Group hidden from iMPlayer — click to show':'Click to hide whole group from iMPlayer'}" onclick="toggleGroupHidden(decodeURIComponent(this.dataset.k))" data-k="${encodeURIComponent(k)}">${allHidden?'🚫':'👁️'}</button></td>
+  <td><b>${flagFor(r.country)} ${stripFlag(eff)}</b>${ctry?'':' <span class="small">('+r.country+')</span>'}${eff!==r.group?`<div class="small">was: ${r.group}</div>`:''}</td><td>${counts[k]}</td>
+  <td><input style="width:320px" value="${(groupEdits[k]||'').replaceAll('"','&quot;')}" placeholder="type new name…" onchange="setGroup(decodeURIComponent(this.dataset.k),this.value)" data-k="${encodeURIComponent(k)}"></td></tr>`}).join('');
+ $('stats').textContent=keys.length+' groups'+(ctry?' in '+ctry:'')+' · '+keys.reduce((a,k)=>a+counts[k],0)+' channels · '+Object.keys(groupEdits).filter(k=>groupEdits[k]).length+' renamed';
+ updGSel();
+}
+const cleanQ=s=>s.replace(/\s*\[(1080p|720p|480p|2160p|4K|FHD|HD|SD)\]/gi,'').replace(/\s{2,}/g,' ').trim();
+function cleanGroups(){let n=0;filteredGroups().forEach(k=>{const g=k.split('\u0000')[1];const cur=groupEdits[k]||g;const c=cleanQ(cur);if(c!==cur){groupEdits[k]=c;n++}});
+ localStorage.setItem('groupEdits',JSON.stringify(groupEdits));alert('Cleaned '+n+' group names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');groupView?renderGroups():render()}
+function cleanNames(){let n=0;visible().forEach(r=>{const c=cleanQ(r.name);if(c!==r.name){r.name=c;nameEdits[r.id]=c;n++}});
+ localStorage.setItem('nameEdits',JSON.stringify(nameEdits));alert('Cleaned '+n+' channel names'+($('country').value?' in '+$('country').value:'')+' (current filter only)');render()}
+function setGroup(k,val){groupEdits[k]=val.trim();localStorage.setItem('groupEdits',JSON.stringify(groupEdits));groupView?renderGroups():render()}
+function renameGroup(k){const r=rows.find(x=>gKey(x.country,x.group)===k);const cur=r?effGroup(r):k.split('\u0000')[1];
+ const val=prompt('Rename group (this is what customers see on TV):',cur);
+ if(val===null)return;setGroup(k,val)}
+async function publish(){
+ const pin=$('pubPin').value.trim();
+ if(!pin){alert('Enter your Publish PIN first');return}
+ if(!confirm('Publish '+rows.length+' channels to the TV link for all customers?'))return;
+ const channels=rows.map(r=>[r.name,effGroup(r),r.id,r.tag||'',r.logo||'',r.hidden?1:0]);
+ try{
+  await fetch('https://script.google.com/macros/s/AKfycbwRZffATPHr4dJH-5NRtQ9i2mPTrnmq7whVAyubwzwRPtM2v_gmIiDxPGrSfNuqQaOuGw/exec',
+   {method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({pin:pin,channels:channels})});
+  alert('Published! Refresh the playlist in your player to see the changes. (If nothing changed, check the PIN.)');
+ }catch(e){alert('Publish failed: '+e.message)}
+}
+function exportCSV(){const esc=s=>'"'+String(s??'').replaceAll('"','""')+'"';
+ download('channel_tags.csv','Country,Group,New Group,Channel,Stream ID,Guide Tag\n'+rows.map(r=>[r.country,r.group,effGroup(r),r.name,r.id,r.tag].map(esc).join(',')).join('\n'),'text/csv')}
+function exportJSON(){download('channel_tags.json',JSON.stringify(rows,null,1),'application/json')}
+function exportM3U(){
+ const srv=$('srv').value.trim().replace(/\/$/,''),usr=$('usr').value.trim(),pwd=$('pwd').value.trim();
+ if(!srv||!usr||!pwd){alert('Enter your server URL, username and password first');return}
+ const lines=['#EXTM3U'];
+ rows.forEach(r=>{
+  const group=effGroup(r);
+  lines.push(`#EXTINF:-1 tvg-id="${r.tag||''}" tvg-logo="${r.logo||''}" group-title="${group}",${r.name}`);
+  lines.push(`${srv}/live/${usr}/${pwd}/${r.id}.ts`);
+ });
+ download('elite_tv_playlist.m3u',lines.join('\n'),'audio/x-mpegurl');
+}
+function exportSettings(){
+ const data={tagEdits:saved,nameEdits:nameEdits,groupEdits:groupEdits,groupOverride:groupOverride,logoEdits:logoEdits,hiddenEdits:hiddenEdits};
+ download('elite_tv_editor_settings.json',JSON.stringify(data),'application/json');
+}
+$('settingsFile').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
+ try{const d=JSON.parse(t);
+  ['tagEdits','nameEdits','groupEdits','groupOverride','logoEdits','hiddenEdits'].forEach(k=>{
+    if(d[k])localStorage.setItem(k,JSON.stringify(d[k]))});
+  alert('Settings loaded — reloading editor');location.reload();
+ }catch(err){alert('That is not a settings file')}})};
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
+ const out=[];let cur=null;
+ t.split(/\r?\n/).forEach(line=>{if(line.startsWith('#EXTINF')){
+   const name=line.split(',').slice(1).join(',').trim();
+   const tag=(line.match(/tvg-id="([^"]*)"/)||[])[1]||'';
+   const group=(line.match(/group-title="([^"]*)"/)||[])[1]||'';
+   cur={name,group,country:'',id:out.length+1,tag,sug:''};out.push(cur);}});
+ if(out.length){rows=out;render();alert(out.length+' channels loaded from playlist');}
+ else alert('No channels found in that file');})};
+['q','country','tagFilter','visFilter'].forEach(id=>$(id).addEventListener('input',()=>{updSel();if(groupView)renderGroups();else render()}));
+const guideTags=[];
+document.getElementById('tagList').innerHTML=guideTags.map(x=>`<option value="${x}">`).join('');
+
+function renderSide(){
+ const counts={},rep={};
+ rows.forEach(r=>{const k=gKey(r.country,r.group);counts[k]=(counts[k]||0)+1;rep[k]=r});
+ const order={Canada:0,USA:1,UK:2,Spain:3,Mexico:4};
+ const keys=Object.keys(counts).sort((a,b)=>order[rep[a].country]-order[rep[b].country]||effGroup(rep[a]).localeCompare(effGroup(rep[b])));
+ const q=$('q').value.toLowerCase().trim();
+ $('glist').innerHTML='<div class="gitem'+(!q?' active':'')+'" onclick="pickGroup(\'\',\'\')"><span>All channels</span><span class="n">'+rows.length+'</span></div>'+
+ keys.map(k=>{const r=rep[k],g=stripFlag(effGroup(r)),full=effGroup(r);
+  const allHidden=rows.filter(x=>gKey(x.country,x.group)===k).every(x=>x.hidden);
+  const label=flagImg(r.country)+g;
+  return `<div class="gitem${q===g.toLowerCase()?' active':''}${allHidden?' hiddenG':''}" onclick="pickGroup(decodeURIComponent(this.dataset.g),decodeURIComponent(this.dataset.c))" data-g="${encodeURIComponent(g)}" data-c="${encodeURIComponent(r.country)}"><span style="display:flex;align-items:center;gap:7px"><button class="alt" style="padding:2px 7px;font-size:13px;flex:0 0 auto" title="${allHidden?'Group hidden from TV — click to show':'Click to hide whole group from TV'}" onclick="event.stopPropagation();toggleGroupHidden(decodeURIComponent(this.dataset.k))" data-k="${encodeURIComponent(k)}">${allHidden?'🚫':'👁️'}</button><button class="alt" style="padding:2px 7px;font-size:13px;flex:0 0 auto" title="Rename this group" onclick="event.stopPropagation();renameGroup(decodeURIComponent(this.dataset.k))" data-k="${encodeURIComponent(k)}">✏️</button><span>${label}</span></span><span class="n">${counts[k]}</span></div>`}).join('');
+}
+function pickGroup(g,c){$('q').value=g;$('country').value=c;if(groupView)toggleView();render()}
+
+
+document.getElementById('stats').textContent='Loading channels…';
+fetch('https://raw.githubusercontent.com/elumley/elitetv-guide/main/editor_data.json?v='+Date.now())
+ .then(r=>r.json()).then(d=>{rows=d.rows;guideTags.push(...d.tags);
+  rows.forEach(r=>{if(saved[r.id]!==undefined)r.tag=saved[r.id]});
+  rows.forEach(r=>{r.origName=r.name;if(nameEdits[r.id])r.name=nameEdits[r.id]});
+  rows.forEach(r=>{if(groupOverride[r.id])r.group=groupOverride[r.id]});
+  rows.forEach(r=>{if(hiddenEdits[r.id]!==undefined)r.hidden=hiddenEdits[r.id]});
+  rows.forEach(r=>{if(logoEdits[r.id]!==undefined)r.logo=logoEdits[r.id]});
+  document.getElementById('tagList').innerHTML=guideTags.map(x=>`<option value="${x}">`).join('');
+  render();})
+ .catch(e=>{document.getElementById('stats').textContent='Could not load channel data — check your internet and refresh.'});
+</script></body></html>
