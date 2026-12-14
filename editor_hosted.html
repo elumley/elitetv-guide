@@ -374,8 +374,7 @@ function pickGroup(g,c){$('q').value=g;$('country').value=c;if(groupView)toggleV
 
 
 document.getElementById('stats').textContent='Loading channels…';
-fetch('https://raw.githubusercontent.com/elumley/elitetv-guide/main/editor_data.json?v='+Date.now())
- .then(r=>r.json()).then(d=>{rows=d.rows;guideTags.push(...d.tags);
+(window.__DATA__?Promise.resolve(window.__DATA__):fetch('https://raw.githubusercontent.com/elumley/elitetv-guide/main/editor_data.json?v='+Date.now()).then(r=>r.json())).then(d=>{rows=d.rows;guideTags.push(...d.tags);
   rows.forEach(r=>{if(saved[r.id]!==undefined)r.tag=saved[r.id]});
   rows.forEach(r=>{r.origName=r.name;if(nameEdits[r.id])r.name=nameEdits[r.id]});
   rows.forEach(r=>{if(groupOverride[r.id])r.group=groupOverride[r.id]});
