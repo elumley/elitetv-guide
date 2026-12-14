@@ -19053,5 +19053,145 @@
   "file": "US2",
   "names": [],
   "shift": 0
+ },
+ {
+  "id": "21jumpstreet.us",
+  "src": "plex.tv.21.Jump.Street.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "alf.us",
+  "src": "plex.tv.ALF.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "ancientaliens.us",
+  "src": "plex.tv.Ancient.Aliens.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "baywatch.us",
+  "src": "plex.tv.Baywatch.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "continuum.us",
+  "src": "plex.tv.Continuum.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "fearfactor.us",
+  "src": "plex.tv.Fear.Factor.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "mylittlepony.us",
+  "src": "plex.tv.My.Little.Pony.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "thatgirl.us",
+  "src": "plex.tv.That.Girl.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "wired2fish.us",
+  "src": "plex.tv.Wired2Fish.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "tmz.us",
+  "src": "plex.tv.TMZ.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "cornergas.us",
+  "src": "plex.tv.Corner.Gas.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "tarimatv.us",
+  "src": "plex.tv.Tarima.TV.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "xitehits.us",
+  "src": "plex.tv.XITE.Hits.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "xitenuevolatino.us",
+  "src": "plex.tv.XITE.Nuevo.Latino.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "beinsportsxtra.us",
+  "src": "plex.tv.beIN.SPORTS.XTRA.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "golfpass.us",
+  "src": "plex.tv.GolfPass.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "lovenature.us",
+  "src": "plex.tv.Love.Nature.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "T26",
+  "src": "plex.tv.TRACE.Urban.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "euronews.mx",
+  "src": "plex.tv.Euronews.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
+ },
+ {
+  "id": "France.24.es",
+  "src": "plex.tv.FRANCE.24.plex",
+  "file": "PLEX1",
+  "names": [],
+  "shift": 0
  }
 ]
