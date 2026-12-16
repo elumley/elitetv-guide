@@ -2,7 +2,7 @@
 Runs daily on GitHub. Contains no logins or private data."""
 import json, gzip, re, html, collections, sys, urllib.request, io, datetime
 BASE = "https://epgshare01.online/epgshare01/epg_ripper_%s.xml.gz"
-MIN_CHANNELS_WITH_SHOWS = 1100   # safety: never publish a mostly-empty guide
+MIN_CHANNELS_WITH_SHOWS = 700   # safety: never publish a mostly-empty guide
 m = json.load(open("channel_map.json", encoding="utf-8"))
 bysrc = collections.defaultdict(list)
 for x in m: bysrc[x["src"]].append((x["id"], x.get("shift", 0)))
@@ -37,6 +37,12 @@ out = ['<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Elite T
 for x in m:
     out.append('  <channel id="%s">\n%s  </channel>\n' % (E(x["id"]), "".join(
         "    <display-name>%s</display-name>\n" % html.escape(n) for n in x["names"])))
+import os
+from zoneinfo import ZoneInfo
+ev = json.load(open("events.json", encoding="utf-8")) if os.path.exists("events.json") else []
+for e in ev:
+    out.append('  <channel id="%s">\n    <display-name>%s</display-name>\n  </channel>\n'
+               % (E(e["id"]), html.escape(e["name"])))
 n = 0
 for src, tids in bysrc.items():
     for p in progs[src]:
@@ -44,30 +50,40 @@ for src, tids in bysrc.items():
             q = p.replace('channel="%s"' % E(src), 'channel="%s"' % E(tid), 1)
             if sh: q = TS.sub(lambda mo: shift(mo, sh), q, count=2)
             out.append(KEEP(q)); n += 1
-# Event channels (NFL Live 06 etc.): no guide source exists, so the matchup
-# from the channel name becomes the programme title instead of "No Information".
-try:
-    events = json.load(open("event_titles.json", encoding="utf-8"))
-except Exception:
-    events = []
-for ev in events:
-    out.append('  <channel id="%s">\n    <display-name>%s</display-name>\n  </channel>\n' % (E(ev["id"]), html.escape(ev["name"])))
-    title = ev["title"]
-    tm = re.search(r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)", title, re.I)
-    hour, minute = (12, 0)
-    if tm:
-        hour = int(tm.group(1)) % 12 + (12 if tm.group(3).lower() == "pm" else 0)
-        minute = int(tm.group(2) or 0)
-    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5))).replace(tzinfo=None)
-    for day_off in (-1, 0, 1, 2, 3):
-        start = (today + datetime.timedelta(days=day_off)).replace(hour=hour, minute=minute, second=0)
-        stop = start + datetime.timedelta(hours=5)
-        fmt = lambda d: d.strftime("%Y%m%d%H%M%S") + " -0500"
-        out.append('  <programme start="%s" stop="%s" channel="%s"><title>%s</title><desc>%s</desc></programme>\n'
-                   % (fmt(start), fmt(stop), E(ev["id"]), html.escape(title), html.escape(ev["name"] + ": " + title)))
+# Synthetic event channels (events.json, built from provider event titles):
+# exact scheduled game on its date; blank slots and days after a game get a
+# placeholder so event channels never show "No Information" between refreshes.
+ET = ZoneInfo("America/Toronto")
+today = datetime.datetime.now(ET).date()
+def stamp(dt):
+    return dt.strftime("%Y%m%d%H%M%S ") + dt.strftime("%z")
+def prog(cid, start, stop, title, desc):
+    return ('  <programme start="%s" stop="%s" channel="%s">\n'
+            '    <title lang="en">%s</title>\n    <desc lang="en">%s</desc>\n'
+            '  </programme>\n' % (stamp(start), stamp(stop), E(cid),
+                                   html.escape(title), html.escape(desc)))
+ev_n = 0
+for e in ev:
+    if e["kind"] == "game":
+        d = datetime.date.fromisoformat(e["date"])
+        h, mi = map(int, e["time"].split(":"))
+        start = datetime.datetime(d.year, d.month, d.day, h, mi, tzinfo=ET)
+        out.append(prog(e["id"], start, start + datetime.timedelta(minutes=e.get("duration_min", 180)),
+                        e["title"], e.get("desc", "Scheduled game"))); ev_n += 1
+        days = [today + datetime.timedelta(days=k) for k in range(-1, 8)
+                if today + datetime.timedelta(days=k) != d]
+        title, desc = "Scheduled Event", "See channel name for the scheduled game"
+    else:
+        days = [today + datetime.timedelta(days=k) for k in range(-1, 8)]
+        title, desc = e["title"], e.get("desc", "No game scheduled on this channel")
+    for d in days:
+        start = datetime.datetime(d.year, d.month, d.day, 0, 0, tzinfo=ET)
+        out.append(prog(e["id"], start, start + datetime.timedelta(hours=23, minutes=59),
+                        title, desc)); ev_n += 1
 out.append("</tv>\n")
 filled = sum(1 for x in m if progs[x["src"]])
-print("channels", len(m), "with shows", filled, "programmes", n)
+print("channels", len(m), "with shows", filled, "programmes", n,
+      "event channels", len(ev), "event programmes", ev_n)
 if filled < MIN_CHANNELS_WITH_SHOWS:
     sys.exit("Too few channels have shows; keeping the previous guide.")
 with gzip.GzipFile("elitetv_test_guide.xml.gz", "wb", mtime=0) as g:

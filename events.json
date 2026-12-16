@@ -1,0 +1,2550 @@
+[
+ {
+  "id": "event.flo.10",
+  "name": "2026 Wayne Profit Classic - Men's: Methodist vs Lynchburg @ Dec 16 3:00 PM :Flo College  10",
+  "kind": "game",
+  "title": "2026 Wayne Profit Classic - Men's: Methodist vs Lynchburg",
+  "date": "2026-12-16",
+  "time": "15:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.04",
+  "name": "2026 Wayne Profit Classic - Men's: Randolph vs Lynchburg @ Dec 16 1:00 PM :Flo College  04",
+  "kind": "game",
+  "title": "2026 Wayne Profit Classic - Men's: Randolph vs Lynchburg",
+  "date": "2026-12-16",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.100",
+  "name": ":Flo College  100",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.44",
+  "name": ":Flo College  44",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.45",
+  "name": ":Flo College  45",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.46",
+  "name": ":Flo College  46",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.47",
+  "name": ":Flo College  47",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.48",
+  "name": ":Flo College  48",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.49",
+  "name": ":Flo College  49",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.50",
+  "name": ":Flo College  50",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.51",
+  "name": ":Flo College  51",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.52",
+  "name": ":Flo College  52",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.53",
+  "name": ":Flo College  53",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.54",
+  "name": ":Flo College  54",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.55",
+  "name": ":Flo College  55",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.56",
+  "name": ":Flo College  56",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.57",
+  "name": ":Flo College  57",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.58",
+  "name": ":Flo College  58",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.59",
+  "name": ":Flo College  59",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.60",
+  "name": ":Flo College  60",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.61",
+  "name": ":Flo College  61",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.62",
+  "name": ":Flo College  62",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.63",
+  "name": ":Flo College  63",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.64",
+  "name": ":Flo College  64",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.65",
+  "name": ":Flo College  65",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.66",
+  "name": ":Flo College  66",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.67",
+  "name": ":Flo College  67",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.68",
+  "name": ":Flo College  68",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.69",
+  "name": ":Flo College  69",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.70",
+  "name": ":Flo College  70",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.71",
+  "name": ":Flo College  71",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.72",
+  "name": ":Flo College  72",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.73",
+  "name": ":Flo College  73",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.74",
+  "name": ":Flo College  74",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.75",
+  "name": ":Flo College  75",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.76",
+  "name": ":Flo College  76",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.77",
+  "name": ":Flo College  77",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.78",
+  "name": ":Flo College  78",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.79",
+  "name": ":Flo College  79",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.80",
+  "name": ":Flo College  80",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.81",
+  "name": ":Flo College  81",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.82",
+  "name": ":Flo College  82",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.83",
+  "name": ":Flo College  83",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.84",
+  "name": ":Flo College  84",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.85",
+  "name": ":Flo College  85",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.86",
+  "name": ":Flo College  86",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.87",
+  "name": ":Flo College  87",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.88",
+  "name": ":Flo College  88",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.89",
+  "name": ":Flo College  89",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.90",
+  "name": ":Flo College  90",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.91",
+  "name": ":Flo College  91",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.92",
+  "name": ":Flo College  92",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.93",
+  "name": ":Flo College  93",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.94",
+  "name": ":Flo College  94",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.95",
+  "name": ":Flo College  95",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.96",
+  "name": ":Flo College  96",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.97",
+  "name": ":Flo College  97",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.98",
+  "name": ":Flo College  98",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.99",
+  "name": ":Flo College  99",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.flo.16",
+  "name": "AIC vs Daemen @ Dec 16 5:00 PM :Flo College  16",
+  "kind": "game",
+  "title": "AIC vs Daemen",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.01",
+  "name": "Alma vs Wilmington @ Dec 16 12:00 PM :Flo College  01",
+  "kind": "game",
+  "title": "Alma vs Wilmington",
+  "date": "2026-12-16",
+  "time": "12:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.39",
+  "name": "Antelope Valley vs Cypress @ Dec 16 8:00 PM :Flo College  39",
+  "kind": "game",
+  "title": "Antelope Valley vs Cypress",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.27",
+  "name": "Arlington Baptist vs TAMIU @ Dec 16 7:00 PM :Flo College  27",
+  "kind": "game",
+  "title": "Arlington Baptist vs TAMIU",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.02",
+  "name": "Arlington Baptist vs UMHB @ Dec 16 12:30 PM :Flo College  02",
+  "kind": "game",
+  "title": "Arlington Baptist vs UMHB",
+  "date": "2026-12-16",
+  "time": "12:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.17",
+  "name": "Averett vs Greensboro @ Dec 16 5:00 PM :Flo College  17",
+  "kind": "game",
+  "title": "Averett vs Greensboro",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.42",
+  "name": "Azusa Pacific vs Linfield @ Dec 16 9:00 PM :Flo College  42",
+  "kind": "game",
+  "title": "Azusa Pacific vs Linfield",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.43",
+  "name": "Bates vs Occidental @ Dec 16 10:00 PM :Flo College  43",
+  "kind": "game",
+  "title": "Bates vs Occidental",
+  "date": "2026-12-16",
+  "time": "22:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.19",
+  "name": "Bridgeport vs SCSU @ Dec 16 5:30 PM :Flo College  19",
+  "kind": "game",
+  "title": "Bridgeport vs SCSU",
+  "date": "2026-12-16",
+  "time": "17:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.22",
+  "name": "Capital vs Baldwin Wallace @ Dec 16 6:00 PM :Flo College  22",
+  "kind": "game",
+  "title": "Capital vs Baldwin Wallace",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.36",
+  "name": "Carson-Newman vs UVA Wise @ Dec 16 7:30 PM :Flo College  36",
+  "kind": "game",
+  "title": "Carson-Newman vs UVA Wise",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.37",
+  "name": "Catawba vs Coker @ Dec 16 7:30 PM :Flo College  37",
+  "kind": "game",
+  "title": "Catawba vs Coker",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.40",
+  "name": "CBU vs Valdosta State @ Dec 16 8:00 PM :Flo College  40",
+  "kind": "game",
+  "title": "CBU vs Valdosta State",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.28",
+  "name": "Christopher Newport vs Batten @ Dec 16 7:00 PM :Flo College  28",
+  "kind": "game",
+  "title": "Christopher Newport vs Batten",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.23",
+  "name": "Delaware Valley vs Drexel @ Dec 16 6:00 PM :Flo College  23",
+  "kind": "game",
+  "title": "Delaware Valley vs Drexel",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.18",
+  "name": "Franklin Pierce vs Queens (NY) @ Dec 16 5:00 PM :Flo College  18",
+  "kind": "game",
+  "title": "Franklin Pierce vs Queens (NY)",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.29",
+  "name": "Georgian Court vs CSI @ Dec 16 7:00 PM :Flo College  29",
+  "kind": "game",
+  "title": "Georgian Court vs CSI",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.24",
+  "name": "Holy Family vs Molloy @ Dec 16 6:00 PM :Flo College  24",
+  "kind": "game",
+  "title": "Holy Family vs Molloy",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.30",
+  "name": "Howard Payne vs Austin College @ Dec 16 7:00 PM :Flo College  30",
+  "kind": "game",
+  "title": "Howard Payne vs Austin College",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.20",
+  "name": "Ill.-Springfield vs Thomas More @ Dec 16 5:30 PM :Flo College  20",
+  "kind": "game",
+  "title": "Ill.-Springfield vs Thomas More",
+  "date": "2026-12-16",
+  "time": "17:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.25",
+  "name": "Kalamazoo vs Capital @ Dec 16 6:00 PM :Flo College  25",
+  "kind": "game",
+  "title": "Kalamazoo vs Capital",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.11",
+  "name": "Kansas Christian vs Okla. Christian @ Dec 16 3:00 PM :Flo College  11",
+  "kind": "game",
+  "title": "Kansas Christian vs Okla. Christian",
+  "date": "2026-12-16",
+  "time": "15:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.38",
+  "name": "Lincoln Memorial vs Emory & Henry @ Dec 16 7:30 PM :Flo College  38",
+  "kind": "game",
+  "title": "Lincoln Memorial vs Emory & Henry",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.31",
+  "name": "Longwood vs Elon @ Dec 16 7:00 PM :Flo College  31",
+  "kind": "game",
+  "title": "Longwood vs Elon",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.32",
+  "name": "MACU vs Hampton @ Dec 16 7:00 PM :Flo College  32",
+  "kind": "game",
+  "title": "MACU vs Hampton",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.13",
+  "name": "Mars Hill vs Tusculum @ Dec 16 4:00 PM :Flo College  13",
+  "kind": "game",
+  "title": "Mars Hill vs Tusculum",
+  "date": "2026-12-16",
+  "time": "16:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.12",
+  "name": "Mary Washington vs W&L @ Dec 16 3:00 PM :Flo College  12",
+  "kind": "game",
+  "title": "Mary Washington vs W&L",
+  "date": "2026-12-16",
+  "time": "15:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.41",
+  "name": "McMurry vs Occidental @ Dec 16 8:00 PM :Flo College  41",
+  "kind": "game",
+  "title": "McMurry vs Occidental",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.15",
+  "name": "McMurry vs Schreiner @ Dec 16 4:30 PM :Flo College  15",
+  "kind": "game",
+  "title": "McMurry vs Schreiner",
+  "date": "2026-12-16",
+  "time": "16:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.07",
+  "name": "Mount Union vs Carnegie Mellon @ Dec 16 2:00 PM :Flo College  07",
+  "kind": "game",
+  "title": "Mount Union vs Carnegie Mellon",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.08",
+  "name": "New Mexico Highlands vs St. Edward's @ Dec 16 2:00 PM :Flo College  08",
+  "kind": "game",
+  "title": "New Mexico Highlands vs St. Edward's",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.05",
+  "name": "Newberry vs Anderson (SC) @ Dec 16 1:00 PM :Flo College  05",
+  "kind": "game",
+  "title": "Newberry vs Anderson (SC)",
+  "date": "2026-12-16",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.33",
+  "name": "Northwood (MI) vs Kentucky Wesleyan @ Dec 16 7:00 PM :Flo College  33",
+  "kind": "game",
+  "title": "Northwood (MI) vs Kentucky Wesleyan",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.34",
+  "name": "Otterbein vs Marietta @ Dec 16 7:00 PM :Flo College  34",
+  "kind": "game",
+  "title": "Otterbein vs Marietta",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.06",
+  "name": "Randolph Tri-Meet @ Dec 16 1:00 PM :Flo College  06",
+  "kind": "game",
+  "title": "Randolph Tri-Meet",
+  "date": "2026-12-16",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.35",
+  "name": "Salem International vs Daemen @ Dec 16 7:00 PM :Flo College  35",
+  "kind": "game",
+  "title": "Salem International vs Daemen",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.21",
+  "name": "Salem vs Malone @ Dec 16 5:30 PM :Flo College  21",
+  "kind": "game",
+  "title": "Salem vs Malone",
+  "date": "2026-12-16",
+  "time": "17:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.09",
+  "name": "Southern Virginia vs Meredith @ Dec 16 2:00 PM :Flo College  09",
+  "kind": "game",
+  "title": "Southern Virginia vs Meredith",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.14",
+  "name": "Ursinus vs Elizabethtown @ Dec 16 4:00 PM :Flo College  14",
+  "kind": "game",
+  "title": "Ursinus vs Elizabethtown",
+  "date": "2026-12-16",
+  "time": "16:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.03",
+  "name": "Warren Wilson vs Brevard College @ Dec 16 12:45 PM :Flo College  03",
+  "kind": "game",
+  "title": "Warren Wilson vs Brevard College",
+  "date": "2026-12-16",
+  "time": "12:45",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.flo.26",
+  "name": "Wingate vs Lenoir-Rhyne @ Dec 16 6:00 PM :Flo College  26",
+  "kind": "game",
+  "title": "Wingate vs Lenoir-Rhyne",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.01",
+  "name": "Boston Celtics vs Washington Wizards @ Dec 16 7:00 PM :NBA  01",
+  "kind": "game",
+  "title": "Boston Celtics vs Washington Wizards",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.06",
+  "name": "Brooklyn Nets vs Dallas Mavericks @ Dec 16 7:30 PM :NBA  06",
+  "kind": "game",
+  "title": "Brooklyn Nets vs Dallas Mavericks",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.02",
+  "name": "Charlotte Hornets vs LA Clippers @ Dec 16 7:00 PM :NBA  02",
+  "kind": "game",
+  "title": "Charlotte Hornets vs LA Clippers",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.08",
+  "name": "Chicago Bulls vs Utah Jazz @ Dec 16 8:00 PM :NBA  08",
+  "kind": "game",
+  "title": "Chicago Bulls vs Utah Jazz",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.03",
+  "name": "Detroit Pistons vs Phoenix Suns @ Dec 16 7:00 PM :NBA  03",
+  "kind": "game",
+  "title": "Detroit Pistons vs Phoenix Suns",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.12",
+  "name": "Houston Rockets vs Milwaukee Bucks @ Dec 16 8:30 PM :NBA  12",
+  "kind": "game",
+  "title": "Houston Rockets vs Milwaukee Bucks",
+  "date": "2026-12-16",
+  "time": "20:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.04",
+  "name": "Indiana Pacers vs Golden State Warriors @ Dec 16 7:00 PM :NBA  04",
+  "kind": "game",
+  "title": "Indiana Pacers vs Golden State Warriors",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.09",
+  "name": "Memphis Grizzlies vs Miami Heat @ Dec 16 8:00 PM :NBA  09",
+  "kind": "game",
+  "title": "Memphis Grizzlies vs Miami Heat",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.13",
+  "name": "NBA 13 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nba.14",
+  "name": "NBA 14 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nba.15",
+  "name": "NBA 15 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nba.10",
+  "name": "New Orleans Pelicans vs New York Knicks @ Dec 16 8:00 PM :NBA  10",
+  "kind": "game",
+  "title": "New Orleans Pelicans vs New York Knicks",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.11",
+  "name": "Oklahoma City Thunder vs Sacramento Kings @ Dec 16 8:00 PM :NBA  11",
+  "kind": "game",
+  "title": "Oklahoma City Thunder vs Sacramento Kings",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.05",
+  "name": "Orlando Magic vs Cleveland Cavaliers @ Dec 16 7:00 PM :NBA  05",
+  "kind": "game",
+  "title": "Orlando Magic vs Cleveland Cavaliers",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nba.07",
+  "name": "Toronto Raptors vs San Antonio Spurs @ Dec 16 7:30 PM :NBA  07",
+  "kind": "game",
+  "title": "Toronto Raptors vs San Antonio Spurs",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.32",
+  "name": ":NCAAB W  32",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.33",
+  "name": ":NCAAB W  33",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.34",
+  "name": ":NCAAB W  34",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.35",
+  "name": ":NCAAB W  35",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.36",
+  "name": ":NCAAB W  36",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.37",
+  "name": ":NCAAB W  37",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.38",
+  "name": ":NCAAB W  38",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.39",
+  "name": ":NCAAB W  39",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.40",
+  "name": ":NCAAB W  40",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.41",
+  "name": ":NCAAB W  41",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.42",
+  "name": ":NCAAB W  42",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.43",
+  "name": ":NCAAB W  43",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.44",
+  "name": ":NCAAB W  44",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.45",
+  "name": "NCAAB W  45",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.ncaaw.01",
+  "name": "NCAAW: App State vs Marshall @ Dec 16 11:00 AM :NCAAB W  01",
+  "kind": "game",
+  "title": "NCAAW: App State vs Marshall",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.19",
+  "name": "NCAAW: Austin Peay vs Lipscomb @ Dec 16 7:00 PM :NCAAB W  19",
+  "kind": "game",
+  "title": "NCAAW: Austin Peay vs Lipscomb",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.21",
+  "name": "NCAAW: Carolina University vs UNC Greensboro @ Dec 16 7:00 PM :NCAAB W  21",
+  "kind": "game",
+  "title": "NCAAW: Carolina University vs UNC Greensboro",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.15",
+  "name": "NCAAW: Charleston Southern vs East Tennessee State @ Dec 16 7:00 PM :NCAAB W  15",
+  "kind": "game",
+  "title": "NCAAW: Charleston Southern vs East Tennessee State",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.22",
+  "name": "NCAAW: Columbia vs Fairfield @ Dec 16 7:00 PM :NCAAB W  22",
+  "kind": "game",
+  "title": "NCAAW: Columbia vs Fairfield",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.09",
+  "name": "NCAAW: Dartmouth vs St Johns @ Dec 16 6:00 PM :NCAAB W  09",
+  "kind": "game",
+  "title": "NCAAW: Dartmouth vs St Johns",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.12",
+  "name": "NCAAW: Elon vs Presbyterian @ Dec 16 6:00 PM :NCAAB W  12",
+  "kind": "game",
+  "title": "NCAAW: Elon vs Presbyterian",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.23",
+  "name": "NCAAW: George Mason vs Florida Gulf Coast @ Dec 16 7:00 PM :NCAAB W  23",
+  "kind": "game",
+  "title": "NCAAW: George Mason vs Florida Gulf Coast",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.13",
+  "name": "NCAAW: Georgia State vs Coastal Carolina @ Dec 16 6:00 PM :NCAAB W  13",
+  "kind": "game",
+  "title": "NCAAW: Georgia State vs Coastal Carolina",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.03",
+  "name": "NCAAW: Kennesaw State vs South Carolina Upstate @ Dec 16 11:00 AM :NCAAB W  03",
+  "kind": "game",
+  "title": "NCAAW: Kennesaw State vs South Carolina Upstate",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.16",
+  "name": "NCAAW: King University vs Liberty @ Dec 16 7:00 PM :NCAAB W  16",
+  "kind": "game",
+  "title": "NCAAW: King University vs Liberty",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.07",
+  "name": "NCAAW: LaGrange vs West Georgia @ Dec 16 2:00 PM :NCAAB W  07",
+  "kind": "game",
+  "title": "NCAAW: LaGrange vs West Georgia",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.27",
+  "name": "NCAAW: Lindenwood vs Kansas @ Dec 16 7:30 PM :NCAAB W  27",
+  "kind": "game",
+  "title": "NCAAW: Lindenwood vs Kansas",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.25",
+  "name": "NCAAW: Louisiana vs Louisiana Tech @ Dec 16 7:30 PM :NCAAB W  25",
+  "kind": "game",
+  "title": "NCAAW: Louisiana vs Louisiana Tech",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.17",
+  "name": "NCAAW: Mercer vs High Point @ Dec 16 7:00 PM :NCAAB W  17",
+  "kind": "game",
+  "title": "NCAAW: Mercer vs High Point",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.20",
+  "name": "NCAAW: Mississippi Valley State vs Memphis @ Dec 16 7:00 PM :NCAAB W  20",
+  "kind": "game",
+  "title": "NCAAW: Mississippi Valley State vs Memphis",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.06",
+  "name": "NCAAW: North Florida vs Texas Tech @ Dec 16 12:30 PM :NCAAB W  06",
+  "kind": "game",
+  "title": "NCAAW: North Florida vs Texas Tech",
+  "date": "2026-12-16",
+  "time": "12:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.05",
+  "name": "NCAAW: Northwestern vs Loyola Chicago @ Dec 16 12:00 PM :NCAAB W  05",
+  "kind": "game",
+  "title": "NCAAW: Northwestern vs Loyola Chicago",
+  "date": "2026-12-16",
+  "time": "12:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.28",
+  "name": "NCAAW: Oakland vs Arizona @ Dec 16 8:00 PM :NCAAB W  28",
+  "kind": "game",
+  "title": "NCAAW: Oakland vs Arizona",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.29",
+  "name": "NCAAW: Ohio vs Saint Louis @ Dec 16 8:00 PM :NCAAB W  29",
+  "kind": "game",
+  "title": "NCAAW: Ohio vs Saint Louis",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.30",
+  "name": "NCAAW: Park University vs Northern Arizona @ Dec 16 8:00 PM :NCAAB W  30",
+  "kind": "game",
+  "title": "NCAAW: Park University vs Northern Arizona",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.08",
+  "name": "NCAAW: Radford vs Chattanooga @ Dec 16 5:00 PM :NCAAB W  08",
+  "kind": "game",
+  "title": "NCAAW: Radford vs Chattanooga",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.18",
+  "name": "NCAAW: South Alabama vs Southern Miss @ Dec 16 7:00 PM :NCAAB W  18",
+  "kind": "game",
+  "title": "NCAAW: South Alabama vs Southern Miss",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.02",
+  "name": "NCAAW: Tennessee Tech vs Gardner Webb @ Dec 16 11:00 AM :NCAAB W  02",
+  "kind": "game",
+  "title": "NCAAW: Tennessee Tech vs Gardner Webb",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.14",
+  "name": "NCAAW: UL Monroe vs Troy @ Dec 16 6:15 PM :NCAAB W  14",
+  "kind": "game",
+  "title": "NCAAW: UL Monroe vs Troy",
+  "date": "2026-12-16",
+  "time": "18:15",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.10",
+  "name": "NCAAW: UMass Lowell vs Massachusetts @ Dec 16 6:00 PM :NCAAB W  10",
+  "kind": "game",
+  "title": "NCAAW: UMass Lowell vs Massachusetts",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.24",
+  "name": "NCAAW: UT Arlington vs Missouri State @ Dec 16 7:30 PM :NCAAB W  24",
+  "kind": "game",
+  "title": "NCAAW: UT Arlington vs Missouri State",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.31",
+  "name": "NCAAW: Utah State vs Idaho @ Dec 16 9:00 PM :NCAAB W  31",
+  "kind": "game",
+  "title": "NCAAW: Utah State vs Idaho",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.11",
+  "name": "NCAAW: Western Kentucky vs Holy Cross @ Dec 16 6:00 PM :NCAAB W  11",
+  "kind": "game",
+  "title": "NCAAW: Western Kentucky vs Holy Cross",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.04",
+  "name": "NCAAW: Winthrop vs Charlotte @ Dec 16 11:00 AM :NCAAB W  04",
+  "kind": "game",
+  "title": "NCAAW: Winthrop vs Charlotte",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.ncaaw.26",
+  "name": "NCAAW: Wisconsin Lutheran vs Green Bay @ Dec 16 7:30 PM :NCAAB W  26",
+  "kind": "game",
+  "title": "NCAAW: Wisconsin Lutheran vs Green Bay",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.100",
+  "name": ":Paramount+  100",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.14",
+  "name": ":Paramount+  14",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.15",
+  "name": ":Paramount+  15",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.16",
+  "name": ":Paramount+  16",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.17",
+  "name": ":Paramount+  17",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.18",
+  "name": ":Paramount+  18",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.19",
+  "name": ":Paramount+  19",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.21",
+  "name": ":Paramount+  21",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.22",
+  "name": ":Paramount+  22",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.23",
+  "name": ":Paramount+  23",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.24",
+  "name": ":Paramount+  24",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.26",
+  "name": ":Paramount+  26",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.27",
+  "name": ":Paramount+  27",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.28",
+  "name": ":Paramount+  28",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.29",
+  "name": ":Paramount+  29",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.30",
+  "name": ":Paramount+  30",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.33",
+  "name": ":Paramount+  33",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.34",
+  "name": ":Paramount+  34",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.35",
+  "name": ":Paramount+  35",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.36",
+  "name": ":Paramount+  36",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.37",
+  "name": ":Paramount+  37",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.38",
+  "name": ":Paramount+  38",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.39",
+  "name": ":Paramount+  39",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.41",
+  "name": ":Paramount+  41",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.42",
+  "name": ":Paramount+  42",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.43",
+  "name": ":Paramount+  43",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.46",
+  "name": ":Paramount+  46",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.47",
+  "name": ":Paramount+  47",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.49",
+  "name": ":Paramount+  49",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.51",
+  "name": ":Paramount+  51",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.52",
+  "name": ":Paramount+  52",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.53",
+  "name": ":Paramount+  53",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.54",
+  "name": ":Paramount+  54",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.55",
+  "name": ":Paramount+  55",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.56",
+  "name": ":Paramount+  56",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.57",
+  "name": ":Paramount+  57",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.58",
+  "name": ":Paramount+  58",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.59",
+  "name": ":Paramount+  59",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.60",
+  "name": ":Paramount+  60",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.61",
+  "name": ":Paramount+  61",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.62",
+  "name": ":Paramount+  62",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.63",
+  "name": ":Paramount+  63",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.64",
+  "name": ":Paramount+  64",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.65",
+  "name": ":Paramount+  65",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.67",
+  "name": ":Paramount+  67",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.68",
+  "name": ":Paramount+  68",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.69",
+  "name": ":Paramount+  69",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.70",
+  "name": ":Paramount+  70",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.71",
+  "name": ":Paramount+  71",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.72",
+  "name": ":Paramount+  72",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.73",
+  "name": ":Paramount+  73",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.74",
+  "name": ":Paramount+  74",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.75",
+  "name": ":Paramount+  75",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.76",
+  "name": ":Paramount+  76",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.77",
+  "name": ":Paramount+  77",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.78",
+  "name": ":Paramount+  78",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.79",
+  "name": ":Paramount+  79",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.80",
+  "name": ":Paramount+  80",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.81",
+  "name": ":Paramount+  81",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.82",
+  "name": ":Paramount+  82",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.83",
+  "name": ":Paramount+  83",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.84",
+  "name": ":Paramount+  84",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.85",
+  "name": ":Paramount+  85",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.87",
+  "name": ":Paramount+  87",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.88",
+  "name": ":Paramount+  88",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.89",
+  "name": ":Paramount+  89",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.90",
+  "name": ":Paramount+  90",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.91",
+  "name": ":Paramount+  91",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.92",
+  "name": ":Paramount+  92",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.93",
+  "name": ":Paramount+  93",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.94",
+  "name": ":Paramount+  94",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.95",
+  "name": ":Paramount+  95",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.96",
+  "name": ":Paramount+  96",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.97",
+  "name": ":Paramount+  97",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.98",
+  "name": ":Paramount+  98",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.99",
+  "name": ":Paramount+  99",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.02",
+  "name": "Carabao Cup: Crystal Palace vs Sunderland @ Dec 16 2:00 PM :Paramount+  02",
+  "kind": "game",
+  "title": "Carabao Cup: Crystal Palace vs Sunderland",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.01",
+  "name": "Carabao Cup: Liverpool vs AFC Bournemouth @ Dec 16 2:00 PM :Paramount+  01",
+  "kind": "game",
+  "title": "Carabao Cup: Liverpool vs AFC Bournemouth",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.20",
+  "name": "Paramount+ 20 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.25",
+  "name": "Paramount+ 25 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.31",
+  "name": "Paramount+ 31 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.32",
+  "name": "Paramount+ 32 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.44",
+  "name": "Paramount+ 44 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.45",
+  "name": "Paramount+ 45 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.50",
+  "name": "Paramount+ 50 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.86",
+  "name": "Paramount+ 86 :",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.paramountplus.13",
+  "name": "Serie A: Napoli vs Fiorentina @ Dec 16 2:50 PM :Paramount+  13",
+  "kind": "game",
+  "title": "Serie A: Napoli vs Fiorentina",
+  "date": "2026-12-16",
+  "time": "14:50",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.03",
+  "name": "UEFA Women's Champions League: Bayern vs Barcelona @ Dec 16 2:00 PM :Paramount+  03",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Bayern vs Barcelona",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.11",
+  "name": "UEFA Women's Champions League: HB Køge vs Benfica @ Dec 16 2:00 PM :Paramount+  11",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: HB Køge vs Benfica",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.05",
+  "name": "UEFA Women's Champions League: Inter vs Arsenal @ Dec 16 2:00 PM :Paramount+  05",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Inter vs Arsenal",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.09",
+  "name": "UEFA Women's Champions League: Lyonnes vs BK Häcken @ Dec 16 2:00 PM :Paramount+  09",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Lyonnes vs BK Häcken",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.08",
+  "name": "UEFA Women's Champions League: Man City vs Austria Wien @ Dec 16 2:00 PM :Paramount+  08",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Man City vs Austria Wien",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.07",
+  "name": "UEFA Women's Champions League: OH Leuven vs Chelsea @ Dec 16 2:00 PM :Paramount+  07",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: OH Leuven vs Chelsea",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.10",
+  "name": "UEFA Women's Champions League: PSG vs Juventus @ Dec 16 2:00 PM :Paramount+  10",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: PSG vs Juventus",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.06",
+  "name": "UEFA Women's Champions League: Roma vs Real Madrid @ Dec 16 2:00 PM :Paramount+  06",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Roma vs Real Madrid",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.12",
+  "name": "UEFA Women's Champions League: Servette vs Paris FC @ Dec 16 2:00 PM :Paramount+  12",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: Servette vs Paris FC",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.paramountplus.04",
+  "name": "UEFA Women's Champions League: The Golazo Show @ Dec 16 2:00 PM :Paramount+  04",
+  "kind": "game",
+  "title": "UEFA Women's Champions League: The Golazo Show",
+  "date": "2026-12-16",
+  "time": "14:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.01",
+  "name": "NFL  | 01 - TNF 8:15pm 49ers at Chargers",
+  "kind": "game",
+  "title": "49ers at Chargers",
+  "date": "2026-12-17",
+  "time": "20:15",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.02",
+  "name": "NFL  | 02 - SAT 5pm Seahawks at Eagles",
+  "kind": "game",
+  "title": "Seahawks at Eagles",
+  "date": "2026-12-19",
+  "time": "17:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.03",
+  "name": "NFL  | 03 - SAT 8:20pm Bears at Bills",
+  "kind": "game",
+  "title": "Bears at Bills",
+  "date": "2026-12-19",
+  "time": "20:20",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.04",
+  "name": "NFL  | 04 - 1pm Dolphins at Packers",
+  "kind": "game",
+  "title": "Dolphins at Packers",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.05",
+  "name": "NFL  | 05 - 1pm Colts at Titans",
+  "kind": "game",
+  "title": "Colts at Titans",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.06",
+  "name": "NFL  | 06 - 1pm Browns at Giants",
+  "kind": "game",
+  "title": "Browns at Giants",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.07",
+  "name": "NFL  | 07 - 1pm Ravens at Steelers",
+  "kind": "game",
+  "title": "Ravens at Steelers",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.08",
+  "name": "NFL  | 08 - 1pm Saints at Buccaneers",
+  "kind": "game",
+  "title": "Saints at Buccaneers",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.09",
+  "name": "NFL  | 09 - 1pm Falcons at Commanders",
+  "kind": "game",
+  "title": "Falcons at Commanders",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.10",
+  "name": "NFL  | 10 - 1pm Bengals at Panthers",
+  "kind": "game",
+  "title": "Bengals at Panthers",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.11",
+  "name": "NFL  | 11 - 1pm Jaguars at Texans",
+  "kind": "game",
+  "title": "Jaguars at Texans",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.12",
+  "name": "NFL  | 12 - 4:05pm Jets at Cardinals",
+  "kind": "game",
+  "title": "Jets at Cardinals",
+  "date": "2026-12-20",
+  "time": "16:05",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.13",
+  "name": "NFL  | 13 - 4:25pm Broncos at Raiders",
+  "kind": "game",
+  "title": "Broncos at Raiders",
+  "date": "2026-12-20",
+  "time": "16:25",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.14",
+  "name": "NFL  | 14 - 4:25pm Cowboys at Rams",
+  "kind": "game",
+  "title": "Cowboys at Rams",
+  "date": "2026-12-20",
+  "time": "16:25",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.15",
+  "name": "NFL  | 15 - SNF 8:20pm Lions at Vikings",
+  "kind": "game",
+  "title": "Lions at Vikings",
+  "date": "2026-12-20",
+  "time": "20:20",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.16",
+  "name": "NFL  | 16 - MNF 8:15pm Patriots at Chiefs",
+  "kind": "game",
+  "title": "Patriots at Chiefs",
+  "date": "2026-12-21",
+  "time": "20:15",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nfl.event17",
+  "name": "NFL Event 17",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.event18",
+  "name": "NFL Event 18",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.event19",
+  "name": "NFL Event 19",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.event20",
+  "name": "NFL Event 20",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms01",
+  "name": "NFL MS 01:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms02",
+  "name": "NFL MS 02:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms03",
+  "name": "NFL MS 03:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms04",
+  "name": "NFL MS 04:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms05",
+  "name": "NFL MS 05:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.ms06",
+  "name": "NFL MS 06:",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd01",
+  "name": "NFL SD 01|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd02",
+  "name": "NFL SD 02|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd03",
+  "name": "NFL SD 03|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd04",
+  "name": "NFL SD 04|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd05",
+  "name": "NFL SD 05|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd06",
+  "name": "NFL SD 06|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd07",
+  "name": "NFL SD 07|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd08",
+  "name": "NFL SD 08|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd09",
+  "name": "NFL SD 09|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd10",
+  "name": "NFL SD 10|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd11",
+  "name": "NFL SD 11|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd12",
+  "name": "NFL SD 12|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd13",
+  "name": "NFL SD 13|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd14",
+  "name": "NFL SD 14|",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nfl.sd15",
+  "name": "NFL SD 15 | No Games Scheduled",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.01",
+  "name": "NHL | 01 - 7:30pm Rangers @ Flyers",
+  "kind": "game",
+  "title": "Rangers @ Flyers",
+  "date": "2026-12-16",
+  "time": "19:30",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nhl.02",
+  "name": "NHL | 02 - 9pm Islanders @ Avalanche",
+  "kind": "game",
+  "title": "Islanders @ Avalanche",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nhl.03",
+  "name": "NHL | 03 - 9pm Canucks @ Ducks",
+  "kind": "game",
+  "title": "Canucks @ Ducks",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nhl.04",
+  "name": "NHL | 04 - 10pm Sharks @ Golden Knights",
+  "kind": "game",
+  "title": "Sharks @ Golden Knights",
+  "date": "2026-12-16",
+  "time": "22:00",
+  "duration_min": 180,
+  "desc": "Scheduled game"
+ },
+ {
+  "id": "event.nhl.05",
+  "name": "NHL | 05 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.06",
+  "name": "NHL | 06 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.07",
+  "name": "NHL | 07 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.08",
+  "name": "NHL | 08 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.09",
+  "name": "NHL | 09 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.10",
+  "name": "NHL | 10 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.11",
+  "name": "NHL | 11 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.12",
+  "name": "NHL | 12 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.13",
+  "name": "NHL | 13 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.14",
+  "name": "NHL | 14 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ },
+ {
+  "id": "event.nhl.15",
+  "name": "NHL | 15 -",
+  "kind": "blank",
+  "title": "No Game Scheduled",
+  "desc": "No game scheduled on this channel"
+ }
+]
