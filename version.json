@@ -1,5 +1,5 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Wide banner set on activity and application so Fire TV tile uses banner, not square icon."
+  "notes": "Add Playlist Manually is now a big glowing button on the sign-in screen, fully reachable with the remote."
 }
