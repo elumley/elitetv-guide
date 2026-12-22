@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "New Settings in Channel Groups lets you change the app colour theme — Elite Navy, Midnight Purple, Forest Green, Crimson Red, Sunset Orange or Monochrome Grey. Your theme applies right away and is saved on this TV. The UPDATE button now shows the new version number and is much clearer when you are on it."
+  "notes": "If there is a service outage, a red banner will now run across the top of your TV screen with the outage message, then disappear on its own. It shows in the guide and while you are watching fullscreen, so you will always know what is happening."
 }
