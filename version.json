@@ -1,5 +1,5 @@
 {
-  "version": "5.9",
+  "version": "6.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Recording now keeps going when you change channels or leave the guide. It stops only when the show ends, you stop it, sign out or close the app. Scheduled recordings also record while you watch another channel."
+  "notes": "The guide time bar now moves across the shows as time passes. Programme boxes keep their full width instead of getting smaller. The part of the current show that has already played is shaded."
 }
