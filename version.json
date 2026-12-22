@@ -1,5 +1,5 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview now only changes when you press OK on a channel \u2014 scrolling the guide no longer switches channels on its own."
+  "notes": "Preview problems no longer pop up a red error banner over the guide — the preview box just shows “Preview unavailable”. Fullscreen errors still show the notice."
 }
