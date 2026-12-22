@@ -1,5 +1,5 @@
 {
-  "version": "5.8",
+  "version": "5.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels should no longer loop or replay the same spot. Live TV now plays as one continuous stream using just one connection. Recording while watching still uses no extra connection."
+  "notes": "Recording now keeps going when you change channels or leave the guide. It stops only when the show ends, you stop it, sign out or close the app. Scheduled recordings also record while you watch another channel."
 }
