@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview keeps playing after fullscreen, hold OK reminder only on future shows in the guide, updater retry if installer does not open."
+  "notes": "Reminders list in the groups menu (above Close App) with delete, plus v2.3 fixes."
 }
