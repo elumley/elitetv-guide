@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "2.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "UPDATE button now downloads and installs inside the app (no browser)."
+  "notes": "Preview keeps playing after fullscreen, highlighted shows, hold OK to set reminders, wrap-around scrolling, Close App in groups."
 }
