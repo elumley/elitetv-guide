@@ -1,5 +1,5 @@
 {
-  "version": "5.7",
+  "version": "5.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels no longer replay the same spot. Watching a channel now uses just one connection. Recording while watching still uses no extra connection."
+  "notes": "Channels should no longer loop or replay the same spot. Live TV now plays as one continuous stream using just one connection. Recording while watching still uses no extra connection."
 }
