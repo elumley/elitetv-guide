@@ -1,5 +1,5 @@
 {
-  "version": "4.7",
+  "version": "4.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels that would not play in the Elite TV guide now automatically try a second stream format, so more channels should start playing instead of showing an error."
+  "notes": "Fixed channel audio that could keep playing after closing the app or signing out. Playback now stops completely when you leave the app."
 }
