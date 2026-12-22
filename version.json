@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixes 4K YouTube channels not playing, steadier guide scrolling, tap once for preview and again for fullscreen."
+  "notes": "UPDATE button is now reachable with the remote: press Up from the first channel."
 }
