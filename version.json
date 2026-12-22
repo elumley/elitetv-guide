@@ -1,5 +1,5 @@
 {
-  "version": "4.6",
+  "version": "4.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Expired Elite TV accounts now clearly show EXPIRED in red with a renewal reminder. Accounts with 3 days or less left still glow yellow."
+  "notes": "Channels that would not play in the Elite TV guide now automatically try a second stream format, so more channels should start playing instead of showing an error."
 }
