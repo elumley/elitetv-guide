@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
   "notes": "UPDATE button now downloads and installs inside the app (no browser)."
 }
