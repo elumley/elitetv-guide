@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
+  "version": "6.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The guide time bar now moves across the shows as time passes. Programme boxes keep their full width instead of getting smaller. The part of the current show that has already played is shaded."
+  "notes": "Channels should play more smoothly now. We tuned the live player buffering so picture and sound are less choppy, while keeping recording on the same single connection."
 }
