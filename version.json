@@ -1,5 +1,5 @@
 {
-  "version": "4.9",
+  "version": "5.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Record shows to your TV. Hold OK for Record, Reminder and Favourite options. A red REC indicator shows while recording, with a Record button under the fullscreen info bar. Schedule future shows and record new episodes of a series automatically, skipping repeats. Choose Internal, USB or a custom folder in Settings. Find everything under Recordings in the channel groups menu."
+  "notes": "Stay signed in: your Elite TV sign-in now survives app updates, so you will not have to sign in again after updating. Plus recording shows to your TV, hold OK for Record, Reminder and Favourite options, and choosing Internal, USB or a custom recording folder in Settings."
 }
