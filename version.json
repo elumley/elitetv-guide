@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
+  "version": "3.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Add Playlist Manually is now a big glowing button on the sign-in screen, fully reachable with the remote."
+  "notes": "Manual Xtream playlists from other providers now play: fixed segment loading after provider redirects, tries .m3u8/.ts/no-extension formats, and cleans up pasted server URLs."
 }
