@@ -1,5 +1,5 @@
 {
-  "version": "7.0",
+  "version": "7.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "When an update is available, a glowing Update button now also appears at the top of the Channel Groups menu. Press OK on it to install the update."
+  "notes": "Search now has a Voice button. Press it and speak into your Fire TV remote to search by voice. Clicking a show in Search now gives you a Play option that goes straight to that channel."
 }
