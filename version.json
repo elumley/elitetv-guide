@@ -1,5 +1,5 @@
 {
-  "version": "6.3",
+  "version": "6.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The guide and channel groups should feel much faster now. Scrolling through channels is smoother, switching groups is quicker, and the groups menu opens right away. We also lightened the work the app does every second in the background."
+  "notes": "The channel bar now shows the picture quality in the bottom right corner, like 720p, 1080p or 4K. Going from fullscreen back to the guide is now almost instant. The preview keeps playing with no loading spinner in between."
 }
