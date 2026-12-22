@@ -1,5 +1,5 @@
 {
-  "version": "6.9",
+  "version": "7.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Locked groups can now be opened to browse their channels and guide. Click a channel in a locked group and enter your PIN to watch it. Search now finds shows at later times too, with every upcoming showing in the guide listed in time order."
+  "notes": "When an update is available, a glowing Update button now also appears at the top of the Channel Groups menu. Press OK on it to install the update."
 }
