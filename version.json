@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "UPDATE button is now reachable with the remote: press Up from the first channel."
+  "notes": "Back button returns the guide to ON NOW when scrolled into the future."
 }
