@@ -1,5 +1,5 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixed channel audio that could keep playing after closing the app or signing out. Playback now stops completely when you leave the app."
+  "notes": "Record shows to your TV. Hold OK for Record, Reminder and Favourite options. A red REC indicator shows while recording, with a Record button under the fullscreen info bar. Schedule future shows and record new episodes of a series automatically, skipping repeats. Choose Internal, USB or a custom folder in Settings. Find everything under Recordings in the channel groups menu."
 }
