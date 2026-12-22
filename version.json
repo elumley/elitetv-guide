@@ -1,5 +1,5 @@
 {
-  "version": "5.4",
+  "version": "5.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Recording connection fix: a recording now uses ONE provider connection instead of stacking up many - no more connection-limit failures from recording. If the provider refuses, the app says why right away instead of retrying. Recordings stop on time when the show ends (30 seconds grace), then save automatically with a toast. Scheduled and series recordings start on time."
+  "notes": "Recording the channel you are watching now records from the playing stream itself, so it uses no extra provider connection. Fixed the connection pile-up: the app no longer opens throwaway sessions trying formats, preconnecting, or leaving idle connections hanging. What's New now shows only the newest update, not every past update. Scheduled recordings still start and stop on time."
 }
