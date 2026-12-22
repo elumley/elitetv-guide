@@ -1,5 +1,5 @@
 {
-  "version": "6.5",
+  "version": "6.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "When the admin locks all accounts, the player is locked too. Customers cannot sign in, and anyone already watching is signed out, until the lock is turned off."
+  "notes": "Cancelled recordings now stay cancelled. A future episode you cancel will not pop back into Scheduled Recordings when the guide refreshes."
 }
