@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview rebuilt with a fresh player each return from fullscreen; guide time scrolling moves 30 minutes per press."
+  "notes": "Guide time scrolling: one 30-minute step per press. Preview: native player with diagnostics."
 }
