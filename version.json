@@ -1,5 +1,5 @@
 {
-  "version": "7.1",
+  "version": "7.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Search now has a Voice button. Press it and speak into your Fire TV remote to search by voice. Clicking a show in Search now gives you a Play option that goes straight to that channel."
+  "notes": "Voice search fixed for Fire TV: press Voice, allow the microphone if asked, then hold the voice button on your remote and say a channel or show name."
 }
