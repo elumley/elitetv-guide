@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview keeps playing after fullscreen, highlighted shows, hold OK to set reminders, wrap-around scrolling, Close App in groups."
+  "notes": "Fixes 4K picture (sound only), groups list scrolling to Close App, and hold OK for reminders."
 }
