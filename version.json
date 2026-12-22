@@ -1,5 +1,5 @@
 {
-  "version": "3.8",
+  "version": "4.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview problems no longer pop up a red error banner over the guide — the preview box just shows “Preview unavailable”. Fullscreen errors still show the notice."
+  "notes": "Back in the guide now goes back to your show fullscreen — press ◀ for Channel Groups (◀ steps back to ON NOW first if you're looking ahead; ▶ or Back closes the groups). Also includes v3.9: faster, smoother guide scrolling (hold Up/Down to glide, taps move one channel), scroll ahead to a later time and move through channels at that time slot, and Channel Groups menu scrolling fixed (hold to scroll, wraps top to bottom, focused item always fully visible)."
 }
