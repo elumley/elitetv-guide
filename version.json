@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Faster preview loading (starts at a smaller quality and ramps up, quicker channel changes), and hold OK while watching fullscreen to favourite a channel \u2014 look for the red heart."
+  "notes": "Your manual Xtream or M3U playlist is now remembered \u2014 close the app and it reconnects straight to the guide. Sign Out / Switch Playlist is in the channel groups menu."
 }
