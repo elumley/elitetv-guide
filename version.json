@@ -1,5 +1,5 @@
 {
-  "version": "6.8",
+  "version": "6.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "New \ud83d\udd0d Search in Channel Groups finds channels and upcoming shows as you type. Pick a channel to preview it, or pick a show to jump to it and set a reminder or recording. Channel Groups now opens at the top of the list. New \ud83d\udd12 Parental Lock in Settings lets you set a 4-digit PIN and lock groups or channels. You can now \u23f8 pause live TV and resume where you left off, or jump back to live."
+  "notes": "Locked groups can now be opened to browse their channels and guide. Click a channel in a locked group and enter your PIN to watch it. Search now finds shows at later times too, with every upcoming showing in the guide listed in time order."
 }
