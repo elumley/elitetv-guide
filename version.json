@@ -1,5 +1,5 @@
 {
-  "version": "6.7",
+  "version": "6.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "While a channel is recording, a small pulsing red dot now shows next to its group in the channel groups list."
+  "notes": "New \ud83d\udd0d Search in Channel Groups finds channels and upcoming shows as you type. Pick a channel to preview it, or pick a show to jump to it and set a reminder or recording. Channel Groups now opens at the top of the list. New \ud83d\udd12 Parental Lock in Settings lets you set a 4-digit PIN and lock groups or channels. You can now \u23f8 pause live TV and resume where you left off, or jump back to live."
 }
