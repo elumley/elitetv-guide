@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Home tile icon/banner regenerated in all densities with new resource names."
+  "notes": "Wide banner set on activity and application so Fire TV tile uses banner, not square icon."
 }
