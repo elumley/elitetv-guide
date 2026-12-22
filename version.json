@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "If there is a service outage, a red banner will now run across the top of your TV screen with the outage message, then disappear on its own. It shows in the guide and while you are watching fullscreen, so you will always know what is happening."
+  "notes": "The service outage banner now runs across the top of your screen about twice as fast, so you can read the full message and get back to your show sooner."
 }
