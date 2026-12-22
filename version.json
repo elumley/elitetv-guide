@@ -1,5 +1,5 @@
 {
-  "version": "7.5",
+  "version": "7.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Added a Live Scores sports ticker for the guide and fullscreen. Turn it on or off in Settings and choose your leagues and favourite teams."
+  "notes": "The Live Scores ticker now flashes red when one of your favourite teams scores. Score alerts check every 15 seconds during live favourite games and can be turned on or off in Settings."
 }
