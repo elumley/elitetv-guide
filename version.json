@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Back in the guide now goes back to your show fullscreen — press ◀ for Channel Groups (◀ steps back to ON NOW first if you're looking ahead; ▶ or Back closes the groups). Also includes v3.9: faster, smoother guide scrolling (hold Up/Down to glide, taps move one channel), scroll ahead to a later time and move through channels at that time slot, and Channel Groups menu scrolling fixed (hold to scroll, wraps top to bottom, focused item always fully visible)."
+  "notes": "New Settings in Channel Groups lets you change the app colour theme — Elite Navy, Midnight Purple, Forest Green, Crimson Red, Sunset Orange or Monochrome Grey. Your theme applies right away and is saved on this TV. The UPDATE button now shows the new version number and is much clearer when you are on it."
 }
