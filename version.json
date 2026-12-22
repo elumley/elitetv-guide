@@ -1,5 +1,5 @@
 {
-  "version": "5.0",
+  "version": "5.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Stay signed in: your Elite TV sign-in now survives app updates, so you will not have to sign in again after updating. Plus recording shows to your TV, hold OK for Record, Reminder and Favourite options, and choosing Internal, USB or a custom recording folder in Settings."
+  "notes": "Recorded shows now have a clear ▶ Play button — press OK to watch, ⏩/⏪ or ◀/▶ skip 30 seconds, OK pauses. Deleting a recording asks first (press → or hold OK). Scheduled recordings show details on OK, with a cancel option. Recordings menu is now split into two sections: 📅 Scheduled Recordings (upcoming, with date and time) and 🔴 Recorded Shows (ready to watch), each with its own count. Series recording fixed: Record New Episodes records only episodes marked NEW in the guide. Hold OK menu waits for a fresh OK press. Hold Left/Right to move through guide times faster, or Fast-Forward/Rewind to jump 3 hours."
 }
