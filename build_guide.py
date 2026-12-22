@@ -43,6 +43,10 @@ ev = json.load(open("events.json", encoding="utf-8")) if os.path.exists("events.
 for e in ev:
     out.append('  <channel id="%s">\n    <display-name>%s</display-name>\n  </channel>\n'
                % (E(e["id"]), html.escape(e["name"])))
+# Shared placeholder for untagged channels (Evan approved Dec 21, 2026):
+# editor rows with no real guide source carry tag LiveTV.elitetv so iMPlayer
+# shows "Live TV" instead of "No Information".
+out.append('  <channel id="LiveTV.elitetv">\n    <display-name>Live TV</display-name>\n  </channel>\n')
 n = 0
 for src, tids in bysrc.items():
     for p in progs[src]:
@@ -80,10 +84,19 @@ for e in ev:
         start = datetime.datetime(d.year, d.month, d.day, 0, 0, tzinfo=ET)
         out.append(prog(e["id"], start, start + datetime.timedelta(hours=23, minutes=59),
                         title, desc)); ev_n += 1
+# "Live TV" placeholder programmes, -1 to +7 days like the event placeholders.
+lt_n = 0
+for k in range(-1, 8):
+    d = today + datetime.timedelta(days=k)
+    start = datetime.datetime(d.year, d.month, d.day, 0, 0, tzinfo=ET)
+    out.append(prog("LiveTV.elitetv", start,
+                    start + datetime.timedelta(hours=23, minutes=59),
+                    "Live TV", "Live programming")); lt_n += 1
 out.append("</tv>\n")
 filled = sum(1 for x in m if progs[x["src"]])
 print("channels", len(m), "with shows", filled, "programmes", n,
-      "event channels", len(ev), "event programmes", ev_n)
+      "event channels", len(ev), "event programmes", ev_n,
+      "Live TV placeholder programmes", lt_n)
 if filled < MIN_CHANNELS_WITH_SHOWS:
     sys.exit("Too few channels have shows; keeping the previous guide.")
 with gzip.GzipFile("elitetv_test_guide.xml.gz", "wb", mtime=0) as g:
