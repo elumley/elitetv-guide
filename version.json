@@ -1,5 +1,5 @@
 {
-  "version": "6.2",
+  "version": "6.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Recordings should play properly now, including ones that kept recording after you changed channels. We also fixed the join in those recordings so seeking works smoothly. The Recordings menu now shows your free space, how much your recordings use, and about how many hours of recording you have left."
+  "notes": "The guide and channel groups should feel much faster now. Scrolling through channels is smoother, switching groups is quicker, and the groups menu opens right away. We also lightened the work the app does every second in the background."
 }
