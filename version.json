@@ -1,5 +1,5 @@
 {
-  "version": "7.4",
+  "version": "7.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Removed voice search from Search. Type with the on-screen keyboard, or press ⌨ Keys to use your Fire TV keyboard."
+  "notes": "Added a Live Scores sports ticker for the guide and fullscreen. Turn it on or off in Settings and choose your leagues and favourite teams."
 }
