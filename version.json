@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Back button returns the guide to ON NOW when scrolled into the future."
+  "notes": "UPDATE button now downloads and installs inside the app (no browser)."
 }
