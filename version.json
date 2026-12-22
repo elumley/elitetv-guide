@@ -1,5 +1,5 @@
 {
-  "version": "5.6",
+  "version": "5.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Live channels now play through one single connection, so watching and recording no longer pile up provider connections. Recordings play back properly, including ones recorded while watching. Scheduled recordings still start and stop on time."
+  "notes": "Channels no longer replay the same spot. Watching a channel now uses just one connection. Recording while watching still uses no extra connection."
 }
