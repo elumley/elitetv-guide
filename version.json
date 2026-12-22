@@ -1,5 +1,5 @@
 {
-  "version": "5.3",
+  "version": "5.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Recording playback fixed: recorded shows now play properly instead of showing a player error. Recording file sizes fixed: recordings grow at a normal TV bitrate instead of ballooning in the first few seconds, and the REC badge shows the file size while recording. Recorded shows have a clear \u25b6 Play button \u2014 OK to watch, \u23e9/\u23ea or \u25c0/\u25b6 skip 30 seconds, OK pauses. Recordings menu is split into \ud83d\udcc5 Scheduled Recordings and \ud83d\udd34 Recorded Shows. Series recording records only episodes marked NEW. Hold Left/Right to move through guide times faster."
+  "notes": "Recording connection fix: a recording now uses ONE provider connection instead of stacking up many - no more connection-limit failures from recording. If the provider refuses, the app says why right away instead of retrying. Recordings stop on time when the show ends (30 seconds grace), then save automatically with a toast. Scheduled and series recordings start on time."
 }
