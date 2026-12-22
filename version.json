@@ -1,5 +1,5 @@
 {
-  "version": "6.4",
+  "version": "6.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The channel bar now shows the picture quality in the bottom right corner, like 720p, 1080p or 4K. Going from fullscreen back to the guide is now almost instant. The preview keeps playing with no loading spinner in between."
+  "notes": "When the admin locks all accounts, the player is locked too. Customers cannot sign in, and anyone already watching is signed out, until the lock is turned off."
 }
