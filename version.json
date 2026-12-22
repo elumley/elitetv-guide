@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Reminders list in the groups menu (above Close App) with delete, plus v2.3 fixes."
+  "notes": "Preview window fixed with separate fullscreen player; guide time scrolling moves one show per press."
 }
