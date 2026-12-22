@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Your manual Xtream or M3U playlist is now remembered \u2014 close the app and it reconnects straight to the guide. Sign Out / Switch Playlist is in the channel groups menu."
+  "notes": "Preview now only changes when you press OK on a channel \u2014 scrolling the guide no longer switches channels on its own."
 }
