@@ -1,5 +1,5 @@
 {
-  "version": "7.2",
+  "version": "7.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Voice search fixed for Fire TV: press Voice, allow the microphone if asked, then hold the voice button on your remote and say a channel or show name."
+  "notes": "Fixed channels wrongly saying they are behind live. The Jump to Live message now only appears after you pause, or if playback is truly far behind. A glowing update pill now appears in the top right corner when an update is available."
 }
