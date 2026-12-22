@@ -1,5 +1,5 @@
 {
-  "version": "7.3",
+  "version": "7.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixed channels wrongly saying they are behind live. The Jump to Live message now only appears after you pause, or if playback is truly far behind. A glowing update pill now appears in the top right corner when an update is available."
+  "notes": "Removed voice search from Search. Type with the on-screen keyboard, or press ⌨ Keys to use your Fire TV keyboard."
 }
