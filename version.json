@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Guide time scrolling: one 30-minute step per press. Preview: native player with diagnostics."
+  "notes": "Preview picture fix, channel highlight resets to ON NOW, reminder Watch Now switches channel."
 }
