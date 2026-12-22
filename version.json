@@ -1,5 +1,5 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Preview picture fix, channel highlight resets to ON NOW, reminder Watch Now switches channel."
+  "notes": "Native preview black box removed, web-only preview capped at 720p, expiry glows yellow at 3 days or less."
 }
