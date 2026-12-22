@@ -1,5 +1,5 @@
 {
-  "version": "6.1",
+  "version": "6.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels should play more smoothly now. We tuned the live player buffering so picture and sound are less choppy, while keeping recording on the same single connection."
+  "notes": "Recordings should play properly now, including ones that kept recording after you changed channels. We also fixed the join in those recordings so seeking works smoothly. The Recordings menu now shows your free space, how much your recordings use, and about how many hours of recording you have left."
 }
