@@ -1,5 +1,5 @@
 {
-  "version": "6.6",
+  "version": "6.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Cancelled recordings now stay cancelled. A future episode you cancel will not pop back into Scheduled Recordings when the guide refreshes."
+  "notes": "While a channel is recording, a small pulsing red dot now shows next to its group in the channel groups list."
 }
