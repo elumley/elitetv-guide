@@ -1,5 +1,5 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Update checks now run every few minutes while the app is open, so the UPDATE button appears without restarting. The faster outage banner from the last update is included too."
+  "notes": "The outage banner now runs faster, pauses at the start and end, and gives you time to read the full message before it disappears."
 }
