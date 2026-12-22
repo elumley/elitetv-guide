@@ -1,5 +1,5 @@
 {
-  "version": "7.6",
+  "version": "7.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The Live Scores ticker now flashes red when one of your favourite teams scores. Score alerts check every 15 seconds during live favourite games and can be turned on or off in Settings."
+  "notes": "Live Scores settings now have big white on/off switches with a green track when on. The Ticker, Guide, Fullscreen, Score Alerts and every League switch are easier to see from the couch."
 }
