@@ -1,5 +1,5 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Native preview black box removed, web-only preview capped at 720p, expiry glows yellow at 3 days or less."
+  "notes": "Diagnostics line removed from preview box."
 }
