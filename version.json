@@ -1,5 +1,5 @@
 {
-  "version": "10.1",
+  "version": "10.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The weather circle now moves with the real conditions. Watch rain fall, snow drift, lightning flash, sun rays glow and clouds roll by. Channels now buffer deeper to ride out connection dips. Dolby audio channels switch to the TV player for sound."
+  "notes": "Custom Groups keyboard now wraps around the edges. Picking channels shows ✓ Working, ✕ Failed or ? Unknown, with a one-at-a-time channel check. Reopening the app lands on the last channel you watched. Programme descriptions now wrap to four lines."
 }
