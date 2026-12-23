@@ -1,5 +1,5 @@
 {
-  "version": "8.7",
+  "version": "8.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixed channels failing to play when the provider refuses a stream. The app now tries a direct backup stream and tells you plainly if the provider blocked it, instead of showing cryptic errors."
+  "notes": "The Sports Ticker is now off by default. Turn it on anytime in Settings under Live Scores."
 }
