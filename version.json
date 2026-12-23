@@ -1,5 +1,5 @@
 {
-  "version": "9.1",
+  "version": "9.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Search now finds Movies and TV Series too, with posters - press OK to play. The search keyboard is much faster to move and type on. Hold the Right button to jump back to your last channel."
+  "notes": "Movies that would not play now open in a built-in player that uses your TV's own decoders - no extra player app needed. Press OK to pause, Left and Right to skip 30 seconds, Back to return."
 }
