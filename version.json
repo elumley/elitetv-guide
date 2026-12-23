@@ -1,5 +1,5 @@
 {
-  "version": "9.4",
+  "version": "9.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels that stop after watching a while now recover on their own instead of loading forever. The app first nudges playback, then reconnects the player, and only as a last resort restarts the same channel where you left it. Long viewing also uses less memory."
+  "notes": "Channels that stop or keep loading now recover much faster. The app spots a dead connection within seconds and reconnects on its own, and the loading screen now says Reconnecting instead of just spinning. Starting a channel is quicker too."
 }
