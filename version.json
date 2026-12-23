@@ -1,5 +1,5 @@
 {
-  "version": "9.9",
+  "version": "10.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Settings now shows your Wi-Fi connection with signal strength. Settings also has a Speed Test for ping and download speed, with a plain verdict for HD and 4K."
+  "notes": "Create your own Custom Groups from the side menu or Settings. Name them with emojis, tick channels from any group, and they sit at the top of Channel Groups."
 }
