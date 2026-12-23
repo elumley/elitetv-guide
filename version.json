@@ -1,5 +1,5 @@
 {
-  "version": "10.5",
+  "version": "10.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Guide \u25c0 \u25b6 now move show by show (box by box) instead of 30 minutes at a time. Holding \u25b6 for the last channel stays in your current group when that channel is in it."
+  "notes": "Weather card is back and stays visible, Settings now collapse into sections you open with OK, only the channel you're on is highlighted in the guide, and Record / Pause / Report pills sit under the programme info \u2014 press Up past the first channel (or Down from UPDATE) to reach them."
 }
