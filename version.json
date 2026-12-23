@@ -1,5 +1,5 @@
 {
-  "version": "10.2",
+  "version": "10.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Custom Groups keyboard now wraps around the edges. Picking channels shows ✓ Working, ✕ Failed or ? Unknown, with a one-at-a-time channel check. Reopening the app lands on the last channel you watched. Programme descriptions now wrap to four lines."
+  "notes": "Report Channel: \ud83d\udea9 Report now sits first in the fullscreen channel box (Report, Pause, Record). Tick the problems and the report is saved for approval in admin \u2014 it is not handed off until Evan approves it."
 }
