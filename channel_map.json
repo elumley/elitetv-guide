@@ -16261,5 +16261,14 @@
    "UK: Virgin Media One HD [IE] (4K H264)"
   ],
   "shift": 0
+ },
+ {
+  "id": "ID.Fashion.[CIS].ua",
+  "src": "ID.Fashion.[CIS].ua",
+  "file": "UA1",
+  "names": [
+   "USA | ID Fashion FHD"
+  ],
+  "shift": 0
  }
 ]
