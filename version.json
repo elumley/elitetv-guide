@@ -1,5 +1,5 @@
 {
-  "version": "8.1",
+  "version": "8.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Made the Live Scores ticker lighter so it cannot slow channels down. It now pauses while you scroll the guide, and scores update without rebuilding the whole ticker."
+  "notes": "Added a weather card to the guide header with today's high and low and a 3-day forecast. In Settings you can turn Weather on or off, search for your city or postal code, and switch between °C and °F."
 }
