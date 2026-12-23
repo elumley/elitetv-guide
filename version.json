@@ -1,5 +1,5 @@
 {
-  "version": "9.7",
+  "version": "9.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Search, Favourites, Update Playlist, Movies, Series, Reminders and Settings now live in a side menu beside Channel Groups. Press Left in Channel Groups to reach it, and Right to go back to your groups. Weather now sits in the top right corner, with your account and the date and time below it."
+  "notes": "Recordings has moved into the side menu beside Channel Groups, between Reminders and Settings, with its count badge. Press Left in Channel Groups to reach it."
 }
