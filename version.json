@@ -1,5 +1,5 @@
 {
-  "version": "8.9",
+  "version": "9.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movies are here. Open Channel Groups and choose Movies to browse thousands of movies with posters. Press Play/Pause to pause a movie, and Left or Right to skip 30 seconds."
+  "notes": "Movie posters load faster and missing posters now show the movie title. Movies that would not play now try another version or a player app on your TV."
 }
