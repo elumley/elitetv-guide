@@ -1,5 +1,5 @@
 {
-  "version": "8.3",
+  "version": "8.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Made the weather card in the guide header smaller so it no longer overlaps the channel description."
+  "notes": "Channel Groups now reopen on the group you picked instead of jumping back to the top. New Font Size setting (Small / Normal / Large / Extra Large) for the guide, channel groups and menus \u2014 Settings \u2192 \ud83d\udd24 Font Size, applies right away and is saved on your TV."
 }
