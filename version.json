@@ -1,5 +1,5 @@
 {
-  "version": "7.9",
+  "version": "8.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixed silent channels like CMT HD. Dolby audio channels now switch to the TV player so the sound plays. Channels start faster and recover from stalls by themselves to keep playback smooth."
+  "notes": "Fixed channels freezing and playing slowly. Playback is back to the smooth settings, and Dolby channels like CMT HD still switch to the TV player for sound."
 }
