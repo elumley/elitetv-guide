@@ -1,5 +1,5 @@
 {
-  "version": "10.0",
+  "version": "10.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Create your own Custom Groups from the side menu or Settings. Name them with emojis, tick channels from any group, and they sit at the top of Channel Groups."
+  "notes": "The weather circle now moves with the real conditions. Watch rain fall, snow drift, lightning flash, sun rays glow and clouds roll by. Channels now buffer deeper to ride out connection dips. Dolby audio channels switch to the TV player for sound."
 }
