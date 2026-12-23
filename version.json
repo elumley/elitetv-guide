@@ -1,5 +1,5 @@
 {
-  "version": "8.6",
+  "version": "8.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Programme information now appears as the guide loads instead of waiting for the whole guide to download. Channel logos load faster and stay loaded while you scroll."
+  "notes": "Fixed channels failing to play when the provider refuses a stream. The app now tries a direct backup stream and tells you plainly if the provider blocked it, instead of showing cryptic errors."
 }
