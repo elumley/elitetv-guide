@@ -1,5 +1,5 @@
 {
-  "version": "7.8",
+  "version": "7.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Score alerts now flash the whole Live Scores ticker red. The LIVE SCORES block and your favourite team's card turn solid red, the other cards get red outlines, and a big GOAL banner pops up above the ticker."
+  "notes": "Fixed silent channels like CMT HD. Dolby audio channels now switch to the TV player so the sound plays. Channels start faster and recover from stalls by themselves to keep playback smooth."
 }
