@@ -1,5 +1,5 @@
 {
-  "version": "9.8",
+  "version": "9.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Recordings has moved into the side menu beside Channel Groups, between Reminders and Settings, with its count badge. Press Left in Channel Groups to reach it."
+  "notes": "Settings now shows your Wi-Fi connection with signal strength. Settings also has a Speed Test for ping and download speed, with a plain verdict for HD and 4K."
 }
