@@ -1,5 +1,5 @@
 {
-  "version": "8.5",
+  "version": "8.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Instant preview: pressing OK on a channel now starts the preview the moment you press the button, and the first picture loads much faster. Fullscreen keeps the same smooth, no-freezing playback."
+  "notes": "Programme information now appears as the guide loads instead of waiting for the whole guide to download. Channel logos load faster and stay loaded while you scroll."
 }
