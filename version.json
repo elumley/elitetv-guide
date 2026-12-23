@@ -1,5 +1,5 @@
 {
-  "version": "10.3",
+  "version": "10.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Report Channel: \ud83d\udea9 Report now sits first in the fullscreen channel box (Report, Pause, Record). Tick the problems and the report is saved for approval in admin \u2014 it is not handed off until Evan approves it."
+  "notes": "No-audio fix: channels like HBO Family whose sound the guide player cannot decode now switch to the TV player automatically, even when the audio type was not detected before."
 }
