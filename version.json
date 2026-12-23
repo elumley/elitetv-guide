@@ -1,5 +1,5 @@
 {
-  "version": "9.5",
+  "version": "9.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Channels that stop or keep loading now recover much faster. The app spots a dead connection within seconds and reconnects on its own, and the loading screen now says Reconnecting instead of just spinning. Starting a channel is quicker too."
+  "notes": "Channels should stop constantly reconnecting. Recovery is calmer now, so brief buffering no longer restarts the channel, and background work waits while you watch. Settings has a new Playback Check line to read to us if it still happens."
 }
