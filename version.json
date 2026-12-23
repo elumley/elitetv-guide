@@ -1,5 +1,5 @@
 {
-  "version": "9.0",
+  "version": "9.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movie posters load faster and missing posters now show the movie title. Movies that would not play now try another version or a player app on your TV."
+  "notes": "Search now finds Movies and TV Series too, with posters - press OK to play. The search keyboard is much faster to move and type on. Hold the Right button to jump back to your last channel."
 }
