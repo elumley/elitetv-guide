@@ -1,5 +1,5 @@
 {
-  "version": "8.0",
+  "version": "8.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Fixed channels freezing and playing slowly. Playback is back to the smooth settings, and Dolby channels like CMT HD still switch to the TV player for sound."
+  "notes": "Made the Live Scores ticker lighter so it cannot slow channels down. It now pauses while you scroll the guide, and scores update without rebuilding the whole ticker."
 }
