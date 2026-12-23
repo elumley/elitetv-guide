@@ -1,5 +1,5 @@
 {
-  "version": "10.4",
+  "version": "10.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "No-audio fix: channels like HBO Family whose sound the guide player cannot decode now switch to the TV player automatically, even when the audio type was not detected before."
+  "notes": "Guide \u25c0 \u25b6 now move show by show (box by box) instead of 30 minutes at a time. Holding \u25b6 for the last channel stays in your current group when that channel is in it."
 }
