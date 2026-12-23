@@ -16270,5 +16270,122 @@
    "USA | ID Fashion FHD"
   ],
   "shift": 0
+ },
+ {
+  "id": "OireachtasTV.ie",
+  "src": "Oireachtas.TV.ie",
+  "file": "IE1",
+  "names": [
+   "Oireachtas TV (SD H264)"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "RTE.Two.HD.ie",
+  "src": "RTE.Two.HD.ie",
+  "file": "IE1",
+  "names": [
+   "RTE 2 HD [IE] (4K H264)"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "TG4.ie",
+  "src": "TG4.HD.ie",
+  "file": "IE1",
+  "names": [
+   "TG4 HD [IE] (4K H264)"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.1.nz",
+  "src": "Sky.Sport.1.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 1"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.2.nz",
+  "src": "Sky.Sport.2.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.3.nz",
+  "src": "Sky.Sport.3.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 3"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.4.nz",
+  "src": "Sky.Sport.4.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 4"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.5.nz",
+  "src": "Sky.Sport.5.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 5"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.6.nz",
+  "src": "Sky.Sport.6.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 6"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.7.nz",
+  "src": "Sky.Sport.7.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 7"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.8.nz",
+  "src": "Sky.Sport.8.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 8"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.9.nz",
+  "src": "Sky.Sport.9.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport 9"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Sport.Select.nz",
+  "src": "Sky.Sport.Select.nz",
+  "file": "NZ1",
+  "names": [
+   "NZ: SKY Sport SELECT"
+  ],
+  "shift": 0
  }
 ]
