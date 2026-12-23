@@ -1,5 +1,5 @@
 {
-  "version": "9.3",
+  "version": "9.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movies now download ahead into a big buffer while you watch, so playback should stall far less on a slow connection. If a movie still keeps buffering, the app switches to a smoother version of the same title when one is listed, keeping your place. Recording is now a paid add-on that is turned on per account. The login page now shows www.elitetv.ca."
+  "notes": "Channels that stop after watching a while now recover on their own instead of loading forever. The app first nudges playback, then reconnects the player, and only as a last resort restarts the same channel where you left it. Long viewing also uses less memory."
 }
