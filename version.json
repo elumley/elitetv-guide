@@ -1,5 +1,5 @@
 {
-  "version": "13.3",
+  "version": "13.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Pressing OK on a future show now opens Reminder and Recording options right away without switching channels. The hold-OK menu is also more solid and easier to read."
+  "notes": "New Buffering setting in Settings, under Network & Playback. Low is now the default for the fastest channel start - switch to Normal or High if your Wi-Fi needs more buffer."
 }
