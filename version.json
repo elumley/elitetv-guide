@@ -1,5 +1,5 @@
 {
-  "version": "13.9",
+  "version": "14.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movies and TV Series are now in order from newest to oldest by year, so the latest releases are always at the front. It works in All and inside every category."
+  "notes": "Movies and TV Series now show 5 bigger posters in one row, with TMDB ratings, overviews and cast when available. Press OK on a poster for details, then Play."
 }
