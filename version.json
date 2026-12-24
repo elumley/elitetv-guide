@@ -1,5 +1,5 @@
 {
-  "version": "10.7",
+  "version": "10.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Weather alerts are in: Tornado Watch (yellow), Tornado Warning, Hurricane and Flash Flood (red pulsing), Severe Thunderstorm, Winter Storm / Blizzard, Extreme Heat / Cold, Dense Fog / High Wind and Special Weather Statement \u2014 real alerts from Environment Canada and the US National Weather Service for your weather location, overriding the weather circle with the alert name under the temperature."
+  "notes": "Report Channel moved into the hold-OK menu on a channel. The Record, Pause and Report buttons under the programme description in the guide are gone. Fullscreen still shows Report, Pause and Record. The focused channel\u2019s playing-now show now highlights clearly and moves with you as you scroll."
 }
