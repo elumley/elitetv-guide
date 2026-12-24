@@ -1,5 +1,5 @@
 {
-  "version": "10.8",
+  "version": "10.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Report Channel moved into the hold-OK menu on a channel. The Record, Pause and Report buttons under the programme description in the guide are gone. Fullscreen still shows Report, Pause and Record. The focused channel\u2019s playing-now show now highlights clearly and moves with you as you scroll."
+  "notes": "The Report, Pause and Record buttons at the bottom of fullscreen are gone for a cleaner picture. Press Play/Pause on the remote to pause, and hold OK for Report and Record."
 }
