@@ -1,5 +1,5 @@
 {
-  "version": "11.7",
+  "version": "11.8",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Export Group is now an admin-only option."
+  "notes": "Favourites now sits in Channel Groups, right under Premium Channels."
 }
