@@ -1,5 +1,5 @@
 {
-  "version": "12.9",
+  "version": "13.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Programme information at the top is cleaner now, showing only the show name, start and end times, progress, minutes left, and description."
+  "notes": "The show title at the top now stays one clear size at every font size and fits longer names without ending in dots."
 }
