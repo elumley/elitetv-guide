@@ -1,5 +1,5 @@
 {
-  "version": "12.2",
+  "version": "12.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The hold-OK channel menu now keeps its clean top-to-bottom order and style while you scroll down through it."
+  "notes": "New customers no longer see update news on their first launch. What's New now only appears after updating an existing install."
 }
