@@ -1,5 +1,5 @@
 {
-  "version": "11.8",
+  "version": "11.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Favourites now sits in Channel Groups, right under Premium Channels."
+  "notes": "Update notices no longer freeze the stream. Channel Groups widens with your font size so names are never cut off. Long show names scroll in the guide, with ON NOW anchored at the start. Settings sections collapse when you leave Settings."
 }
