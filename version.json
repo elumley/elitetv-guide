@@ -1,5 +1,5 @@
 {
-  "version": "12.0",
+  "version": "12.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Colour Themes are back in Settings and stay normal size at every font size. The guide timeline is spread out wider so fewer show names are cut off. Show names only scroll when highlighted, otherwise they end with dots."
+  "notes": "Holding OK on a fullscreen channel now shows a clean top-to-bottom menu: Add to Favourites, Record Now, Record New Episodes, Hide Channel, Report Channel, Lock Channel, Move Channel Up, Move Channel Down, then Cancel. Programme information at the top of the guide is bigger and easier to read. Favourites only contains channels you picked yourself - nothing is added automatically - and shows a count badge."
 }
