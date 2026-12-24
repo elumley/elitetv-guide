@@ -1,5 +1,5 @@
 {
-  "version": "14.3",
+  "version": "14.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movies and Series now show 12 posters at once in a 4 by 3 grid with categories on the left. Posters fit their box with nothing cropped off. Press Left for categories and Right to go back to the posters."
+  "notes": "Movie and Series details now show the description and cast photos underneath the Play and My List buttons. The rating tag on top of posters is gone (the rating still shows under the title), EN no longer appears before titles, and categories are in Title Case."
 }
