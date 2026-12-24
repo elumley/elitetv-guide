@@ -1,5 +1,5 @@
 {
-  "version": "11.9",
+  "version": "12.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Update notices no longer freeze the stream. Channel Groups widens with your font size so names are never cut off. Long show names scroll in the guide, with ON NOW anchored at the start. Settings sections collapse when you leave Settings."
+  "notes": "Colour Themes are back in Settings and stay normal size at every font size. The guide timeline is spread out wider so fewer show names are cut off. Show names only scroll when highlighted, otherwise they end with dots."
 }
