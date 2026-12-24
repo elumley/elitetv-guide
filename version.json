@@ -1,5 +1,5 @@
 {
-  "version": "12.6",
+  "version": "12.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Smoother playback: channels now use less processing while you watch, because backup segments are only built if a fallback player actually needs them."
+  "notes": "Softer new themes with realistic landscape backgrounds — lake, forest, road, pattern, mountain lake and misty trees. OK on a theme to preview it, OK again to save, Back to cancel."
 }
