@@ -1,5 +1,5 @@
 {
-  "version": "12.4",
+  "version": "12.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "A soft loading screen now shows while your guide loads, so early scrolling cannot cause issues. New customers get a quick remote tutorial on their first sign-in, replayable in Settings."
+  "notes": "The channel hold-OK menu is now clear glass in the guide and fullscreen, with the same easy-to-read order."
 }
