@@ -1,5 +1,5 @@
 {
-  "version": "11.4",
+  "version": "11.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Weather alerts now only take over the weather card when they are starting now. A watch for tomorrow will no longer hide today's current conditions."
+  "notes": "Renamed channel groups now keep their playlist order instead of dropping to the bottom. The Premium group stays pinned at the top of your channel groups."
 }
