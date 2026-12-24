@@ -1,5 +1,5 @@
 {
-  "version": "12.8",
+  "version": "12.9",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Real landscape photo themes are here, with Navy Default kept as the classic look. Press Up from the first channel to reach the UPDATE notice, Channel Groups scroll faster, and UPDATE stays anchored at the top of Channel Groups."
+  "notes": "Programme information at the top is cleaner now, showing only the show name, start and end times, progress, minutes left, and description."
 }
