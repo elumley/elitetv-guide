@@ -1,5 +1,5 @@
 {
-  "version": "12.1",
+  "version": "12.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Holding OK on a fullscreen channel now shows a clean top-to-bottom menu: Add to Favourites, Record Now, Record New Episodes, Hide Channel, Report Channel, Lock Channel, Move Channel Up, Move Channel Down, then Cancel. Programme information at the top of the guide is bigger and easier to read. Favourites only contains channels you picked yourself - nothing is added automatically - and shows a count badge."
+  "notes": "The hold-OK channel menu now keeps its clean top-to-bottom order and style while you scroll down through it."
 }
