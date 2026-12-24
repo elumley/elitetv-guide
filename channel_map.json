@@ -16387,5 +16387,95 @@
    "NZ: SKY Sport SELECT"
   ],
   "shift": 0
+ },
+ {
+  "id": "Paramount+.with.Showtime.HD.us2",
+  "src": "Paramount+.with.Showtime.HD.us2",
+  "file": "US2",
+  "names": [
+   "Paramount+.with.Showtime.HD.us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Paramount+.with.Showtime.HD.(Pacific).us2",
+  "src": "Paramount+.with.Showtime.HD.(Pacific).us2",
+  "file": "US2",
+  "names": [
+   "Paramount+.with.Showtime.HD.(Pacific).us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Cinemax.Hits.us2",
+  "src": "Cinemax.Hits.us2",
+  "file": "US2",
+  "names": [
+   "Cinemax.Hits.us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Mix.HD.uk",
+  "src": "Sky.Mix.HD.uk",
+  "file": "UK1",
+  "names": [
+   "Sky.Mix.HD.uk"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Crime.and.Investigation.Network.HD.us2",
+  "src": "Crime.and.Investigation.Network.HD.us2",
+  "file": "US2",
+  "names": [
+   "Crime.and.Investigation.Network.HD.us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "NASA.Plus.us2",
+  "src": "NASA.Plus.us2",
+  "file": "US2",
+  "names": [
+   "NASA.Plus.us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "NDTV.24x7.uk",
+  "src": "NDTV.24x7.uk",
+  "file": "UK1",
+  "names": [
+   "NDTV.24x7.uk"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "ESTRELLA.NEWS.us2",
+  "src": "ESTRELLA.NEWS.us2",
+  "file": "US2",
+  "names": [
+   "ESTRELLA.NEWS.us2"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Canal.Telehit.mx",
+  "src": "Canal.Telehit.mx",
+  "file": "MX1",
+  "names": [
+   "Canal.Telehit.mx"
+  ],
+  "shift": 0
+ },
+ {
+  "id": "Sky.Horror.HD.ie",
+  "src": "Sky.Horror.HD.ie",
+  "file": "IE1",
+  "names": [
+   "Sky.Horror.HD.ie"
+  ],
+  "shift": 0
  }
 ]
