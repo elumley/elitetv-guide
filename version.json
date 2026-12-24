@@ -1,5 +1,5 @@
 {
-  "version": "11.1",
+  "version": "11.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The recording badge at the top right now simply says REC with a red dot. The elapsed time and file size have been removed for a cleaner look while recording."
+  "notes": "Custom Groups can now be exported. Open Custom Groups, choose Export Group, and the group name and its channel list are saved for approval in admin so the group can be added to the main playlist. No stream links are sent."
 }
