@@ -1,5 +1,5 @@
 {
-  "version": "11.6",
+  "version": "11.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Updates now install on the first try — the download is checked and retried automatically if needed."
+  "notes": "Export Group is now an admin-only option."
 }
