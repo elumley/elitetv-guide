@@ -1,5 +1,5 @@
 {
-  "version": "13.4",
+  "version": "13.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "New Buffering setting in Settings, under Network & Playback. Low is now the default for the fastest channel start - switch to Normal or High if your Wi-Fi needs more buffer."
+  "notes": "Freezing and looping fix: Low buffering now has a safe floor so channels start fast without starving, recovery no longer replays the same spot, and scrolling Settings no longer rebuilds the whole panel while a channel plays. Buffering still defaults to Low - switch to Normal or High if your Wi-Fi needs more buffer."
 }
