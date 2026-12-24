@@ -1,5 +1,5 @@
 {
-  "version": "13.2",
+  "version": "13.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Before recording, Elite TV now warns you if there may not be enough storage space to finish, with Record Anyway, Change Folder, or Cancel."
+  "notes": "Pressing OK on a future show now opens Reminder and Recording options right away without switching channels. The hold-OK menu is also more solid and easier to read."
 }
