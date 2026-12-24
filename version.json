@@ -1,5 +1,5 @@
 {
-  "version": "11.0",
+  "version": "11.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "All info pop-up boxes now match the Elite TV navy, blue and mint theme instead of red. Recording saved, reminders, outage and score alerts all use the theme colours. Errors keep only a small red accent so they still stand out."
+  "notes": "The recording badge at the top right now simply says REC with a red dot. The elapsed time and file size have been removed for a cleaner look while recording."
 }
