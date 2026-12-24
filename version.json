@@ -1,5 +1,5 @@
 {
-  "version": "14.5",
+  "version": "14.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movie and TV Series details now fill in the description and actor photos much more reliably. Opening a title jumps it to the front of the line, and missing details retry instead of staying blank."
+  "notes": "Cast photos now show the actors' faces instead of initials on Movie and TV Series details. The description now shows under the title at the top of the Movies and Series grid. Posters and ratings fill in from TMDB as well."
 }
