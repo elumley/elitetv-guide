@@ -1,5 +1,5 @@
 {
-  "version": "13.1",
+  "version": "13.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Reopening the app now brings you back to your last channel inside the same group, including Premium Channels."
+  "notes": "Before recording, Elite TV now warns you if there may not be enough storage space to finish, with Record Anyway, Change Folder, or Cancel."
 }
