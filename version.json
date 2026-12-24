@@ -1,5 +1,5 @@
 {
-  "version": "11.3",
+  "version": "11.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Hold OK on a group in Channel Groups to hide it or move it up or down. Hold OK on a channel to hide it or move it up or down in its group. Hidden groups and channels can be brought back in Settings, under Guide & Groups."
+  "notes": "Weather alerts now only take over the weather card when they are starting now. A watch for tomorrow will no longer hide today's current conditions."
 }
