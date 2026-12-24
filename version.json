@@ -1,5 +1,5 @@
 {
-  "version": "14.2",
+  "version": "14.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Star ratings now show on Movies too, just like Series, and missing movie posters fill in. Press OK on a poster for details, then Play."
+  "notes": "Movies and Series now show 12 posters at once in a 4 by 3 grid with categories on the left. Posters fit their box with nothing cropped off. Press Left for categories and Right to go back to the posters."
 }
