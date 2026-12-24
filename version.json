@@ -1,5 +1,5 @@
 {
-  "version": "14.4",
+  "version": "14.5",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movie and Series details now show the description and cast photos underneath the Play and My List buttons. The rating tag on top of posters is gone (the rating still shows under the title), EN no longer appears before titles, and categories are in Title Case."
+  "notes": "Movie and TV Series details now fill in the description and actor photos much more reliably. Opening a title jumps it to the front of the line, and missing details retry instead of staying blank."
 }
