@@ -1,5 +1,5 @@
 {
-  "version": "12.3",
+  "version": "12.4",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "New customers no longer see update news on their first launch. What's New now only appears after updating an existing install."
+  "notes": "A soft loading screen now shows while your guide loads, so early scrolling cannot cause issues. New customers get a quick remote tutorial on their first sign-in, replayable in Settings."
 }
