@@ -1,5 +1,5 @@
 {
-  "version": "11.2",
+  "version": "11.3",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Custom Groups can now be exported. Open Custom Groups, choose Export Group, and the group name and its channel list are saved for approval in admin so the group can be added to the main playlist. No stream links are sent."
+  "notes": "Hold OK on a group in Channel Groups to hide it or move it up or down. Hold OK on a channel to hide it or move it up or down in its group. Hidden groups and channels can be brought back in Settings, under Guide & Groups."
 }
