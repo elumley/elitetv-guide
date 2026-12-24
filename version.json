@@ -1,5 +1,5 @@
 {
-  "version": "13.6",
+  "version": "13.7",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Freezing fix for channels like Starz, Paramount and FXX. If a channel stops sending data and the buffer runs empty, Elite TV now reconnects in about 8 seconds instead of freezing for 20 seconds or more. Channels that are still buffering normally are left alone."
+  "notes": "Your playlist and TV guide now refresh automatically every 12 hours while Elite TV stays open. It happens quietly in the background and keeps your place - the channel you are watching is not interrupted. Update Playlist is still there whenever you want it sooner."
 }
