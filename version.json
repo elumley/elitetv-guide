@@ -1,5 +1,5 @@
 {
-  "version": "14.1",
+  "version": "14.2",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "TMDB posters, ratings, overviews and cast now fill in on Movies too, including missing posters. Press OK on a poster for details, then Play."
+  "notes": "Star ratings now show on Movies too, just like Series, and missing movie posters fill in. Press OK on a poster for details, then Play."
 }
