@@ -1,5 +1,5 @@
 {
-  "version": "13.5",
+  "version": "13.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Freezing and looping fix: Low buffering now has a safe floor so channels start fast without starving, recovery no longer replays the same spot, and scrolling Settings no longer rebuilds the whole panel while a channel plays. Buffering still defaults to Low - switch to Normal or High if your Wi-Fi needs more buffer."
+  "notes": "Freezing fix for channels like Starz, Paramount and FXX. If a channel stops sending data and the buffer runs empty, Elite TV now reconnects in about 8 seconds instead of freezing for 20 seconds or more. Channels that are still buffering normally are left alone."
 }
