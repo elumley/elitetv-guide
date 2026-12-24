@@ -1,5 +1,5 @@
 {
-  "version": "10.9",
+  "version": "11.0",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The Report, Pause and Record buttons at the bottom of fullscreen are gone for a cleaner picture. Press Play/Pause on the remote to pause, and hold OK for Report and Record."
+  "notes": "All info pop-up boxes now match the Elite TV navy, blue and mint theme instead of red. Recording saved, reminders, outage and score alerts all use the theme colours. Errors keep only a small red accent so they still stand out."
 }
