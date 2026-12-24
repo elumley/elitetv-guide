@@ -1,5 +1,5 @@
 {
-  "version": "14.0",
+  "version": "14.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "Movies and TV Series now show 5 bigger posters in one row, with TMDB ratings, overviews and cast when available. Press OK on a poster for details, then Play."
+  "notes": "TMDB posters, ratings, overviews and cast now fill in on Movies too, including missing posters. Press OK on a poster for details, then Play."
 }
