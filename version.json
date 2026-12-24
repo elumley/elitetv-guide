@@ -1,5 +1,5 @@
 {
-  "version": "12.5",
+  "version": "12.6",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The channel hold-OK menu is now clear glass in the guide and fullscreen, with the same easy-to-read order."
+  "notes": "Smoother playback: channels now use less processing while you watch, because backup segments are only built if a fallback player actually needs them."
 }
