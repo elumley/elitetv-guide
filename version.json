@@ -1,5 +1,5 @@
 {
-  "version": "13.0",
+  "version": "13.1",
   "downloadUrl": "https://raw.githubusercontent.com/elumley/elitetv-guide/main/EliteTV.apk",
-  "notes": "The show title at the top now stays one clear size at every font size and fits longer names without ending in dots."
+  "notes": "Reopening the app now brings you back to your last channel inside the same group, including Premium Channels."
 }
